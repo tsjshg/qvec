@@ -1,0 +1,6 @@
+# Reproducing the tables, querying the decision model, and selecting questions.
+# Versions are the ones we used (Python 3.14).
+numpy>=2.0        # 2.5.4
+scipy>=1.11       # 1.18.1
+scikit-learn>=1.4 # 1.9.1
+httpx>=0.27       # 0.28.1

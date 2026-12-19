@@ -1,0 +1,7 @@
+# Only for recomputing the Qwen3 and ColBERT baselines (baselines.py). BM25 needs only requirements.txt.
+-r requirements.txt
+torch>=2.4                  # 2.14.1
+transformers>=4.48          # 5.20.2
+sentence-transformers>=3.0  # 5.7.0
+safetensors>=0.4            # 0.8.0
+huggingface_hub>=0.25       # 1.33.0

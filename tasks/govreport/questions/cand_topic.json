@@ -1,0 +1,607 @@
+{
+ "t_defense_military": {
+  "ja": "国防・軍の運営が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document U.S. national defense or the operations and management of the armed forces?",
+  "criteria": {
+   "true": "The document mainly addresses national defense, military forces, military operations, readiness, or Defense Department management.",
+   "false": "The document mainly addresses a subject other than national defense or the armed forces."
+  },
+  "est_share": 0.107,
+  "tally": "32/300 of summaries read"
+ },
+ "t_weapon_acquisition": {
+  "ja": "兵器システムの調達・開発が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the development or acquisition of military weapon systems?",
+  "criteria": {
+   "true": "The document mainly addresses developing, testing, buying, or the cost and schedule of weapon systems such as aircraft, missiles, ships, combat vehicles, or military satellites.",
+   "false": "The document mainly addresses something other than developing or buying weapon systems."
+  },
+  "est_share": 0.03,
+  "tally": "9/300 of summaries read"
+ },
+ "t_military_personnel": {
+  "ja": "軍人（現役・予備役）の人事・処遇が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document military personnel, such as active-duty or reserve servicemembers?",
+  "criteria": {
+   "true": "The document mainly addresses servicemembers: their numbers, recruiting, pay, benefits, health care, conduct, or personnel policies.",
+   "false": "The document mainly addresses something other than military servicemembers."
+  },
+  "est_share": 0.023,
+  "tally": "7/300 of summaries read"
+ },
+ "t_foreign_relations": {
+  "ja": "特定の外国との関係・外国の政治が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document a specific foreign country or region, or U.S. relations with it?",
+  "criteria": {
+   "true": "The document mainly describes a foreign country's or region's politics, economy, or security, or U.S. policy toward that country or region.",
+   "false": "The document mainly addresses domestic U.S. matters or a topic not centered on a particular foreign country or region."
+  },
+  "est_share": 0.06,
+  "tally": "18/300 of summaries read"
+ },
+ "t_foreign_aid": {
+  "ja": "対外援助が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document U.S. foreign assistance to other countries?",
+  "criteria": {
+   "true": "The document mainly addresses U.S. foreign aid, such as development, humanitarian, economic, or security assistance provided to other countries.",
+   "false": "The document mainly addresses a subject other than U.S. assistance to other countries."
+  },
+  "est_share": 0.033,
+  "tally": "10/300 of summaries read"
+ },
+ "t_intl_trade": {
+  "ja": "国際貿易・通商が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document international trade?",
+  "criteria": {
+   "true": "The document mainly addresses imports, exports, trade agreements, tariffs, trade negotiations, or trade-related programs.",
+   "false": "The document mainly addresses a subject other than international trade."
+  },
+  "est_share": 0.04,
+  "tally": "12/300 of summaries read"
+ },
+ "t_homeland_security": {
+  "ja": "国土安全保障・テロ対策が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document homeland security or counterterrorism?",
+  "criteria": {
+   "true": "The document mainly addresses preventing or responding to terrorism, protecting critical infrastructure, or securing ports, cargo, transportation, or federal facilities against attack.",
+   "false": "The document mainly addresses a subject other than terrorism or homeland security."
+  },
+  "est_share": 0.063,
+  "tally": "19/300 of summaries read"
+ },
+ "t_immigration_border": {
+  "ja": "移民・査証・国境管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document immigration, visas, or control of the U.S. border?",
+  "criteria": {
+   "true": "The document mainly addresses immigration law, visas, entry of foreign nationals, removal of aliens, or securing U.S. borders and ports of entry.",
+   "false": "The document mainly addresses a subject other than immigration, visas, or border control."
+  },
+  "est_share": 0.043,
+  "tally": "13/300 of summaries read"
+ },
+ "t_cybersecurity": {
+  "ja": "情報セキュリティ・サイバー攻撃対策が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document information security or cybersecurity?",
+  "criteria": {
+   "true": "The document mainly addresses protecting computer systems, networks, or data from cyber attacks, unauthorized access, or misuse.",
+   "false": "The document mainly addresses a subject other than information security or cybersecurity."
+  },
+  "est_share": 0.04,
+  "tally": "12/300 of summaries read"
+ },
+ "t_it_systems": {
+  "ja": "情報システムの開発・IT投資管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the development, acquisition, or management of computer information systems?",
+  "criteria": {
+   "true": "The document mainly addresses building, buying, modernizing, or managing information technology systems or IT investments.",
+   "false": "The document mainly addresses a subject other than developing or managing information systems."
+  },
+  "est_share": 0.03,
+  "tally": "9/300 of summaries read"
+ },
+ "t_health_care_coverage": {
+  "ja": "医療保険・医療費支払い（メディケア・メディケイド等）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document health care coverage or payment for health care services?",
+  "criteria": {
+   "true": "The document mainly addresses Medicare, Medicaid, CHIP, health insurance, or how providers such as hospitals, physicians, or nursing homes are paid or overseen.",
+   "false": "The document mainly addresses a subject other than health care coverage or payment."
+  },
+  "est_share": 0.073,
+  "tally": "22/300 of summaries read"
+ },
+ "t_public_health": {
+  "ja": "公衆衛生・医薬品・医療製品が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document public health, disease prevention, or the regulation of drugs and medical products?",
+  "criteria": {
+   "true": "The document mainly addresses disease prevention or control, vaccines, drugs, medical devices, family planning, or public health programs.",
+   "false": "The document mainly addresses a subject other than public health or drugs and medical products."
+  },
+  "est_share": 0.02,
+  "tally": "6/300 of summaries read"
+ },
+ "t_veterans": {
+  "ja": "退役軍人とその給付・医療が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document veterans or the Department of Veterans Affairs?",
+  "criteria": {
+   "true": "The document mainly addresses veterans' benefits, veterans' health care, or Department of Veterans Affairs programs or management.",
+   "false": "The document mainly addresses a subject other than veterans or the Department of Veterans Affairs."
+  },
+  "est_share": 0.02,
+  "tally": "6/300 of summaries read"
+ },
+ "t_income_security": {
+  "ja": "所得保障（年金・社会保障・失業給付・公的扶助）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document an income security program, such as Social Security, pensions, unemployment compensation, or cash assistance?",
+  "criteria": {
+   "true": "The document mainly addresses Social Security, disability benefits, retirement plans or pensions, unemployment compensation, TANF, or child support enforcement.",
+   "false": "The document mainly addresses a subject other than income security or retirement income."
+  },
+  "est_share": 0.03,
+  "tally": "9/300 of summaries read"
+ },
+ "t_tax": {
+  "ja": "税制・税務行政が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document federal taxes or tax administration?",
+  "criteria": {
+   "true": "The document mainly addresses tax law, tax provisions or credits, tax revenues, tax compliance, or the Internal Revenue Service.",
+   "false": "The document mainly addresses a subject other than taxes or tax administration."
+  },
+  "est_share": 0.053,
+  "tally": "16/300 of summaries read"
+ },
+ "t_federal_budget": {
+  "ja": "連邦予算・歳出・財政赤字が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the federal budget, appropriations, or the deficit?",
+  "criteria": {
+   "true": "The document mainly addresses appropriations, spending levels, budget process, sequestration, deficits, debt, or long-term fiscal outlook.",
+   "false": "The document mainly addresses a subject other than the federal budget or deficit."
+  },
+  "est_share": 0.053,
+  "tally": "16/300 of summaries read"
+ },
+ "t_financial_sector": {
+  "ja": "金融機関・金融市場・保険の規制が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document banks, financial markets, or insurance and their regulation?",
+  "criteria": {
+   "true": "The document mainly addresses banks, credit unions, securities, derivatives, insurance markets, financial regulators, monetary policy, or the financial crisis.",
+   "false": "The document mainly addresses a subject other than the financial sector or its regulation."
+  },
+  "est_share": 0.057,
+  "tally": "17/300 of summaries read"
+ },
+ "t_housing_mortgage": {
+  "ja": "住宅・住宅ローンが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document housing or home mortgages?",
+  "criteria": {
+   "true": "The document mainly addresses housing programs, home mortgages, mortgage insurance, foreclosures, or housing finance enterprises such as Fannie Mae and Freddie Mac.",
+   "false": "The document mainly addresses a subject other than housing or mortgages."
+  },
+  "est_share": 0.013,
+  "tally": "4/300 of summaries read"
+ },
+ "t_energy": {
+  "ja": "エネルギー（石油・ガス・電力・原子力・再エネ）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document energy production, supply, or use?",
+  "criteria": {
+   "true": "The document mainly addresses oil, natural gas, coal, electricity, nuclear power, renewable energy, pipelines, or energy policy.",
+   "false": "The document mainly addresses a subject other than energy."
+  },
+  "est_share": 0.043,
+  "tally": "13/300 of summaries read"
+ },
+ "t_environment": {
+  "ja": "環境保護・汚染・気候変動が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document environmental protection, pollution, or climate change?",
+  "criteria": {
+   "true": "The document mainly addresses air or water pollution, toxic chemicals, hazardous waste cleanup, environmental regulation, or climate change.",
+   "false": "The document mainly addresses a subject other than environmental protection or climate change."
+  },
+  "est_share": 0.063,
+  "tally": "19/300 of summaries read"
+ },
+ "t_natural_resources": {
+  "ja": "公有地・国立公園・野生生物・水資源の管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the management of public lands, parks, wildlife, or water resources?",
+  "criteria": {
+   "true": "The document mainly addresses federal lands, national parks, forests, wildfires, endangered species, fisheries, rivers, dams, or water resource projects.",
+   "false": "The document mainly addresses a subject other than public lands, wildlife, or water resources."
+  },
+  "est_share": 0.04,
+  "tally": "12/300 of summaries read"
+ },
+ "t_agriculture_food": {
+  "ja": "農業・農産物・食料支援が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document agriculture or federal food programs?",
+  "criteria": {
+   "true": "The document mainly addresses farming, crops, farm support programs, agricultural trade or inspection, or food assistance such as WIC or school meals.",
+   "false": "The document mainly addresses a subject other than agriculture or food programs."
+  },
+  "est_share": 0.037,
+  "tally": "11/300 of summaries read"
+ },
+ "t_transportation": {
+  "ja": "交通（航空・道路・鉄道・公共交通）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document transportation?",
+  "criteria": {
+   "true": "The document mainly addresses aviation, air traffic control, highways, trucking, motor vehicle safety, railroads, transit, or maritime shipping.",
+   "false": "The document mainly addresses a subject other than transportation."
+  },
+  "est_share": 0.033,
+  "tally": "10/300 of summaries read"
+ },
+ "t_education": {
+  "ja": "教育（初等中等・高等教育・学生支援）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document education?",
+  "criteria": {
+   "true": "The document mainly addresses schools, colleges, students, student financial aid, or education programs.",
+   "false": "The document mainly addresses a subject other than education."
+  },
+  "est_share": 0.037,
+  "tally": "11/300 of summaries read"
+ },
+ "t_crime_justice": {
+  "ja": "犯罪・法執行・刑事司法が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document crime, law enforcement, or the criminal justice system?",
+  "criteria": {
+   "true": "The document mainly addresses criminal laws, offenders, prosecutions, police or FBI activities, fraud schemes, or the courts and justice programs.",
+   "false": "The document mainly addresses a subject other than crime or criminal justice."
+  },
+  "est_share": 0.043,
+  "tally": "13/300 of summaries read"
+ },
+ "t_court_decision": {
+  "ja": "裁判所の判決・訴訟の法的分析が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document a court decision or a legal case?",
+  "criteria": {
+   "true": "The document mainly analyzes a court's ruling, a pending case, or the constitutional or legal questions raised in litigation.",
+   "false": "The document mainly addresses a subject other than a court decision or legal case."
+  },
+  "est_share": 0.033,
+  "tally": "10/300 of summaries read"
+ },
+ "t_federal_workforce": {
+  "ja": "連邦政府職員の人事・給与・処遇が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the federal civilian workforce?",
+  "criteria": {
+   "true": "The document mainly addresses federal employees: their pay, benefits, hiring, training, telework, staffing, or human capital management.",
+   "false": "The document mainly addresses a subject other than federal civilian employees."
+  },
+  "est_share": 0.037,
+  "tally": "11/300 of summaries read"
+ },
+ "t_contracting": {
+  "ja": "政府調達・契約管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document government contracting or procurement?",
+  "criteria": {
+   "true": "The document mainly addresses how agencies award, manage, or oversee contracts, contractors, or purchases of goods and services.",
+   "false": "The document mainly addresses a subject other than government contracting."
+  },
+  "est_share": 0.047,
+  "tally": "14/300 of summaries read"
+ },
+ "t_financial_management": {
+  "ja": "政府の財務管理・会計・不適切支払いが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document government financial management?",
+  "criteria": {
+   "true": "The document mainly addresses agency accounting, financial statements, internal controls, payments, improper payments, travel cards, or spending data.",
+   "false": "The document mainly addresses a subject other than government financial management."
+  },
+  "est_share": 0.03,
+  "tally": "9/300 of summaries read"
+ },
+ "t_regulatory_process": {
+  "ja": "規則制定の手続き・規制の仕組みが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document how federal agencies issue or review regulations?",
+  "criteria": {
+   "true": "The document mainly addresses rulemaking procedures, regulatory review, regulatory analysis requirements, or how a regulatory system is organized.",
+   "false": "The document mainly addresses a subject other than the rulemaking or regulatory process."
+  },
+  "est_share": 0.023,
+  "tally": "7/300 of summaries read"
+ },
+ "t_congress_elections": {
+  "ja": "議会・選挙・大統領職など統治機構が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document Congress, elections, or the presidency?",
+  "criteria": {
+   "true": "The document mainly addresses congressional procedures or operations, elections or voting, campaign finance, or presidential powers and succession.",
+   "false": "The document mainly addresses a subject other than Congress, elections, or the presidency."
+  },
+  "est_share": 0.023,
+  "tally": "7/300 of summaries read"
+ },
+ "t_disaster_emergency": {
+  "ja": "自然災害・緊急事態への備えと対応が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document natural disasters or emergency management?",
+  "criteria": {
+   "true": "The document mainly addresses preparing for, responding to, or recovering from disasters such as hurricanes, floods, wildfires, or droughts, or disaster assistance.",
+   "false": "The document mainly addresses a subject other than disasters or emergency management."
+  },
+  "est_share": 0.02,
+  "tally": "6/300 of summaries read"
+ },
+ "t_telecom": {
+  "ja": "電気通信・放送が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document telecommunications or broadcasting?",
+  "criteria": {
+   "true": "The document mainly addresses telephone, wireless, broadband, television, or radio services, or the Federal Communications Commission.",
+   "false": "The document mainly addresses a subject other than telecommunications or broadcasting."
+  },
+  "est_share": 0.01,
+  "tally": "3/300 of summaries read"
+ },
+ "t_science_rd": {
+  "ja": "科学研究・技術開発が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document scientific research or technology development?",
+  "criteria": {
+   "true": "The document mainly addresses research and development funding, research programs, laboratories, technology transfer, or incentives for innovation.",
+   "false": "The document mainly addresses a subject other than research or technology development."
+  },
+  "est_share": 0.017,
+  "tally": "5/300 of summaries read"
+ },
+ "t_wmd_arms_control": {
+  "ja": "核兵器・大量破壊兵器・軍備管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document nuclear weapons, other weapons of mass destruction, or arms control?",
+  "criteria": {
+   "true": "The document mainly addresses nuclear, chemical, or biological weapons, nuclear materials security, nonproliferation, or arms control and arms transfers.",
+   "false": "The document mainly addresses a subject other than weapons of mass destruction or arms control."
+  },
+  "est_share": 0.02,
+  "tally": "6/300 of summaries read"
+ },
+ "t_intelligence": {
+  "ja": "情報機関（インテリジェンス）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the U.S. intelligence community?",
+  "criteria": {
+   "true": "The document mainly addresses intelligence agencies, intelligence activities or spending, classified information, or oversight of intelligence.",
+   "false": "The document mainly addresses a subject other than intelligence."
+  },
+  "est_share": 0.017,
+  "tally": "5/300 of summaries read"
+ },
+ "t_children_families": {
+  "ja": "子ども・家族の福祉が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the welfare of children and families?",
+  "criteria": {
+   "true": "The document mainly addresses child welfare, child abuse, child care, child nutrition, child support, or protecting children.",
+   "false": "The document mainly addresses a subject other than children and families."
+  },
+  "est_share": 0.037,
+  "tally": "11/300 of summaries read"
+ },
+ "t_civil_rights": {
+  "ja": "公民権・差別・障害者の権利が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document civil rights or discrimination?",
+  "criteria": {
+   "true": "The document mainly addresses discrimination, equal treatment, disability rights, or protections based on race, sex, sexual orientation, or disability.",
+   "false": "The document mainly addresses a subject other than civil rights or discrimination."
+  },
+  "est_share": 0.013,
+  "tally": "4/300 of summaries read"
+ },
+ "t_small_business": {
+  "ja": "中小企業・SBAが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document small businesses?",
+  "criteria": {
+   "true": "The document mainly addresses small businesses, Small Business Administration programs or loans, or effects of federal rules on small entities.",
+   "false": "The document mainly addresses a subject other than small businesses."
+  },
+  "est_share": 0.023,
+  "tally": "7/300 of summaries read"
+ },
+ "t_labor_employment": {
+  "ja": "労働・雇用・職業訓練が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document employment, workers, or job training?",
+  "criteria": {
+   "true": "The document mainly addresses workers, employment conditions, employment discrimination, job training, or Department of Labor programs.",
+   "false": "The document mainly addresses a subject other than employment or workers."
+  },
+  "est_share": 0.02,
+  "tally": "6/300 of summaries read"
+ },
+ "t_region_asia": {
+  "ja": "アジア太平洋地域（中国・インド・朝鮮半島・東南アジア等）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document a country or countries in Asia or the Pacific?",
+  "criteria": {
+   "true": "The document mainly addresses an Asian or Pacific country or region, such as China, Taiwan, Japan, Korea, India, Pakistan, Southeast Asia, or Central Asia.",
+   "false": "The document mainly addresses something other than Asian or Pacific countries."
+  },
+  "est_share": 0.033,
+  "tally": "10/300 of summaries read"
+ },
+ "t_region_middle_east": {
+  "ja": "中東・アフガニスタン（イラク・イラン等）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the Middle East or Afghanistan?",
+  "criteria": {
+   "true": "The document mainly addresses Middle Eastern or North African countries or Afghanistan, including U.S. operations or reconstruction in Iraq or Afghanistan.",
+   "false": "The document mainly addresses something other than the Middle East or Afghanistan."
+  },
+  "est_share": 0.017,
+  "tally": "5/300 of summaries read"
+ },
+ "t_region_latin_america": {
+  "ja": "中南米・カリブ・メキシコが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document Latin America, the Caribbean, or Mexico?",
+  "criteria": {
+   "true": "The document mainly addresses Mexico, Central or South America, or the Caribbean, or U.S. relations with them.",
+   "false": "The document mainly addresses something other than Latin America, the Caribbean, or Mexico."
+  },
+  "est_share": 0.017,
+  "tally": "5/300 of summaries read"
+ },
+ "t_region_europe_russia": {
+  "ja": "欧州・ロシア・旧ソ連が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document Europe, Russia, or other former Soviet states?",
+  "criteria": {
+   "true": "The document mainly addresses European countries, the European Union, NATO allies, Russia, or other former Soviet states, or U.S. relations with them.",
+   "false": "The document mainly addresses something other than Europe, Russia, or former Soviet states."
+  },
+  "est_share": 0.017,
+  "tally": "5/300 of summaries read"
+ },
+ "t_agency_dod": {
+  "ja": "国防総省（DOD）とその組織が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of Defense or one of its components?",
+  "criteria": {
+   "true": "The document mainly examines the Department of Defense, a military service, or a defense agency, such as the Army, Navy, Air Force, or Defense Logistics Agency.",
+   "false": "The document mainly examines entities other than the Department of Defense."
+  },
+  "est_share": 0.123,
+  "tally": "37/300 of summaries read"
+ },
+ "t_agency_army": {
+  "ja": "陸軍（Army）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the U.S. Army?",
+  "criteria": {
+   "true": "The document mainly examines the Army, including Army Reserve or Army National Guard units, or Army programs or equipment.",
+   "false": "The document mainly examines entities other than the Army."
+  },
+  "est_share": 0.02,
+  "tally": "6/300 of summaries read"
+ },
+ "t_agency_hhs": {
+  "ja": "保健福祉省（HHS・CMS・FDA・CDC等）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of Health and Human Services or one of its agencies?",
+  "criteria": {
+   "true": "The document mainly examines HHS or an HHS agency, such as the Centers for Medicare & Medicaid Services, FDA, CDC, or the Indian Health Service.",
+   "false": "The document mainly examines entities other than HHS and its agencies."
+  },
+  "est_share": 0.09,
+  "tally": "27/300 of summaries read"
+ },
+ "t_agency_dhs": {
+  "ja": "国土安全保障省（DHS・CBP・TSA・FEMA・沿岸警備隊等）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of Homeland Security or one of its components?",
+  "criteria": {
+   "true": "The document mainly examines DHS or a DHS component, such as Customs and Border Protection, TSA, FEMA, the Coast Guard, or the Federal Protective Service.",
+   "false": "The document mainly examines entities other than DHS and its components."
+  },
+  "est_share": 0.057,
+  "tally": "17/300 of summaries read"
+ },
+ "t_agency_state_usaid": {
+  "ja": "国務省・USAIDが中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of State or the U.S. Agency for International Development?",
+  "criteria": {
+   "true": "The document mainly examines the State Department, USAID, or their programs, staff, embassies, or passport and visa operations.",
+   "false": "The document mainly examines entities other than the State Department or USAID."
+  },
+  "est_share": 0.027,
+  "tally": "8/300 of summaries read"
+ },
+ "t_agency_doe": {
+  "ja": "エネルギー省（DOE・NNSA・国立研究所）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of Energy?",
+  "criteria": {
+   "true": "The document mainly examines the Department of Energy, its National Nuclear Security Administration, or its national laboratories and sites.",
+   "false": "The document mainly examines entities other than the Department of Energy."
+  },
+  "est_share": 0.017,
+  "tally": "5/300 of summaries read"
+ },
+ "t_agency_interior": {
+  "ja": "内務省（国立公園局・土地管理局・インディアン局等）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of the Interior or one of its bureaus?",
+  "criteria": {
+   "true": "The document mainly examines the Interior Department or a bureau such as the National Park Service, Bureau of Land Management, Fish and Wildlife Service, or Bureau of Indian Education.",
+   "false": "The document mainly examines entities other than the Interior Department."
+  },
+  "est_share": 0.02,
+  "tally": "6/300 of summaries read"
+ },
+ "t_agency_treasury_irs": {
+  "ja": "財務省・内国歳入庁（IRS）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of the Treasury or the Internal Revenue Service?",
+  "criteria": {
+   "true": "The document mainly examines the Treasury Department, the IRS, or a Treasury-run program such as the Troubled Asset Relief Program.",
+   "false": "The document mainly examines entities other than Treasury or the IRS."
+  },
+  "est_share": 0.02,
+  "tally": "6/300 of summaries read"
+ },
+ "t_agency_nasa": {
+  "ja": "NASA・宇宙計画が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about NASA or the U.S. space program?",
+  "criteria": {
+   "true": "The document mainly examines NASA, its spaceflight or science programs, or other U.S. space activities.",
+   "false": "The document mainly examines entities other than NASA or the space program."
+  },
+  "est_share": 0.01,
+  "tally": "3/300 of summaries read"
+ },
+ "t_scope_governmentwide": {
+  "ja": "特定の省庁でなく政府全体の運営が主題の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about practices or rules that apply across the whole federal government?",
+  "criteria": {
+   "true": "The document mainly examines governmentwide matters, such as practices across many agencies, OMB or OPM guidance, or laws that apply to all executive agencies.",
+   "false": "The document mainly examines one agency, one program, or a non-federal subject."
+  },
+  "est_share": 0.07,
+  "tally": "21/300 of summaries read"
+ },
+ "t_scope_state_local": {
+  "ja": "州・地方政府が実施する連邦関連プログラムが中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about programs or rules carried out by state or local governments?",
+  "criteria": {
+   "true": "The document mainly examines how states, localities, or the District of Columbia run programs, spend federal funds, or set standards, such as Medicaid, TANF, or water quality standards.",
+   "false": "The document mainly examines federal agencies, private parties, or foreign matters rather than state or local governments."
+  },
+  "est_share": 0.07,
+  "tally": "21/300 of summaries read"
+ }
+}

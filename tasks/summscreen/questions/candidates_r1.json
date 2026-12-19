@@ -1,0 +1,980 @@
+{
+ "y_wedding": {
+  "ja": "結婚式がある",
+  "axis": "relationship",
+  "instructions": "In this episode, is a wedding held or prepared for?",
+  "criteria": {
+   "true": "A wedding ceremony takes place, is being planned, or characters get married during this episode.",
+   "false": "No wedding takes place or is being prepared in this episode's story."
+  }
+ },
+ "y_proposal": {
+  "ja": "プロポーズ・婚約",
+  "axis": "relationship",
+  "instructions": "In this episode, does a character propose marriage or become engaged?",
+  "criteria": {
+   "true": "Someone proposes, accepts a proposal, or announces an engagement during this episode.",
+   "false": "No proposal or new engagement happens in this episode."
+  }
+ },
+ "y_breakup": {
+  "ja": "別れ・離婚",
+  "axis": "relationship",
+  "instructions": "In this episode, does a couple break up, separate, or divorce?",
+  "criteria": {
+   "true": "A romantic couple ends their relationship, separates, or goes through a divorce during this episode.",
+   "false": "No couple breaks up or divorces in this episode."
+  }
+ },
+ "y_new_romance": {
+  "ja": "新しい恋愛・デート",
+  "axis": "relationship",
+  "instructions": "In this episode, does a character start a new romance or go on a date with someone new?",
+  "criteria": {
+   "true": "A character asks someone out, goes on a first date, starts dating, or two characters become a couple during this episode.",
+   "false": "No new romance or dating begins in this episode."
+  }
+ },
+ "y_infidelity": {
+  "ja": "浮気・不倫",
+  "axis": "relationship",
+  "instructions": "In this episode, does a character cheat on a partner or have an affair?",
+  "criteria": {
+   "true": "A character is unfaithful, has an affair, or an affair is discovered during this episode.",
+   "false": "No cheating or affair is part of this episode's story."
+  }
+ },
+ "y_sex_hookup": {
+  "ja": "性的関係を持つ",
+  "axis": "relationship",
+  "instructions": "In this episode, do two characters sleep together or hook up?",
+  "criteria": {
+   "true": "Two characters have sex, sleep together, or hook up during this episode.",
+   "false": "No characters sleep together in this episode."
+  }
+ },
+ "y_love_rivalry": {
+  "ja": "恋のライバル・嫉妬",
+  "axis": "relationship",
+  "instructions": "In this episode, do characters compete for the same love interest or become jealous of a rival?",
+  "criteria": {
+   "true": "Two people pursue the same person, or a character is jealous of a romantic rival, as a story in this episode.",
+   "false": "Romantic rivalry or jealousy is not a story in this episode."
+  }
+ },
+ "y_same_sex_romance": {
+  "ja": "同性の恋愛・カミングアウト",
+  "axis": "relationship",
+  "instructions": "In this episode, is a gay or lesbian relationship or a coming out part of the story?",
+  "criteria": {
+   "true": "A same-sex romance, a gay or lesbian character's love life, or coming out is a story in this episode.",
+   "false": "No same-sex romance or coming out story is in this episode."
+  }
+ },
+ "y_pregnancy": {
+  "ja": "妊娠",
+  "axis": "family",
+  "instructions": "In this episode, is a character pregnant or trying to have a baby?",
+  "criteria": {
+   "true": "A character is pregnant, learns of a pregnancy, has a miscarriage, or is trying to conceive in this episode.",
+   "false": "Pregnancy is not part of this episode's story."
+  }
+ },
+ "y_birth": {
+  "ja": "出産",
+  "axis": "family",
+  "instructions": "In this episode, is a baby born?",
+  "criteria": {
+   "true": "A character goes into labor or gives birth during this episode.",
+   "false": "No birth happens in this episode."
+  }
+ },
+ "y_family_visit": {
+  "ja": "家族の来訪",
+  "axis": "family",
+  "instructions": "In this episode, does a parent or relative of a main character come to visit?",
+  "criteria": {
+   "true": "A parent, sibling, or other relative arrives, visits, or stays with a main character during this episode.",
+   "false": "No visiting relative is part of this episode's story."
+  }
+ },
+ "y_lost_relative": {
+  "ja": "生き別れの家族に会う",
+  "axis": "family",
+  "instructions": "In this episode, does a character find or meet an absent parent or long-lost relative?",
+  "criteria": {
+   "true": "A character searches for, meets, or learns about a biological parent, an estranged parent, or a previously unknown sibling.",
+   "false": "No absent or long-lost relative is found or met in this episode."
+  }
+ },
+ "y_child_role": {
+  "ja": "子どもが重要",
+  "axis": "family",
+  "instructions": "In this episode, does a child or baby play an important role in the story?",
+  "criteria": {
+   "true": "A child or baby is central to a storyline, for example being cared for, endangered, raised, or causing events.",
+   "false": "Children or babies play no important role in this episode."
+  }
+ },
+ "y_character_death": {
+  "ja": "登場人物が死ぬ",
+  "axis": "death_health",
+  "instructions": "In this episode, does a character die during the events shown?",
+  "criteria": {
+   "true": "Someone who appears in the episode is killed or dies during this episode's events.",
+   "false": "Nobody who appears in the episode dies during it."
+  }
+ },
+ "y_murder_investigation": {
+  "ja": "殺人の捜査",
+  "axis": "crime",
+  "instructions": "In this episode, is a murder investigated?",
+  "criteria": {
+   "true": "Characters investigate a killing: they examine a body or remains, question suspects, and look for the killer.",
+   "false": "No murder investigation is part of this episode."
+  }
+ },
+ "y_serial_killer": {
+  "ja": "連続殺人犯",
+  "axis": "crime",
+  "instructions": "In this episode, is there a serial killer?",
+  "criteria": {
+   "true": "A killer who has murdered several people, or a copycat of one, is part of the story.",
+   "false": "No serial killer is part of this episode."
+  }
+ },
+ "y_funeral_grief": {
+  "ja": "葬儀・喪",
+  "axis": "death_health",
+  "instructions": "In this episode, is there a funeral, memorial, or mourning for someone who died?",
+  "criteria": {
+   "true": "Characters hold a funeral, wake, or memorial, or grieve the recent death of someone close.",
+   "false": "No funeral or mourning is part of this episode."
+  }
+ },
+ "y_hospital": {
+  "ja": "入院・病院の場面",
+  "axis": "death_health",
+  "instructions": "In this episode, does a character end up in a hospital?",
+  "criteria": {
+   "true": "A character is taken to, treated in, or stays in a hospital, or a hospital is a main setting.",
+   "false": "No hospital stay or hospital setting is part of this episode."
+  }
+ },
+ "y_serious_illness": {
+  "ja": "重い病気",
+  "axis": "death_health",
+  "instructions": "In this episode, does a character have a serious illness?",
+  "criteria": {
+   "true": "A character has cancer, a dangerous virus, a heart condition, dementia, or another serious disease.",
+   "false": "No serious illness is part of this episode's story."
+  }
+ },
+ "y_cold_flu": {
+  "ja": "風邪・インフルエンザ",
+  "axis": "death_health",
+  "instructions": "In this episode, does a character catch a cold or the flu?",
+  "criteria": {
+   "true": "A character has a cold, the flu, a fever, or a similar minor sickness that affects the story.",
+   "false": "No minor sickness like a cold or flu is part of this episode."
+  }
+ },
+ "y_injury": {
+  "ja": "けが",
+  "axis": "death_health",
+  "instructions": "In this episode, is a character physically injured?",
+  "criteria": {
+   "true": "A character is wounded, shot, beaten, burned, paralyzed, or hurt in an accident during this episode.",
+   "false": "No character is physically injured in this episode."
+  }
+ },
+ "y_outbreak_disaster": {
+  "ja": "感染症・災害",
+  "axis": "death_health",
+  "instructions": "In this episode, do characters face an epidemic, poison gas, or natural disaster?",
+  "criteria": {
+   "true": "A virus outbreak, quarantine, toxic exposure, storm, heat wave, or other disaster threatens people in this episode.",
+   "false": "No outbreak or disaster is part of this episode."
+  }
+ },
+ "y_arrest": {
+  "ja": "逮捕",
+  "axis": "crime",
+  "instructions": "In this episode, is a character arrested?",
+  "criteria": {
+   "true": "Police or agents arrest, detain, or take a character into custody during this episode.",
+   "false": "Nobody is arrested in this episode."
+  }
+ },
+ "y_prison": {
+  "ja": "刑務所・留置場",
+  "axis": "crime",
+  "instructions": "In this episode, is a character in jail or prison?",
+  "criteria": {
+   "true": "A character is held in jail or prison, is on death row, or is visited there during this episode.",
+   "false": "Jail or prison is not part of this episode."
+  }
+ },
+ "y_court_legal": {
+  "ja": "裁判・訴訟・弁護士",
+  "axis": "crime",
+  "instructions": "In this episode, is there a trial, lawsuit, or legal case?",
+  "criteria": {
+   "true": "A court trial, hearing, lawsuit, custody case, or a lawyer's legal advice is part of the story.",
+   "false": "No trial, lawsuit, or legal case is part of this episode."
+  }
+ },
+ "y_captive": {
+  "ja": "捕らわれ・誘拐",
+  "axis": "crime",
+  "instructions": "In this episode, is a character kidnapped, captured, or held prisoner?",
+  "criteria": {
+   "true": "A character is abducted, captured, held hostage, imprisoned by enemies, or trapped by a captor.",
+   "false": "No character is kidnapped or held captive in this episode."
+  }
+ },
+ "y_theft": {
+  "ja": "盗み・強盗",
+  "axis": "crime",
+  "instructions": "In this episode, does a theft or robbery happen?",
+  "criteria": {
+   "true": "Something is stolen, a robbery or heist takes place, or characters try to recover stolen goods.",
+   "false": "No theft or robbery is part of this episode."
+  }
+ },
+ "y_shooting": {
+  "ja": "銃撃",
+  "axis": "crime",
+  "instructions": "In this episode, is someone shot with a gun?",
+  "criteria": {
+   "true": "A character fires a gun at someone and a person is shot or shot at during this episode.",
+   "false": "Nobody is shot in this episode."
+  }
+ },
+ "y_explosion_fire": {
+  "ja": "爆発・火事",
+  "axis": "crime",
+  "instructions": "In this episode, is there an explosion, bombing, or fire?",
+  "criteria": {
+   "true": "A bomb, explosion, or destructive fire happens during this episode.",
+   "false": "No explosion or destructive fire happens in this episode."
+  }
+ },
+ "y_disguise": {
+  "ja": "変装・なりすまし",
+  "axis": "crime",
+  "instructions": "In this episode, does a character go undercover, wear a disguise, or pretend to be someone else?",
+  "criteria": {
+   "true": "A character poses as another person, goes undercover, disguises themselves, or impersonates someone.",
+   "false": "No disguise or impersonation is part of this episode."
+  }
+ },
+ "y_accused_framed": {
+  "ja": "疑い・濡れ衣",
+  "axis": "crime",
+  "instructions": "In this episode, is a main character accused of or framed for something they may not have done?",
+  "criteria": {
+   "true": "A main character is suspected, blamed, accused, or framed for a crime or wrongdoing.",
+   "false": "No main character is accused or framed in this episode."
+  }
+ },
+ "y_drugs": {
+  "ja": "薬物",
+  "axis": "crime",
+  "instructions": "In this episode, are illegal drugs part of the story?",
+  "criteria": {
+   "true": "A character uses, sells, or is addicted to illegal drugs, or goes to rehab.",
+   "false": "Illegal drugs are not part of this episode's story."
+  }
+ },
+ "y_vampire": {
+  "ja": "吸血鬼",
+  "axis": "supernatural",
+  "instructions": "In this episode, do vampires appear?",
+  "criteria": {
+   "true": "Vampires are characters or threats in this episode.",
+   "false": "No vampires appear in this episode."
+  }
+ },
+ "y_werewolf": {
+  "ja": "狼男",
+  "axis": "supernatural",
+  "instructions": "In this episode, do werewolves appear?",
+  "criteria": {
+   "true": "Werewolves or wolf-like shapeshifters are characters or threats in this episode.",
+   "false": "No werewolves appear in this episode."
+  }
+ },
+ "y_demon": {
+  "ja": "悪魔・魔物",
+  "axis": "supernatural",
+  "instructions": "In this episode, do demons appear?",
+  "criteria": {
+   "true": "Demons or evil supernatural beings from an underworld are characters or threats in this episode.",
+   "false": "No demons appear in this episode."
+  }
+ },
+ "y_magic_spell": {
+  "ja": "魔法・呪文",
+  "axis": "supernatural",
+  "instructions": "In this episode, do characters use magic, spells, or witchcraft?",
+  "criteria": {
+   "true": "Characters cast spells, use magical powers, make potions, or practice witchcraft or sorcery.",
+   "false": "No magic or witchcraft is used in this episode."
+  }
+ },
+ "y_alien": {
+  "ja": "宇宙人・異星の生物",
+  "axis": "scifi",
+  "instructions": "In this episode, do aliens or alien creatures appear?",
+  "criteria": {
+   "true": "Beings from another planet, alien monsters, or alien technology are part of the story.",
+   "false": "No aliens appear in this episode."
+  }
+ },
+ "y_time_travel": {
+  "ja": "タイムトラベル・過去への旅",
+  "axis": "scifi",
+  "instructions": "In this episode, do characters travel in time or visit a historical era?",
+  "criteria": {
+   "true": "Characters travel to the past or future, change history, or the time machine lands in a historical period.",
+   "false": "No time travel or historical-era visit happens in this episode."
+  }
+ },
+ "y_alt_reality": {
+  "ja": "別の現実・夢の世界",
+  "axis": "scifi",
+  "instructions": "In this episode, are characters in an alternate reality, parallel world, or dream world?",
+  "criteria": {
+   "true": "Characters experience a parallel universe, an alternate timeline, a shared dream, or an illusion world.",
+   "false": "No alternate reality or dream world is part of this episode."
+  }
+ },
+ "y_robot_cyborg": {
+  "ja": "ロボット・サイボーグ",
+  "axis": "scifi",
+  "instructions": "In this episode, do robots, androids, or cyborgs appear?",
+  "criteria": {
+   "true": "Robots, androids, cyborgs such as Cybermen, or intelligent machines are part of the story.",
+   "false": "No robots or cyborgs appear in this episode."
+  }
+ },
+ "y_ghost": {
+  "ja": "幽霊・死者の霊",
+  "axis": "supernatural",
+  "instructions": "In this episode, do ghosts or spirits of the dead appear?",
+  "criteria": {
+   "true": "Ghosts, spirits of dead people, hauntings, or contact with the dead are part of the story.",
+   "false": "No ghosts or spirits appear in this episode."
+  }
+ },
+ "y_mind_control": {
+  "ja": "憑依・洗脳・記憶操作",
+  "axis": "supernatural",
+  "instructions": "In this episode, is a character possessed, mind-controlled, or have their memories altered?",
+  "criteria": {
+   "true": "A character is possessed, hypnotized, compelled, brainwashed, or has memories erased or changed.",
+   "false": "No possession or mind control happens in this episode."
+  }
+ },
+ "y_transformation": {
+  "ja": "変身",
+  "axis": "supernatural",
+  "instructions": "In this episode, is a character transformed into another form?",
+  "criteria": {
+   "true": "A character turns into an animal, creature, or object, is shrunk, or changes body or species.",
+   "false": "No character is transformed in this episode."
+  }
+ },
+ "y_powers_change": {
+  "ja": "能力の獲得・喪失",
+  "axis": "supernatural",
+  "instructions": "In this episode, does a character gain or lose special powers?",
+  "criteria": {
+   "true": "A character receives a new supernatural ability, or loses or has their powers taken away.",
+   "false": "No character gains or loses special powers in this episode."
+  }
+ },
+ "y_space_planet": {
+  "ja": "宇宙・他の惑星",
+  "axis": "scifi",
+  "instructions": "In this episode, does the story take place in space or on another planet?",
+  "criteria": {
+   "true": "Scenes take place on a spaceship, a space station, or a planet other than Earth.",
+   "false": "The story stays on Earth."
+  }
+ },
+ "y_prophecy_vision": {
+  "ja": "予言・予知",
+  "axis": "supernatural",
+  "instructions": "In this episode, does a prophecy or vision of the future drive the story?",
+  "criteria": {
+   "true": "A prophecy, premonition, or vision of future events shapes what characters do.",
+   "false": "No prophecy or vision of the future is part of this episode."
+  }
+ },
+ "y_war_battle": {
+  "ja": "戦争・戦闘",
+  "axis": "setting",
+  "instructions": "In this episode, is there a war or a battle between armed groups?",
+  "criteria": {
+   "true": "Armies, soldiers, warriors, or clans fight a battle, or a war is part of the story.",
+   "false": "No war or battle is part of this episode."
+  }
+ },
+ "y_royalty": {
+  "ja": "王族・宮廷",
+  "axis": "setting",
+  "instructions": "In this episode, do kings, queens, or a royal court play a role?",
+  "criteria": {
+   "true": "Kings, queens, princes, emperors, or a royal court are characters in the story.",
+   "false": "No royalty is part of this episode."
+  }
+ },
+ "y_spy_agency": {
+  "ja": "スパイ・政府機関",
+  "axis": "setting",
+  "instructions": "In this episode, are spies or government agents part of the story?",
+  "criteria": {
+   "true": "CIA, FBI, secret agents, or a government security agency take part in the story.",
+   "false": "No spies or government agents are part of this episode."
+  }
+ },
+ "y_job_change": {
+  "ja": "仕事の変化",
+  "axis": "work_school",
+  "instructions": "In this episode, does a character get, lose, or change a job?",
+  "criteria": {
+   "true": "A character is hired, fired, promoted, interviews for a job, quits, or takes a new position.",
+   "false": "No job change is part of this episode."
+  }
+ },
+ "y_high_school": {
+  "ja": "高校生活",
+  "axis": "work_school",
+  "instructions": "In this episode, is high school life part of the story?",
+  "criteria": {
+   "true": "Teenage students, classes, or events at a high school are part of the story.",
+   "false": "High school life is not part of this episode."
+  }
+ },
+ "y_college": {
+  "ja": "大学生活",
+  "axis": "work_school",
+  "instructions": "In this episode, is college or university life part of the story?",
+  "criteria": {
+   "true": "College students, classes, professors, fraternities or sororities, or campus life are part of the story.",
+   "false": "College life is not part of this episode."
+  }
+ },
+ "y_prom_dance": {
+  "ja": "プロム・ダンスパーティー",
+  "axis": "work_school",
+  "instructions": "In this episode, is there a prom, homecoming, school dance, or formal ball?",
+  "criteria": {
+   "true": "A prom, homecoming event, school dance, debutante ball, or masquerade ball takes place.",
+   "false": "No dance or ball takes place in this episode."
+  }
+ },
+ "y_sports": {
+  "ja": "スポーツの試合",
+  "axis": "work_school",
+  "instructions": "In this episode, do characters play or watch a sports game?",
+  "criteria": {
+   "true": "A sports game, match, or tournament (basketball, football, lacrosse, bowling, and so on) is part of the story.",
+   "false": "No sports game is part of this episode."
+  }
+ },
+ "y_election": {
+  "ja": "選挙・選挙運動",
+  "axis": "work_school",
+  "instructions": "In this episode, is there an election or political campaign?",
+  "criteria": {
+   "true": "An election, political campaign, or vote for an office or position is part of the story.",
+   "false": "No election or campaign is part of this episode."
+  }
+ },
+ "y_award_contest": {
+  "ja": "賞・コンテスト",
+  "axis": "work_school",
+  "instructions": "In this episode, does a character compete in a contest or receive an award?",
+  "criteria": {
+   "true": "A contest, competition, award ceremony, prize, or nomination is part of the story.",
+   "false": "No contest or award is part of this episode."
+  }
+ },
+ "y_performance": {
+  "ja": "舞台・歌・演奏",
+  "axis": "work_school",
+  "instructions": "In this episode, does a character perform for an audience?",
+  "criteria": {
+   "true": "A character sings, plays in a band, acts in a play or film, or performs on stage.",
+   "false": "No character performs for an audience in this episode."
+  }
+ },
+ "y_money_business": {
+  "ja": "お金・事業",
+  "axis": "work_school",
+  "instructions": "In this episode, is money trouble or a business venture a main story?",
+  "criteria": {
+   "true": "Characters start a business, invest, borrow or lend money, or struggle with money.",
+   "false": "Money and business ventures are not a main story in this episode."
+  }
+ },
+ "y_moving_home": {
+  "ja": "引っ越し・同居",
+  "axis": "family",
+  "instructions": "In this episode, does a character move to a new home or move in with someone?",
+  "criteria": {
+   "true": "A character moves in, moves out, finds a new apartment, or changes where they live.",
+   "false": "No change of home is part of this episode."
+  }
+ },
+ "y_trip_away": {
+  "ja": "旅行・遠出",
+  "axis": "setting",
+  "instructions": "In this episode, do main characters take a trip away from their usual town?",
+  "criteria": {
+   "true": "Main characters travel to another city, go on a road trip, a vacation, a weekend getaway, or a conference.",
+   "false": "The main characters stay in their usual town or world."
+  }
+ },
+ "y_party": {
+  "ja": "パーティー",
+  "axis": "occasion",
+  "instructions": "In this episode, is a party held?",
+  "criteria": {
+   "true": "A party, celebration, shower, or similar social gathering takes place.",
+   "false": "No party takes place in this episode."
+  }
+ },
+ "y_birthday": {
+  "ja": "誕生日",
+  "axis": "occasion",
+  "instructions": "In this episode, is a character's birthday celebrated?",
+  "criteria": {
+   "true": "A birthday, birthday party, or birthday present is part of the story.",
+   "false": "No birthday is part of this episode."
+  }
+ },
+ "y_holiday": {
+  "ja": "祝日のエピソード",
+  "axis": "occasion",
+  "instructions": "Is this episode set around a holiday?",
+  "criteria": {
+   "true": "The story takes place at Christmas, Hanukkah, Halloween, Thanksgiving, Valentine's Day, New Year, or another holiday.",
+   "false": "The episode is not set around a holiday."
+  }
+ },
+ "y_prank_bet": {
+  "ja": "いたずら・賭け",
+  "axis": "occasion",
+  "instructions": "In this episode, does a character play a prank or make a bet?",
+  "criteria": {
+   "true": "A practical joke, prank, trick on someone, or wager is part of the story.",
+   "false": "No prank or bet is part of this episode."
+  }
+ },
+ "y_animal": {
+  "ja": "動物",
+  "axis": "setting",
+  "instructions": "In this episode, does an animal play a role in the story?",
+  "criteria": {
+   "true": "A pet, horse, dog, farm animal, or other animal matters to the plot.",
+   "false": "No animal matters to this episode's plot."
+  }
+ },
+ "y_vehicle_crash": {
+  "ja": "交通事故",
+  "axis": "death_health",
+  "instructions": "In this episode, is there a car crash or someone hit by a vehicle?",
+  "criteria": {
+   "true": "A car accident, crash, or someone being run over is part of the story.",
+   "false": "No vehicle crash is part of this episode."
+  }
+ },
+ "y_flashback": {
+  "ja": "回想・過去の場面",
+  "axis": "structure",
+  "instructions": "Does this episode show scenes from the characters' past?",
+  "criteria": {
+   "true": "The episode includes flashbacks, scenes set years earlier, or a parallel story in the characters' past.",
+   "false": "The episode tells its story in the present without flashbacks."
+  }
+ },
+ "y_lookalike": {
+  "ja": "そっくりさん・双子",
+  "axis": "supernatural",
+  "instructions": "In this episode, does a twin, double, or lookalike of a character appear?",
+  "criteria": {
+   "true": "A twin, doppelganger, parallel version, impostor double, or person who looks just like someone is part of the story.",
+   "false": "No twin or lookalike is part of this episode."
+  }
+ },
+ "y_religion": {
+  "ja": "宗教",
+  "axis": "setting",
+  "instructions": "In this episode, is religion part of the story?",
+  "criteria": {
+   "true": "A church, priest, cult, religious group, faith, or religious holiday matters to the story.",
+   "false": "Religion is not part of this episode's story."
+  }
+ },
+ "ch_show": {
+  "ja": "どのテレビシリーズか（約55）",
+  "type": "choice",
+  "instructions": "Which TV series is this episode from? Use the character names and places to pick the matching series.",
+  "criteria": {
+   "doctor_who_classic": "Classic Doctor Who (1963-1989): the Doctor with companions such as Susan, Ian, Barbara, Vicki, Steven, Polly, Ben, Jamie, Zoe, Jo, Sarah Jane, Leela, Romana, Tegan, Nyssa, Turlough, Peri, Mel, Ace, or the Brigadier and UNIT.",
+   "doctor_who_new": "Revived Doctor Who (2005 onward): the Doctor with Rose, Mickey, Jackie, Martha, Donna, Captain Jack, Amy, Rory, River Song, Clara, or Bill.",
+   "frasier": "Frasier: Frasier Crane, Niles, Martin, Daphne, Roz; KACL radio, Seattle, Cafe Nervosa.",
+   "friends": "Friends: Ross, Rachel, Monica, Chandler, Joey, Phoebe; Central Perk, New York.",
+   "the_office": "The Office: Michael Scott, Dwight, Jim, Pam, Andy, Ryan; Dunder Mifflin, Scranton.",
+   "big_bang_theory": "The Big Bang Theory: Sheldon, Leonard, Penny, Howard, Raj, Amy, Bernadette; Pasadena, Caltech.",
+   "one_tree_hill": "One Tree Hill: Lucas, Nathan, Haley, Peyton, Brooke, Dan, Mouth, Skills; Tree Hill, basketball.",
+   "charmed": "Charmed: witch sisters Prue, Piper, Phoebe, Paige Halliwell, with Leo, Cole, Wyatt, Chris, Billie; demons, Whitelighters, the Manor.",
+   "csi": "CSI: Crime Scene Investigation: Grissom, Catherine, Warrick, Nick, Sara, Greg, Brass; Las Vegas crime lab.",
+   "gilmore_girls": "Gilmore Girls: Lorelai, Rory, Luke, Emily, Richard, Lane, Sookie, Paris, Jess, Dean, Logan; Stars Hollow.",
+   "himym": "How I Met Your Mother: Ted, Marshall, Lily, Robin, Barney; future Ted narrates to his kids; MacLaren's bar.",
+   "vampire_diaries": "The Vampire Diaries: Elena, Stefan, Damon, Caroline, Bonnie, Jeremy, Matt, Tyler, Katherine; Mystic Falls.",
+   "buffy": "Buffy the Vampire Slayer: Buffy, Willow, Xander, Giles, Angel, Spike, Cordelia, Anya, Faith; Sunnydale.",
+   "dawsons_creek": "Dawson's Creek: Dawson, Joey Potter, Pacey, Jen, Jack, Andie, Grams; Capeside.",
+   "degrassi": "Degrassi: The Next Generation: Emma, Manny, Snake, Spike, J.T., Toby, Craig, Ellie, Paige, Spinner, Jimmy, Marco, Sean, Liberty.",
+   "bones": "Bones: Temperance Brennan, Seeley Booth, Angela, Hodgins, Zack, Cam, Sweets; the Jeffersonian lab.",
+   "alias": "Alias: Sydney Bristow, Jack Bristow, Vaughn, Sloane, Sark, Nadia, Dixon; CIA, SD-6, APO, Rambaldi.",
+   "once_upon_a_time": "Once Upon a Time: Emma Swan, Regina, Snow White/Mary Margaret, David/Charming, Henry, Mr. Gold/Rumplestiltskin, Hook, Belle; Storybrooke.",
+   "ncis": "NCIS: Gibbs, Tony DiNozzo, Kate, Ziva, McGee, Abby, Ducky; naval crime investigators.",
+   "the_oc": "The O.C.: Ryan, Seth, Marissa, Summer, Sandy, Kirsten, Julie Cooper, Taylor; Newport Beach.",
+   "greys_anatomy": "Grey's Anatomy: Meredith Grey, Derek, Cristina, Izzie, George, Alex, Bailey, Burke, Callie, Addison; Seattle Grace Hospital.",
+   "angel": "Angel: Angel, Cordelia, Wesley, Gunn, Fred, Lorne, Connor; Wolfram & Hart, Los Angeles.",
+   "veronica_mars": "Veronica Mars: Veronica, Keith Mars, Logan, Wallace, Weevil, Mac, Piz, Sheriff Lamb; Neptune.",
+   "justified": "Justified: Deputy Marshal Raylan Givens, Boyd Crowder, Ava, Art Mullen, Arlo; Harlan, Kentucky.",
+   "queer_as_folk": "Queer as Folk: Brian, Michael, Justin, Emmett, Ted, Lindsay, Melanie, Debbie; Pittsburgh.",
+   "roswell": "Roswell: Liz, Max, Michael, Isabel, Maria, Kyle, Alex, Tess; teenage aliens in Roswell.",
+   "merlin": "Merlin: Merlin, Arthur, Gaius, Gwen, Morgana, Uther, the Great Dragon; Camelot.",
+   "teen_wolf": "Teen Wolf: Scott McCall, Stiles, Derek, Allison, Lydia, Isaac, Malia, Kira, Peter; Beacon Hills.",
+   "the_originals": "The Originals: Klaus, Elijah, Rebekah, Hayley, Marcel, Davina, Camille; New Orleans.",
+   "true_blood": "True Blood: Sookie Stackhouse, Bill, Eric, Jason, Tara, Lafayette, Sam, Jessica; Bon Temps.",
+   "the_mentalist": "The Mentalist: Patrick Jane, Lisbon, Cho, Rigsby, Van Pelt; the CBI, Red John.",
+   "greek": "Greek: Casey, Rusty, Cappie, Evan, Ashleigh, Frannie; ZBZ and Kappa Tau at college.",
+   "torchwood": "Torchwood: Captain Jack Harkness, Gwen, Ianto, Owen, Toshiko, Rhys; Cardiff, the Hub.",
+   "salem": "Salem: Mary Sibley, John Alden, Tituba, Cotton Mather, Mercy Lewis; witches in colonial Salem.",
+   "the_l_word": "The L Word: Bette, Tina, Alice, Shane, Jenny, Dana, Kit, Helena; The Planet, Los Angeles.",
+   "heartland": "Heartland: Amy Fleming, Ty, Lou, Jack, Tim, Georgie, Caleb; a horse ranch in Alberta.",
+   "childrens_hospital": "Childrens Hospital: Owen, Lola, Sy, Cat Black, Glenn, Blake, Valerie; a parody hospital comedy.",
+   "downton_abbey": "Downton Abbey: the Crawley family (Robert, Mary, Edith, Sybil, Matthew, Violet) and servants (Carson, Bates, Anna, Mrs Hughes, Daisy, Thomas).",
+   "glee": "Glee: Rachel, Finn, Kurt, Will Schuester, Sue Sylvester, Mercedes; McKinley High glee club.",
+   "the_4400": "The 4400: Tom Baldwin, Diana Skouris, Shawn, Kyle, Maia, Jordan Collier; returnees with abilities, NTAC.",
+   "walking_dead": "The Walking Dead: Rick Grimes, Daryl, Carol, Glenn, Maggie, Michonne, Carl; zombie apocalypse.",
+   "the_100": "The 100: Clarke, Bellamy, Octavia, Finn, Raven, Abby; teens sent from the Ark to post-apocalyptic Earth.",
+   "tyrant": "Tyrant: Barry (Bassam) Al-Fayeed, Jamal, Molly, Leila; the country of Abbudin.",
+   "gossip_girl": "Gossip Girl: Serena, Blair, Dan, Nate, Chuck, Jenny, Lily, Rufus; Upper East Side.",
+   "schitts_creek": "Schitt's Creek: Johnny, Moira, David, Alexis Rose, Stevie, Roland; the town motel.",
+   "trailer_park_boys": "Trailer Park Boys: Ricky, Julian, Bubbles, Mr. Lahey, Randy; Sunnyvale Trailer Park.",
+   "married": "Married: Russ and Lina Bowman, AJ, Jess; a married couple's comedy.",
+   "reign": "Reign: Mary Queen of Scots, Francis, Bash, Catherine de' Medici, King Henry, Nostradamus; the French court.",
+   "game_of_thrones": "Game of Thrones: Jon Snow, Daenerys, Tyrion, Cersei, Arya, Sansa; Westeros.",
+   "scandal": "Scandal: Olivia Pope, Fitz, Cyrus, Mellie, Jake, Huck, Abby, Quinn; Washington crisis management.",
+   "friday_night_lights": "Friday Night Lights: Coach Eric Taylor, Tami, Julie, Matt Saracen, Tim Riggins, Landry, Vince; Dillon, Texas football.",
+   "my_little_pony": "My Little Pony: Friendship Is Magic: Twilight Sparkle, Applejack, Rainbow Dash, Rarity, Fluttershy, Pinkie Pie; Ponyville.",
+   "mars": "Mars: the 2033 Daedalus crew mission to Mars, mixed with present-day documentary segments.",
+   "lucifer": "Lucifer: Lucifer Morningstar, Chloe Decker, Maze, Amenadiel, Dan; Los Angeles police cases.",
+   "youre_the_worst": "You're the Worst: Jimmy, Gretchen, Edgar, Lindsay; Los Angeles comedy.",
+   "other_show": "A TV series not listed above.",
+   "none": "The series cannot be told from this episode."
+  },
+  "null": [
+   "none"
+  ]
+ },
+ "ch_dw_doctor": {
+  "ja": "Doctor Who：どのドクターの時代か（順序つき）",
+  "type": "choice",
+  "instructions": "If this episode is from Doctor Who, which Doctor's era is it? Use the companions and other recurring characters to decide.",
+  "criteria": {
+   "doc1": "First Doctor era: companions Susan, Ian, Barbara, Vicki, Steven, Dodo, Polly, Ben.",
+   "doc2": "Second Doctor era: companions Jamie, Polly, Ben, Victoria, Zoe.",
+   "doc3": "Third Doctor era: Liz Shaw, Jo Grant, Sarah Jane, the Brigadier and UNIT on Earth, the Master.",
+   "doc4": "Fourth Doctor era: Sarah Jane, Harry, Leela, K9, Romana, Adric.",
+   "doc5": "Fifth Doctor era: Adric, Nyssa, Tegan, Turlough, Kamelion, Peri.",
+   "doc6": "Sixth Doctor era: Peri, Mel.",
+   "doc7": "Seventh Doctor era: Mel, Ace.",
+   "doc9": "Ninth Doctor era: Rose, Mickey, Jackie, Captain Jack.",
+   "doc10": "Tenth Doctor era: Rose, Martha, Donna.",
+   "doc11": "Eleventh Doctor era: Amy, Rory, River Song, Clara.",
+   "doc12": "Twelfth Doctor era: Clara, Bill, Nardole.",
+   "doc13": "Thirteenth Doctor era: Yaz, Ryan, Graham.",
+   "none": "Not a Doctor Who episode, or the era cannot be told."
+  },
+  "ordered": [
+   "doc1",
+   "doc2",
+   "doc3",
+   "doc4",
+   "doc5",
+   "doc6",
+   "doc7",
+   "doc9",
+   "doc10",
+   "doc11",
+   "doc12",
+   "doc13"
+  ],
+  "null": [
+   "none"
+  ]
+ },
+ "ch_dw_adversary": {
+  "ja": "Doctor Who／Torchwood：主な敵",
+  "type": "choice",
+  "instructions": "If this is a Doctor Who or Torchwood story, which enemy is the main threat in this episode?",
+  "criteria": {
+   "daleks": "The Daleks or Davros.",
+   "cybermen": "The Cybermen or a Cyberman conversion.",
+   "the_master": "The Master (or Missy).",
+   "ice_warriors": "The Ice Warriors from Mars.",
+   "silurians_sea_devils": "Silurians or Sea Devils, ancient reptile people of Earth.",
+   "sontarans": "The Sontarans or Rutans.",
+   "autons_nestene": "Autons, living plastic, or the Nestene Consciousness.",
+   "weeping_angels": "The Weeping Angels or the Silence.",
+   "ood_other_new": "Another monster of revived Doctor Who, such as the Ood, Slitheen, Reapers, or the Mire.",
+   "other_alien_race": "Another named alien race, monster, or entity, such as the Krotons, Dominators, Ogrons, Krynoid, or Fendahl.",
+   "human_villain": "A human villain, scheming officials, or rebels, with no alien enemy.",
+   "none": "Not a Doctor Who or Torchwood story, or no enemy can be told."
+  },
+  "null": [
+   "none"
+  ]
+ },
+ "ch_main_character": {
+  "ja": "主筋の中心人物（主要シリーズ別）",
+  "type": "choice",
+  "instructions": "Whose story is the main plot of this episode? Pick the single main character at the center of the episode's biggest storyline.",
+  "criteria": {
+   "frasier_frasier": "Frasier: Frasier Crane.",
+   "frasier_niles": "Frasier: Niles.",
+   "frasier_martin": "Frasier: Martin.",
+   "frasier_daphne": "Frasier: Daphne.",
+   "frasier_roz": "Frasier: Roz.",
+   "friends_ross": "Friends: Ross.",
+   "friends_rachel": "Friends: Rachel.",
+   "friends_monica": "Friends: Monica.",
+   "friends_chandler": "Friends: Chandler.",
+   "friends_joey": "Friends: Joey.",
+   "friends_phoebe": "Friends: Phoebe.",
+   "office_michael": "The Office: Michael.",
+   "office_dwight": "The Office: Dwight.",
+   "office_jim_pam": "The Office: Jim or Pam.",
+   "office_other": "The Office: Andy, Ryan, Erin, or another office worker.",
+   "bbt_sheldon": "The Big Bang Theory: Sheldon.",
+   "bbt_leonard_penny": "The Big Bang Theory: Leonard or Penny.",
+   "bbt_howard_bernadette": "The Big Bang Theory: Howard or Bernadette.",
+   "bbt_raj": "The Big Bang Theory: Raj.",
+   "bbt_amy": "The Big Bang Theory: Amy.",
+   "oth_lucas": "One Tree Hill: Lucas.",
+   "oth_nathan_haley": "One Tree Hill: Nathan or Haley.",
+   "oth_peyton": "One Tree Hill: Peyton.",
+   "oth_brooke": "One Tree Hill: Brooke.",
+   "oth_other": "One Tree Hill: Dan, Mouth, Skills, Quinn, or another character.",
+   "charmed_prue": "Charmed: Prue.",
+   "charmed_piper": "Charmed: Piper.",
+   "charmed_phoebe": "Charmed: Phoebe.",
+   "charmed_paige": "Charmed: Paige.",
+   "charmed_leo": "Charmed: Leo.",
+   "gilmore_lorelai": "Gilmore Girls: Lorelai.",
+   "gilmore_rory": "Gilmore Girls: Rory.",
+   "gilmore_luke": "Gilmore Girls: Luke.",
+   "gilmore_emily_richard": "Gilmore Girls: Emily or Richard.",
+   "gilmore_lane": "Gilmore Girls: Lane.",
+   "himym_ted": "How I Met Your Mother: Ted.",
+   "himym_barney": "How I Met Your Mother: Barney.",
+   "himym_marshall_lily": "How I Met Your Mother: Marshall or Lily.",
+   "himym_robin": "How I Met Your Mother: Robin.",
+   "tvd_elena": "The Vampire Diaries: Elena.",
+   "tvd_stefan": "The Vampire Diaries: Stefan.",
+   "tvd_damon": "The Vampire Diaries: Damon.",
+   "tvd_caroline": "The Vampire Diaries: Caroline.",
+   "tvd_other": "The Vampire Diaries: Katherine, Bonnie, Jeremy, Klaus, or another character.",
+   "buffy_buffy": "Buffy the Vampire Slayer: Buffy.",
+   "buffy_friends": "Buffy the Vampire Slayer: Willow, Xander, Giles, Cordelia, or another Scooby.",
+   "dawson_dawson": "Dawson's Creek: Dawson.",
+   "dawson_joey": "Dawson's Creek: Joey.",
+   "dawson_pacey": "Dawson's Creek: Pacey.",
+   "dawson_jen": "Dawson's Creek: Jen.",
+   "dawson_other": "Dawson's Creek: Jack, Andie, Audrey, or another character.",
+   "degrassi_emma": "Degrassi: Emma.",
+   "degrassi_other": "Degrassi: Manny, Paige, Spinner, Snake, Jimmy, or another student.",
+   "oc_ryan": "The O.C.: Ryan.",
+   "oc_seth_summer": "The O.C.: Seth or Summer.",
+   "oc_marissa": "The O.C.: Marissa.",
+   "oc_parents": "The O.C.: Sandy, Kirsten, Julie, or another adult.",
+   "greys_meredith": "Grey's Anatomy: Meredith.",
+   "greys_other": "Grey's Anatomy: Cristina, Izzie, George, Alex, or an attending surgeon.",
+   "none": "The episode is from another series, or no single main character can be told."
+  },
+  "null": [
+   "none"
+  ]
+ },
+ "ch_genre": {
+  "ja": "ジャンル",
+  "type": "choice",
+  "instructions": "What genre is this episode?",
+  "criteria": {
+   "sitcom": "Comedy series about friends, family, or coworkers.",
+   "teen_drama": "Drama about teenagers or college students and their relationships.",
+   "adult_relationship_drama": "Drama about adults' relationships, family, or community life.",
+   "crime_procedural": "Crime investigation series where police or forensic investigators solve cases.",
+   "medical": "Hospital or medical series.",
+   "supernatural_drama": "Drama with witches, vampires, werewolves, demons, or other magic in the modern world.",
+   "fantasy_fairytale": "Fantasy or fairy-tale world with kingdoms, knights, and magic.",
+   "science_fiction": "Science fiction with aliens, time travel, spaceships, or future technology.",
+   "spy_action": "Spy, agent, or action thriller.",
+   "western_rural": "Rural drama about outlaws, lawmen, ranches, or small-town crime.",
+   "period_drama": "Historical drama set in an earlier century.",
+   "animation_kids": "Animated series for children.",
+   "docudrama": "Mix of drama and documentary.",
+   "none": "Genre cannot be told."
+  },
+  "null": [
+   "none"
+  ]
+ },
+ "ch_setting": {
+  "ja": "主な舞台の種類",
+  "type": "choice",
+  "instructions": "Where does most of the action in this episode take place?",
+  "criteria": {
+   "home_apartment": "Characters' homes or apartments.",
+   "office_workplace": "An office or company workplace.",
+   "radio_tv_station": "A radio or TV station.",
+   "hospital": "A hospital or clinic.",
+   "crime_lab_police": "A crime lab, police station, or crime scenes.",
+   "high_school": "A high school.",
+   "college_campus": "A college campus, dorm, or fraternity house.",
+   "cafe_bar_restaurant": "A cafe, bar, diner, or restaurant.",
+   "small_town": "Around a small town.",
+   "big_city_streets": "Around a big city, on the move.",
+   "hotel_resort_trip": "A hotel, resort, cottage, or travel destination.",
+   "castle_kingdom": "A castle, palace, or medieval kingdom.",
+   "forest_wilderness": "Forest, countryside, or wilderness.",
+   "ranch_farm": "A ranch or farm.",
+   "prison": "A prison.",
+   "military_base": "A military base, bunker, or research facility.",
+   "spaceship_station": "A spaceship or space station.",
+   "alien_planet": "An alien planet.",
+   "magical_realm": "A magical realm, underworld, or other world.",
+   "none": "The main setting cannot be told."
+  },
+  "null": [
+   "none"
+  ]
+ },
+ "ch_era": {
+  "ja": "物語の時代（順序つき）",
+  "type": "choice",
+  "instructions": "In what time period is this episode's story set?",
+  "criteria": {
+   "ancient": "Ancient times, before about 500 AD (such as ancient Rome).",
+   "medieval": "Medieval times or a medieval-style fantasy world.",
+   "early_modern": "About 1500 to 1800 (such as Renaissance courts or colonial America).",
+   "c19": "The 1800s.",
+   "early_c20": "About 1900 to 1945, including the World Wars.",
+   "late_c20": "About 1946 to 1989.",
+   "contemporary": "The present day of the show's airing (1990s onward).",
+   "near_future": "The near future, within about a century.",
+   "far_future": "The far future or a distant space age.",
+   "none": "The time period cannot be told."
+  },
+  "ordered": [
+   "ancient",
+   "medieval",
+   "early_modern",
+   "c19",
+   "early_c20",
+   "late_c20",
+   "contemporary",
+   "near_future",
+   "far_future"
+  ],
+  "null": [
+   "none"
+  ]
+ },
+ "ch_creature": {
+  "ja": "主な超自然・異星の存在",
+  "type": "choice",
+  "instructions": "In this episode, what kind of supernatural or alien being is most important to the story?",
+  "criteria": {
+   "vampire": "Vampires.",
+   "werewolf": "Werewolves or wolf shapeshifters.",
+   "witch_sorcerer": "Witches, warlocks, or sorcerers.",
+   "demon": "Demons.",
+   "angel_guardian": "Angels, Whitelighters, Elders, or guardian beings.",
+   "ghost_spirit": "Ghosts or spirits of the dead.",
+   "fairy_tale_being": "Fairy-tale or mythic beings such as fairies, mermaids, dragons, leprechauns, or gods.",
+   "alien": "Aliens or alien monsters.",
+   "robot_cyborg": "Robots, cyborgs, or Cybermen.",
+   "zombie": "Zombies or the living dead.",
+   "human_with_powers": "Humans with special powers such as telepathy or visions.",
+   "none": "No supernatural or alien beings are in this episode."
+  },
+  "null": [
+   "none"
+  ]
+ },
+ "ch_occasion": {
+  "ja": "中心となる行事・出来事",
+  "type": "choice",
+  "instructions": "Which special occasion or event is central to this episode?",
+  "criteria": {
+   "wedding": "A wedding.",
+   "funeral": "A funeral, wake, or memorial.",
+   "birth": "A birth.",
+   "birthday": "A birthday.",
+   "christmas": "Christmas or Hanukkah.",
+   "halloween": "Halloween.",
+   "thanksgiving": "Thanksgiving.",
+   "valentines": "Valentine's Day or an anniversary.",
+   "school_dance": "A prom, homecoming, school dance, or formal ball.",
+   "graduation_exam": "A graduation, final exams, or a school fair.",
+   "party": "A party or celebration of another kind.",
+   "sports_game": "A sports game or tournament.",
+   "performance_show": "A concert, play, gig, or stage show.",
+   "award_contest": "An award ceremony or contest.",
+   "conference_convention": "A conference, convention, or business trip.",
+   "election": "An election or campaign event.",
+   "trial_hearing": "A trial or hearing.",
+   "none": "No special occasion is central."
+  },
+  "null": [
+   "none"
+  ]
+ },
+ "ch_case_milieu": {
+  "ja": "事件・捜査の舞台となる世界",
+  "type": "choice",
+  "instructions": "If this episode has a crime case, which world does the victim or the case come from?",
+  "criteria": {
+   "sports": "Sports: athletes, teams, coaches, or wrestling.",
+   "entertainment": "Entertainment: actors, TV, music, conventions, or fans.",
+   "science_medicine": "Science or medicine: labs, researchers, doctors, or psychics.",
+   "military_navy": "Military or navy personnel.",
+   "religion_cemetery": "A church, priests, cemetery, or religious group.",
+   "school_university": "A school, university, fraternity, or students.",
+   "business_sales": "Business, sales, or a company.",
+   "gambling_casino": "Casinos, gambling, or betting.",
+   "sex_work_nightlife": "Strip clubs, sex work, or nightlife.",
+   "organized_crime_drugs": "Drug dealers, gangs, mobsters, or organized crime.",
+   "police_law": "Police officers, lawyers, prisoners, or bounty hunters.",
+   "wealthy_society": "Wealthy socialites or high society.",
+   "rural_animals": "Farms, animals, or rural communities.",
+   "family_domestic": "A family, spouses, or a home.",
+   "history_treasure": "Old remains, treasure, or a historic artifact.",
+   "none": "No crime case in this episode, or its world cannot be told."
+  },
+  "null": [
+   "none"
+  ]
+ }
+}

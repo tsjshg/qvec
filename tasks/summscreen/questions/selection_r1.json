@@ -1,0 +1,504 @@
+{
+ "chosen": [
+  "y_wedding",
+  "y_proposal",
+  "y_breakup",
+  "y_new_romance",
+  "y_infidelity",
+  "y_sex_hookup",
+  "y_love_rivalry",
+  "y_same_sex_romance",
+  "y_pregnancy",
+  "y_birth",
+  "y_family_visit",
+  "y_lost_relative",
+  "y_child_role",
+  "y_character_death",
+  "y_murder_investigation",
+  "y_serial_killer",
+  "y_funeral_grief",
+  "y_hospital",
+  "y_serious_illness",
+  "y_cold_flu",
+  "y_injury",
+  "y_outbreak_disaster",
+  "y_arrest",
+  "y_prison",
+  "y_court_legal",
+  "y_captive",
+  "y_theft",
+  "y_shooting",
+  "y_explosion_fire",
+  "y_disguise",
+  "y_accused_framed",
+  "y_drugs",
+  "y_vampire",
+  "y_werewolf",
+  "y_demon",
+  "y_magic_spell",
+  "y_alien",
+  "y_time_travel",
+  "y_alt_reality",
+  "y_robot_cyborg",
+  "y_ghost",
+  "y_mind_control",
+  "y_transformation",
+  "y_powers_change",
+  "y_space_planet",
+  "y_prophecy_vision",
+  "y_war_battle",
+  "y_royalty",
+  "y_spy_agency",
+  "y_job_change",
+  "y_high_school",
+  "y_college",
+  "y_prom_dance",
+  "y_sports",
+  "y_election",
+  "y_award_contest",
+  "y_performance",
+  "y_money_business",
+  "y_moving_home",
+  "y_trip_away",
+  "y_party",
+  "y_birthday",
+  "y_holiday",
+  "y_prank_bet",
+  "y_animal",
+  "y_vehicle_crash",
+  "y_flashback",
+  "y_lookalike",
+  "y_religion",
+  "ch_show",
+  "ch_dw_doctor",
+  "ch_dw_adversary",
+  "ch_genre",
+  "ch_setting",
+  "ch_era",
+  "ch_creature",
+  "ch_occasion",
+  "ch_case_milieu"
+ ],
+ "history": [
+  {
+   "n": 79,
+   "removed": null,
+   "dev": 0.8530975935828877,
+   "tune": 0.874517322440171
+  },
+  {
+   "n": 78,
+   "removed": "ch_main_character",
+   "dev": 0.8662696715049657,
+   "tune": 0.8883312816293183
+  },
+  {
+   "n": 77,
+   "removed": "ch_genre",
+   "dev": 0.8732266219619161,
+   "tune": 0.8882587179114847
+  },
+  {
+   "n": 76,
+   "removed": "y_prank_bet",
+   "dev": 0.876917328042328,
+   "tune": 0.8832381953340879
+  },
+  {
+   "n": 75,
+   "removed": "ch_era",
+   "dev": 0.880240253411306,
+   "tune": 0.8847156717334759
+  },
+  {
+   "n": 74,
+   "removed": "ch_creature",
+   "dev": 0.8825012395012395,
+   "tune": 0.8827374323665124
+  },
+  {
+   "n": 73,
+   "removed": "y_space_planet",
+   "dev": 0.8844973544973546,
+   "tune": 0.8825948449835688
+  },
+  {
+   "n": 72,
+   "removed": "y_birth",
+   "dev": 0.8861640211640213,
+   "tune": 0.8856151925884862
+  },
+  {
+   "n": 71,
+   "removed": "y_hospital",
+   "dev": 0.8881501322751323,
+   "tune": 0.8838859994275423
+  },
+  {
+   "n": 70,
+   "removed": "y_birthday",
+   "dev": 0.8895390211640211,
+   "tune": 0.8848941406433987
+  },
+  {
+   "n": 69,
+   "removed": "y_same_sex_romance",
+   "dev": 0.8928723544973544,
+   "tune": 0.8808684556459038
+  },
+  {
+   "n": 68,
+   "removed": "y_drugs",
+   "dev": 0.8957612433862435,
+   "tune": 0.8769119769119769
+  },
+  {
+   "n": 67,
+   "removed": "y_serious_illness",
+   "dev": 0.8970707671957672,
+   "tune": 0.875254638033804
+  },
+  {
+   "n": 66,
+   "removed": "y_outbreak_disaster",
+   "dev": 0.8977056878306878,
+   "tune": 0.8751717043260069
+  },
+  {
+   "n": 65,
+   "removed": "y_demon",
+   "dev": 0.8978167989417989,
+   "tune": 0.8779917230807438
+  },
+  {
+   "n": 64,
+   "removed": "y_sports",
+   "dev": 0.8980732091982092,
+   "tune": 0.8804449801677664
+  },
+  {
+   "n": 63,
+   "removed": "y_arrest",
+   "dev": 0.8998509869759869,
+   "tune": 0.8784677960493984
+  },
+  {
+   "n": 62,
+   "removed": "y_werewolf",
+   "dev": 0.9012398758648759,
+   "tune": 0.8754089999429993
+  },
+  {
+   "n": 61,
+   "removed": "y_prom_dance",
+   "dev": 0.9012398758648759,
+   "tune": 0.8753154643886011
+  },
+  {
+   "n": 60,
+   "removed": "y_holiday",
+   "dev": 0.9007240028490029,
+   "tune": 0.8767991439138236
+  },
+  {
+   "n": 59,
+   "removed": "y_spy_agency",
+   "dev": 0.9002001933251934,
+   "tune": 0.8742556932991563
+  },
+  {
+   "n": 58,
+   "removed": "y_shooting",
+   "dev": 0.9007326007326006,
+   "tune": 0.8719014788991315
+  },
+  {
+   "n": 57,
+   "removed": "y_flashback",
+   "dev": 0.9004310134310134,
+   "tune": 0.8715533889124393
+  },
+  {
+   "n": 56,
+   "removed": "y_explosion_fire",
+   "dev": 0.9004195665445665,
+   "tune": 0.8687381444799842
+  },
+  {
+   "n": 55,
+   "removed": "y_magic_spell",
+   "dev": 0.8997714183964183,
+   "tune": 0.8692327043217252
+  },
+  {
+   "n": 54,
+   "removed": "y_alien",
+   "dev": 0.899010582010582,
+   "tune": 0.8691273415728324
+  },
+  {
+   "n": 53,
+   "removed": "y_mind_control",
+   "dev": 0.8993503256003256,
+   "tune": 0.8695771541214815
+  },
+  {
+   "n": 52,
+   "removed": "y_captive",
+   "dev": 0.8977091149591149,
+   "tune": 0.8703698708149746
+  },
+  {
+   "n": 51,
+   "removed": "y_pregnancy",
+   "dev": 0.8962156084656085,
+   "tune": 0.8689033600754669
+  },
+  {
+   "n": 50,
+   "removed": "y_disguise",
+   "dev": 0.8952974155474154,
+   "tune": 0.8731933043876663
+  },
+  {
+   "n": 49,
+   "removed": "y_powers_change",
+   "dev": 0.8936902726902726,
+   "tune": 0.8711156951265755
+  },
+  {
+   "n": 48,
+   "removed": "y_vampire",
+   "dev": 0.8925791615791616,
+   "tune": 0.8726045343788899
+  },
+  {
+   "n": 47,
+   "removed": "y_royalty",
+   "dev": 0.8906831178081177,
+   "tune": 0.8740464201146694
+  },
+  {
+   "n": 46,
+   "removed": "y_alt_reality",
+   "dev": 0.8895860865713807,
+   "tune": 0.8738397889479146
+  },
+  {
+   "n": 45,
+   "removed": "y_party",
+   "dev": 0.8885822385675326,
+   "tune": 0.8664604930183567
+  },
+  {
+   "n": 44,
+   "removed": "y_sex_hookup",
+   "dev": 0.8899871207224148,
+   "tune": 0.8665660954607541
+  },
+  {
+   "n": 43,
+   "removed": "y_animal",
+   "dev": 0.889804137039431,
+   "tune": 0.8546203930766426
+  },
+  {
+   "n": 42,
+   "removed": "y_proposal",
+   "dev": 0.8884522851875793,
+   "tune": 0.8556326272371462
+  },
+  {
+   "n": 41,
+   "removed": "y_election",
+   "dev": 0.8851189518542459,
+   "tune": 0.8527363555842964
+  },
+  {
+   "n": 40,
+   "removed": "y_award_contest",
+   "dev": 0.8822567214920156,
+   "tune": 0.8455396482844553
+  },
+  {
+   "n": 39,
+   "removed": "y_vehicle_crash",
+   "dev": 0.8796815281668222,
+   "tune": 0.8436077579422471
+  },
+  {
+   "n": 38,
+   "removed": "y_serial_killer",
+   "dev": 0.8764918599918599,
+   "tune": 0.8421652917371697
+  },
+  {
+   "n": 37,
+   "removed": "y_character_death",
+   "dev": 0.8760288970288971,
+   "tune": 0.8381563952038729
+  },
+  {
+   "n": 36,
+   "removed": "y_funeral_grief",
+   "dev": 0.8730844525844524,
+   "tune": 0.8319280581717308
+  },
+  {
+   "n": 35,
+   "removed": "y_child_role",
+   "dev": 0.8727112332112331,
+   "tune": 0.8230882701209109
+  },
+  {
+   "n": 34,
+   "removed": "y_injury",
+   "dev": 0.8713690476190475,
+   "tune": 0.8211720572449918
+  },
+  {
+   "n": 33,
+   "removed": "y_ghost",
+   "dev": 0.8689587912087912,
+   "tune": 0.8185286935286935
+  },
+  {
+   "n": 32,
+   "removed": "y_prison",
+   "dev": 0.8669960317460317,
+   "tune": 0.8154911771380615
+  },
+  {
+   "n": 31,
+   "removed": "y_religion",
+   "dev": 0.8630515873015873,
+   "tune": 0.8097765060524704
+  },
+  {
+   "n": 30,
+   "removed": "y_new_romance",
+   "dev": 0.8605978835978836,
+   "tune": 0.8095051550736386
+  },
+  {
+   "n": 29,
+   "removed": "y_transformation",
+   "dev": 0.8587302664655605,
+   "tune": 0.8062694970706841
+  },
+  {
+   "n": 28,
+   "removed": "y_robot_cyborg",
+   "dev": 0.8540090557590557,
+   "tune": 0.8030049205574128
+  },
+  {
+   "n": 27,
+   "removed": "y_wedding",
+   "dev": 0.8503893467643467,
+   "tune": 0.796511183993614
+  },
+  {
+   "n": 26,
+   "removed": "y_war_battle",
+   "dev": 0.847386674871969,
+   "tune": 0.7965189403325601
+  },
+  {
+   "n": 25,
+   "removed": "y_theft",
+   "dev": 0.8423104964207906,
+   "tune": 0.7974302538390257
+  },
+  {
+   "n": 24,
+   "removed": "y_trip_away",
+   "dev": 0.8391562197978607,
+   "tune": 0.7876975866759929
+  },
+  {
+   "n": 23,
+   "removed": "y_lost_relative",
+   "dev": 0.8351040913707323,
+   "tune": 0.7897463469493716
+  },
+  {
+   "n": 22,
+   "removed": "y_money_business",
+   "dev": 0.827466525233166,
+   "tune": 0.7790990418380366
+  },
+  {
+   "n": 21,
+   "removed": "y_performance",
+   "dev": 0.8247396733813143,
+   "tune": 0.7607560008502582
+  },
+  {
+   "n": 20,
+   "removed": "y_murder_investigation",
+   "dev": 0.8175188128148654,
+   "tune": 0.758107265303111
+  },
+  {
+   "n": 19,
+   "removed": "y_infidelity",
+   "dev": 0.8096317045527572,
+   "tune": 0.7596514509326517
+  },
+  {
+   "n": 18,
+   "removed": "y_court_legal",
+   "dev": 0.8061914024085076,
+   "tune": 0.7585730262372108
+  },
+  {
+   "n": 17,
+   "removed": "y_high_school",
+   "dev": 0.8015900378860905,
+   "tune": 0.7620546650708026
+  },
+  {
+   "n": 16,
+   "removed": "y_accused_framed",
+   "dev": 0.7925533245993771,
+   "tune": 0.7601710509797908
+  },
+  {
+   "n": 15,
+   "removed": "y_breakup",
+   "dev": 0.7858641711602237,
+   "tune": 0.7492497693536269
+  },
+  {
+   "n": 14,
+   "removed": "y_prophecy_vision",
+   "dev": 0.7802295881506407,
+   "tune": 0.7445047143596967
+  },
+  {
+   "n": 13,
+   "removed": "y_cold_flu",
+   "dev": 0.7761688248398774,
+   "tune": 0.751983543368929
+  },
+  {
+   "n": 12,
+   "removed": "y_moving_home",
+   "dev": 0.7661775967697021,
+   "tune": 0.737026381585127
+  },
+  {
+   "n": 11,
+   "removed": "y_college",
+   "dev": 0.7580158002329055,
+   "tune": 0.7301108996931468
+  },
+  {
+   "n": 10,
+   "removed": "ch_dw_adversary",
+   "dev": 0.7480252230712757,
+   "tune": 0.7215505814016363
+  }
+ ]
+}

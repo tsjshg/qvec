@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+# downloaded source datasets and the splits rebuilt from them (see `locov1.py download` and `prepare`)
+tasks/*/data/raw/
+tasks/*/data/*.jsonl.gz

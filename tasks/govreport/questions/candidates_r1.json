@@ -1,0 +1,884 @@
+{
+ "t_defense_military": {
+  "ja": "国防・軍の運営が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document U.S. national defense or the operations and management of the armed forces?",
+  "criteria": {
+   "true": "The document mainly addresses national defense, military forces, military operations, readiness, or Defense Department management.",
+   "false": "The document mainly addresses a subject other than national defense or the armed forces."
+  }
+ },
+ "t_weapon_acquisition": {
+  "ja": "兵器システムの調達・開発が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the development or acquisition of military weapon systems?",
+  "criteria": {
+   "true": "The document mainly addresses developing, testing, buying, or the cost and schedule of weapon systems such as aircraft, missiles, ships, combat vehicles, or military satellites.",
+   "false": "The document mainly addresses something other than developing or buying weapon systems."
+  }
+ },
+ "t_military_personnel": {
+  "ja": "軍人（現役・予備役）の人事・処遇が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document military personnel, such as active-duty or reserve servicemembers?",
+  "criteria": {
+   "true": "The document mainly addresses servicemembers: their numbers, recruiting, pay, benefits, health care, conduct, or personnel policies.",
+   "false": "The document mainly addresses something other than military servicemembers."
+  }
+ },
+ "t_foreign_relations": {
+  "ja": "特定の外国との関係・外国の政治が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document a specific foreign country or region, or U.S. relations with it?",
+  "criteria": {
+   "true": "The document mainly describes a foreign country's or region's politics, economy, or security, or U.S. policy toward that country or region.",
+   "false": "The document mainly addresses domestic U.S. matters or a topic not centered on a particular foreign country or region."
+  }
+ },
+ "t_foreign_aid": {
+  "ja": "対外援助が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document U.S. foreign assistance to other countries?",
+  "criteria": {
+   "true": "The document mainly addresses U.S. foreign aid, such as development, humanitarian, economic, or security assistance provided to other countries.",
+   "false": "The document mainly addresses a subject other than U.S. assistance to other countries."
+  }
+ },
+ "t_intl_trade": {
+  "ja": "国際貿易・通商が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document international trade?",
+  "criteria": {
+   "true": "The document mainly addresses imports, exports, trade agreements, tariffs, trade negotiations, or trade-related programs.",
+   "false": "The document mainly addresses a subject other than international trade."
+  }
+ },
+ "t_homeland_security": {
+  "ja": "国土安全保障・テロ対策が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document homeland security or counterterrorism?",
+  "criteria": {
+   "true": "The document mainly addresses preventing or responding to terrorism, protecting critical infrastructure, or securing ports, cargo, transportation, or federal facilities against attack.",
+   "false": "The document mainly addresses a subject other than terrorism or homeland security."
+  }
+ },
+ "t_immigration_border": {
+  "ja": "移民・査証・国境管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document immigration, visas, or control of the U.S. border?",
+  "criteria": {
+   "true": "The document mainly addresses immigration law, visas, entry of foreign nationals, removal of aliens, or securing U.S. borders and ports of entry.",
+   "false": "The document mainly addresses a subject other than immigration, visas, or border control."
+  }
+ },
+ "t_cybersecurity": {
+  "ja": "情報セキュリティ・サイバー攻撃対策が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document information security or cybersecurity?",
+  "criteria": {
+   "true": "The document mainly addresses protecting computer systems, networks, or data from cyber attacks, unauthorized access, or misuse.",
+   "false": "The document mainly addresses a subject other than information security or cybersecurity."
+  }
+ },
+ "t_it_systems": {
+  "ja": "情報システムの開発・IT投資管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the development, acquisition, or management of computer information systems?",
+  "criteria": {
+   "true": "The document mainly addresses building, buying, modernizing, or managing information technology systems or IT investments.",
+   "false": "The document mainly addresses a subject other than developing or managing information systems."
+  }
+ },
+ "t_health_care_coverage": {
+  "ja": "医療保険・医療費支払い（メディケア・メディケイド等）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document health care coverage or payment for health care services?",
+  "criteria": {
+   "true": "The document mainly addresses Medicare, Medicaid, CHIP, health insurance, or how providers such as hospitals, physicians, or nursing homes are paid or overseen.",
+   "false": "The document mainly addresses a subject other than health care coverage or payment."
+  }
+ },
+ "t_public_health": {
+  "ja": "公衆衛生・医薬品・医療製品が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document public health, disease prevention, or the regulation of drugs and medical products?",
+  "criteria": {
+   "true": "The document mainly addresses disease prevention or control, vaccines, drugs, medical devices, family planning, or public health programs.",
+   "false": "The document mainly addresses a subject other than public health or drugs and medical products."
+  }
+ },
+ "t_veterans": {
+  "ja": "退役軍人とその給付・医療が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document veterans or the Department of Veterans Affairs?",
+  "criteria": {
+   "true": "The document mainly addresses veterans' benefits, veterans' health care, or Department of Veterans Affairs programs or management.",
+   "false": "The document mainly addresses a subject other than veterans or the Department of Veterans Affairs."
+  }
+ },
+ "t_income_security": {
+  "ja": "所得保障（年金・社会保障・失業給付・公的扶助）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document an income security program, such as Social Security, pensions, unemployment compensation, or cash assistance?",
+  "criteria": {
+   "true": "The document mainly addresses Social Security, disability benefits, retirement plans or pensions, unemployment compensation, TANF, or child support enforcement.",
+   "false": "The document mainly addresses a subject other than income security or retirement income."
+  }
+ },
+ "t_tax": {
+  "ja": "税制・税務行政が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document federal taxes or tax administration?",
+  "criteria": {
+   "true": "The document mainly addresses tax law, tax provisions or credits, tax revenues, tax compliance, or the Internal Revenue Service.",
+   "false": "The document mainly addresses a subject other than taxes or tax administration."
+  }
+ },
+ "t_federal_budget": {
+  "ja": "連邦予算・歳出・財政赤字が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the federal budget, appropriations, or the deficit?",
+  "criteria": {
+   "true": "The document mainly addresses appropriations, spending levels, budget process, sequestration, deficits, debt, or long-term fiscal outlook.",
+   "false": "The document mainly addresses a subject other than the federal budget or deficit."
+  }
+ },
+ "t_financial_sector": {
+  "ja": "金融機関・金融市場・保険の規制が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document banks, financial markets, or insurance and their regulation?",
+  "criteria": {
+   "true": "The document mainly addresses banks, credit unions, securities, derivatives, insurance markets, financial regulators, monetary policy, or the financial crisis.",
+   "false": "The document mainly addresses a subject other than the financial sector or its regulation."
+  }
+ },
+ "t_housing_mortgage": {
+  "ja": "住宅・住宅ローンが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document housing or home mortgages?",
+  "criteria": {
+   "true": "The document mainly addresses housing programs, home mortgages, mortgage insurance, foreclosures, or housing finance enterprises such as Fannie Mae and Freddie Mac.",
+   "false": "The document mainly addresses a subject other than housing or mortgages."
+  }
+ },
+ "t_energy": {
+  "ja": "エネルギー（石油・ガス・電力・原子力・再エネ）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document energy production, supply, or use?",
+  "criteria": {
+   "true": "The document mainly addresses oil, natural gas, coal, electricity, nuclear power, renewable energy, pipelines, or energy policy.",
+   "false": "The document mainly addresses a subject other than energy."
+  }
+ },
+ "t_environment": {
+  "ja": "環境保護・汚染・気候変動が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document environmental protection, pollution, or climate change?",
+  "criteria": {
+   "true": "The document mainly addresses air or water pollution, toxic chemicals, hazardous waste cleanup, environmental regulation, or climate change.",
+   "false": "The document mainly addresses a subject other than environmental protection or climate change."
+  }
+ },
+ "t_natural_resources": {
+  "ja": "公有地・国立公園・野生生物・水資源の管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the management of public lands, parks, wildlife, or water resources?",
+  "criteria": {
+   "true": "The document mainly addresses federal lands, national parks, forests, wildfires, endangered species, fisheries, rivers, dams, or water resource projects.",
+   "false": "The document mainly addresses a subject other than public lands, wildlife, or water resources."
+  }
+ },
+ "t_agriculture_food": {
+  "ja": "農業・農産物・食料支援が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document agriculture or federal food programs?",
+  "criteria": {
+   "true": "The document mainly addresses farming, crops, farm support programs, agricultural trade or inspection, or food assistance such as WIC or school meals.",
+   "false": "The document mainly addresses a subject other than agriculture or food programs."
+  }
+ },
+ "t_transportation": {
+  "ja": "交通（航空・道路・鉄道・公共交通）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document transportation?",
+  "criteria": {
+   "true": "The document mainly addresses aviation, air traffic control, highways, trucking, motor vehicle safety, railroads, transit, or maritime shipping.",
+   "false": "The document mainly addresses a subject other than transportation."
+  }
+ },
+ "t_education": {
+  "ja": "教育（初等中等・高等教育・学生支援）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document education?",
+  "criteria": {
+   "true": "The document mainly addresses schools, colleges, students, student financial aid, or education programs.",
+   "false": "The document mainly addresses a subject other than education."
+  }
+ },
+ "t_crime_justice": {
+  "ja": "犯罪・法執行・刑事司法が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document crime, law enforcement, or the criminal justice system?",
+  "criteria": {
+   "true": "The document mainly addresses criminal laws, offenders, prosecutions, police or FBI activities, fraud schemes, or the courts and justice programs.",
+   "false": "The document mainly addresses a subject other than crime or criminal justice."
+  }
+ },
+ "t_court_decision": {
+  "ja": "裁判所の判決・訴訟の法的分析が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document a court decision or a legal case?",
+  "criteria": {
+   "true": "The document mainly analyzes a court's ruling, a pending case, or the constitutional or legal questions raised in litigation.",
+   "false": "The document mainly addresses a subject other than a court decision or legal case."
+  }
+ },
+ "t_federal_workforce": {
+  "ja": "連邦政府職員の人事・給与・処遇が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the federal civilian workforce?",
+  "criteria": {
+   "true": "The document mainly addresses federal employees: their pay, benefits, hiring, training, telework, staffing, or human capital management.",
+   "false": "The document mainly addresses a subject other than federal civilian employees."
+  }
+ },
+ "t_contracting": {
+  "ja": "政府調達・契約管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document government contracting or procurement?",
+  "criteria": {
+   "true": "The document mainly addresses how agencies award, manage, or oversee contracts, contractors, or purchases of goods and services.",
+   "false": "The document mainly addresses a subject other than government contracting."
+  }
+ },
+ "t_financial_management": {
+  "ja": "政府の財務管理・会計・不適切支払いが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document government financial management?",
+  "criteria": {
+   "true": "The document mainly addresses agency accounting, financial statements, internal controls, payments, improper payments, travel cards, or spending data.",
+   "false": "The document mainly addresses a subject other than government financial management."
+  }
+ },
+ "t_regulatory_process": {
+  "ja": "規則制定の手続き・規制の仕組みが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document how federal agencies issue or review regulations?",
+  "criteria": {
+   "true": "The document mainly addresses rulemaking procedures, regulatory review, regulatory analysis requirements, or how a regulatory system is organized.",
+   "false": "The document mainly addresses a subject other than the rulemaking or regulatory process."
+  }
+ },
+ "t_congress_elections": {
+  "ja": "議会・選挙・大統領職など統治機構が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document Congress, elections, or the presidency?",
+  "criteria": {
+   "true": "The document mainly addresses congressional procedures or operations, elections or voting, campaign finance, or presidential powers and succession.",
+   "false": "The document mainly addresses a subject other than Congress, elections, or the presidency."
+  }
+ },
+ "t_disaster_emergency": {
+  "ja": "自然災害・緊急事態への備えと対応が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document natural disasters or emergency management?",
+  "criteria": {
+   "true": "The document mainly addresses preparing for, responding to, or recovering from disasters such as hurricanes, floods, wildfires, or droughts, or disaster assistance.",
+   "false": "The document mainly addresses a subject other than disasters or emergency management."
+  }
+ },
+ "t_telecom": {
+  "ja": "電気通信・放送が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document telecommunications or broadcasting?",
+  "criteria": {
+   "true": "The document mainly addresses telephone, wireless, broadband, television, or radio services, or the Federal Communications Commission.",
+   "false": "The document mainly addresses a subject other than telecommunications or broadcasting."
+  }
+ },
+ "t_science_rd": {
+  "ja": "科学研究・技術開発が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document scientific research or technology development?",
+  "criteria": {
+   "true": "The document mainly addresses research and development funding, research programs, laboratories, technology transfer, or incentives for innovation.",
+   "false": "The document mainly addresses a subject other than research or technology development."
+  }
+ },
+ "t_wmd_arms_control": {
+  "ja": "核兵器・大量破壊兵器・軍備管理が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document nuclear weapons, other weapons of mass destruction, or arms control?",
+  "criteria": {
+   "true": "The document mainly addresses nuclear, chemical, or biological weapons, nuclear materials security, nonproliferation, or arms control and arms transfers.",
+   "false": "The document mainly addresses a subject other than weapons of mass destruction or arms control."
+  }
+ },
+ "t_intelligence": {
+  "ja": "情報機関（インテリジェンス）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the U.S. intelligence community?",
+  "criteria": {
+   "true": "The document mainly addresses intelligence agencies, intelligence activities or spending, classified information, or oversight of intelligence.",
+   "false": "The document mainly addresses a subject other than intelligence."
+  }
+ },
+ "t_children_families": {
+  "ja": "子ども・家族の福祉が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the welfare of children and families?",
+  "criteria": {
+   "true": "The document mainly addresses child welfare, child abuse, child care, child nutrition, child support, or protecting children.",
+   "false": "The document mainly addresses a subject other than children and families."
+  }
+ },
+ "t_civil_rights": {
+  "ja": "公民権・差別・障害者の権利が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document civil rights or discrimination?",
+  "criteria": {
+   "true": "The document mainly addresses discrimination, equal treatment, disability rights, or protections based on race, sex, sexual orientation, or disability.",
+   "false": "The document mainly addresses a subject other than civil rights or discrimination."
+  }
+ },
+ "t_small_business": {
+  "ja": "中小企業・SBAが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document small businesses?",
+  "criteria": {
+   "true": "The document mainly addresses small businesses, Small Business Administration programs or loans, or effects of federal rules on small entities.",
+   "false": "The document mainly addresses a subject other than small businesses."
+  }
+ },
+ "t_labor_employment": {
+  "ja": "労働・雇用・職業訓練が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document employment, workers, or job training?",
+  "criteria": {
+   "true": "The document mainly addresses workers, employment conditions, employment discrimination, job training, or Department of Labor programs.",
+   "false": "The document mainly addresses a subject other than employment or workers."
+  }
+ },
+ "t_region_asia": {
+  "ja": "アジア太平洋地域（中国・インド・朝鮮半島・東南アジア等）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document a country or countries in Asia or the Pacific?",
+  "criteria": {
+   "true": "The document mainly addresses an Asian or Pacific country or region, such as China, Taiwan, Japan, Korea, India, Pakistan, Southeast Asia, or Central Asia.",
+   "false": "The document mainly addresses something other than Asian or Pacific countries."
+  }
+ },
+ "t_region_middle_east": {
+  "ja": "中東・アフガニスタン（イラク・イラン等）が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document the Middle East or Afghanistan?",
+  "criteria": {
+   "true": "The document mainly addresses Middle Eastern or North African countries or Afghanistan, including U.S. operations or reconstruction in Iraq or Afghanistan.",
+   "false": "The document mainly addresses something other than the Middle East or Afghanistan."
+  }
+ },
+ "t_region_latin_america": {
+  "ja": "中南米・カリブ・メキシコが主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document Latin America, the Caribbean, or Mexico?",
+  "criteria": {
+   "true": "The document mainly addresses Mexico, Central or South America, or the Caribbean, or U.S. relations with them.",
+   "false": "The document mainly addresses something other than Latin America, the Caribbean, or Mexico."
+  }
+ },
+ "t_region_europe_russia": {
+  "ja": "欧州・ロシア・旧ソ連が主題の文書",
+  "axis": "policy_area",
+  "instructions": "Is the main subject of this document Europe, Russia, or other former Soviet states?",
+  "criteria": {
+   "true": "The document mainly addresses European countries, the European Union, NATO allies, Russia, or other former Soviet states, or U.S. relations with them.",
+   "false": "The document mainly addresses something other than Europe, Russia, or former Soviet states."
+  }
+ },
+ "t_agency_dod": {
+  "ja": "国防総省（DOD）とその組織が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of Defense or one of its components?",
+  "criteria": {
+   "true": "The document mainly examines the Department of Defense, a military service, or a defense agency, such as the Army, Navy, Air Force, or Defense Logistics Agency.",
+   "false": "The document mainly examines entities other than the Department of Defense."
+  }
+ },
+ "t_agency_army": {
+  "ja": "陸軍（Army）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the U.S. Army?",
+  "criteria": {
+   "true": "The document mainly examines the Army, including Army Reserve or Army National Guard units, or Army programs or equipment.",
+   "false": "The document mainly examines entities other than the Army."
+  }
+ },
+ "t_agency_hhs": {
+  "ja": "保健福祉省（HHS・CMS・FDA・CDC等）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of Health and Human Services or one of its agencies?",
+  "criteria": {
+   "true": "The document mainly examines HHS or an HHS agency, such as the Centers for Medicare & Medicaid Services, FDA, CDC, or the Indian Health Service.",
+   "false": "The document mainly examines entities other than HHS and its agencies."
+  }
+ },
+ "t_agency_dhs": {
+  "ja": "国土安全保障省（DHS・CBP・TSA・FEMA・沿岸警備隊等）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of Homeland Security or one of its components?",
+  "criteria": {
+   "true": "The document mainly examines DHS or a DHS component, such as Customs and Border Protection, TSA, FEMA, the Coast Guard, or the Federal Protective Service.",
+   "false": "The document mainly examines entities other than DHS and its components."
+  }
+ },
+ "t_agency_state_usaid": {
+  "ja": "国務省・USAIDが中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of State or the U.S. Agency for International Development?",
+  "criteria": {
+   "true": "The document mainly examines the State Department, USAID, or their programs, staff, embassies, or passport and visa operations.",
+   "false": "The document mainly examines entities other than the State Department or USAID."
+  }
+ },
+ "t_agency_doe": {
+  "ja": "エネルギー省（DOE・NNSA・国立研究所）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of Energy?",
+  "criteria": {
+   "true": "The document mainly examines the Department of Energy, its National Nuclear Security Administration, or its national laboratories and sites.",
+   "false": "The document mainly examines entities other than the Department of Energy."
+  }
+ },
+ "t_agency_interior": {
+  "ja": "内務省（国立公園局・土地管理局・インディアン局等）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of the Interior or one of its bureaus?",
+  "criteria": {
+   "true": "The document mainly examines the Interior Department or a bureau such as the National Park Service, Bureau of Land Management, Fish and Wildlife Service, or Bureau of Indian Education.",
+   "false": "The document mainly examines entities other than the Interior Department."
+  }
+ },
+ "t_agency_treasury_irs": {
+  "ja": "財務省・内国歳入庁（IRS）が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about the Department of the Treasury or the Internal Revenue Service?",
+  "criteria": {
+   "true": "The document mainly examines the Treasury Department, the IRS, or a Treasury-run program such as the Troubled Asset Relief Program.",
+   "false": "The document mainly examines entities other than Treasury or the IRS."
+  }
+ },
+ "t_agency_nasa": {
+  "ja": "NASA・宇宙計画が中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about NASA or the U.S. space program?",
+  "criteria": {
+   "true": "The document mainly examines NASA, its spaceflight or science programs, or other U.S. space activities.",
+   "false": "The document mainly examines entities other than NASA or the space program."
+  }
+ },
+ "t_scope_governmentwide": {
+  "ja": "特定の省庁でなく政府全体の運営が主題の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about practices or rules that apply across the whole federal government?",
+  "criteria": {
+   "true": "The document mainly examines governmentwide matters, such as practices across many agencies, OMB or OPM guidance, or laws that apply to all executive agencies.",
+   "false": "The document mainly examines one agency, one program, or a non-federal subject."
+  }
+ },
+ "t_scope_state_local": {
+  "ja": "州・地方政府が実施する連邦関連プログラムが中心の文書",
+  "axis": "agency",
+  "instructions": "Is this document mainly about programs or rules carried out by state or local governments?",
+  "criteria": {
+   "true": "The document mainly examines how states, localities, or the District of Columbia run programs, spend federal funds, or set standards, such as Medicaid, TANF, or water quality standards.",
+   "false": "The document mainly examines federal agencies, private parties, or foreign matters rather than state or local governments."
+  }
+ },
+ "c_gao_audit_findings": {
+  "ja": "GAOの監査・調査の結果を示す文書",
+  "axis": "genre",
+  "instructions": "Does this document present findings from a GAO (Government Accountability Office) review, audit, or investigation?",
+  "criteria": {
+   "true": "The document reports what GAO found when it reviewed, audited, or investigated a federal agency, program, or issue.",
+   "false": "The document does not report findings from a GAO review, audit, or investigation, such as a background or legal report."
+  }
+ },
+ "c_testimony": {
+  "ja": "議会での証言・陳述",
+  "axis": "genre",
+  "instructions": "Is this document a statement or testimony delivered before a congressional committee or subcommittee?",
+  "criteria": {
+   "true": "The document describes itself as a testimony or statement presented to a congressional committee or subcommittee.",
+   "false": "The document is a report or memo, not a testimony or statement presented to a congressional committee."
+  }
+ },
+ "c_new_recommendations": {
+  "ja": "改善の提言を含む文書",
+  "axis": "recommendations",
+  "instructions": "Does this document state that GAO recommends specific actions to a federal agency?",
+  "criteria": {
+   "true": "The document states that GAO recommends, or is making recommendations for, specific actions by a federal agency or official.",
+   "false": "The document does not state any GAO recommendation to an agency; not stated means no."
+  }
+ },
+ "c_prior_recommendations": {
+  "ja": "過去の提言の実施状況にふれる",
+  "axis": "recommendations",
+  "instructions": "Does this document discuss whether agencies have implemented recommendations that GAO made in earlier reports?",
+  "criteria": {
+   "true": "The document describes the status of recommendations GAO made in earlier reports, such as how many were implemented or remain open.",
+   "false": "The document does not discuss the status of recommendations from earlier GAO reports."
+  }
+ },
+ "c_high_risk_list": {
+  "ja": "GAOの高リスク分野に指定",
+  "axis": "recommendations",
+  "instructions": "Does this document mention that the issue is on GAO's high-risk list?",
+  "criteria": {
+   "true": "The document states that GAO has designated the program, agency, or issue as a high-risk area or placed it on its high-risk list.",
+   "false": "The document does not mention GAO's high-risk designation or high-risk list."
+  }
+ },
+ "c_statutory_mandate": {
+  "ja": "法律・委員会報告で調査が義務づけられた",
+  "axis": "origin",
+  "instructions": "Does this document state that a law or a congressional committee report required GAO to do this work?",
+  "criteria": {
+   "true": "The document states that a statute or a committee report mandated, required, or directed GAO to conduct this review.",
+   "false": "The document does not state that a statute or committee report required this work; a simple request does not count."
+  }
+ },
+ "c_survey": {
+  "ja": "調査票によるアンケートを実施",
+  "axis": "method",
+  "instructions": "Does this document report results of a survey or questionnaire that the authors sent to agencies, officials, or organizations?",
+  "criteria": {
+   "true": "The document states that its authors surveyed or sent a questionnaire to a set of agencies, officials, states, providers, or organizations.",
+   "false": "The document does not describe a survey or questionnaire conducted by its authors."
+  }
+ },
+ "c_history": {
+  "ja": "数十年にわたる経緯をたどる",
+  "axis": "content",
+  "instructions": "Does this document trace the history of a law, program, or policy over several decades?",
+  "criteria": {
+   "true": "The document describes how the law, program, or policy has developed since its origins or over several decades.",
+   "false": "The document focuses on the current situation or recent years and does not trace a multi-decade history."
+  }
+ },
+ "c_funding_levels": {
+  "ja": "予算額・歳出額を扱う",
+  "axis": "money",
+  "instructions": "Does this document discuss the amount of federal funding, appropriations, or spending for a program or agency?",
+  "criteria": {
+   "true": "The document gives or discusses dollar amounts of federal appropriations, budget requests, obligations, or spending for a program or agency.",
+   "false": "The document does not discuss amounts of federal funding or spending for a program or agency."
+  }
+ },
+ "c_cost_estimate": {
+  "ja": "費用・節減額の見積もりを検討",
+  "axis": "money",
+  "instructions": "Does this document examine an estimate of the cost of a program or project, or of potential savings?",
+  "criteria": {
+   "true": "The document assesses or reports an estimate of a program's or project's costs, revenue loss, or achievable savings.",
+   "false": "The document does not examine a cost, revenue, or savings estimate."
+  }
+ },
+ "c_cost_schedule_overrun": {
+  "ja": "費用の超過や工程の遅れ",
+  "axis": "execution",
+  "instructions": "Does this document report cost increases or schedule delays in a program or project?",
+  "criteria": {
+   "true": "The document states that a program, acquisition, construction, or system project has had cost growth, missed milestones, or schedule delays.",
+   "false": "The document does not report cost growth or schedule delays in a program or project."
+  }
+ },
+ "c_fraud_improper": {
+  "ja": "不正・不適切な支払い・浪費",
+  "axis": "integrity",
+  "instructions": "Does this document discuss fraud, improper payments, waste, or abuse involving federal funds or programs?",
+  "criteria": {
+   "true": "The document discusses fraud, improper payments, ineligible recipients, waste, or abuse related to a federal program or federal funds.",
+   "false": "The document does not discuss fraud, improper payments, waste, or abuse."
+  }
+ },
+ "c_data_reliability": {
+  "ja": "データの不備・信頼性の問題",
+  "axis": "integrity",
+  "instructions": "Does this document identify problems with the accuracy, completeness, or reliability of data used by an agency?",
+  "criteria": {
+   "true": "The document states that data an agency collects or uses are inaccurate, incomplete, inconsistent, unreliable, or unavailable.",
+   "false": "The document does not identify problems with the quality or availability of data."
+  }
+ },
+ "c_performance_measures": {
+  "ja": "成果目標・業績指標",
+  "axis": "management",
+  "instructions": "Does this document discuss performance goals, performance measures, or evaluations of program results?",
+  "criteria": {
+   "true": "The document discusses an agency's performance goals or measures, or how program results are measured or evaluated.",
+   "false": "The document does not discuss performance goals, measures, or evaluation of results."
+  }
+ },
+ "c_workforce": {
+  "ja": "職員・人員・人材の問題",
+  "axis": "management",
+  "instructions": "Does this document discuss the workforce of an agency or program, such as staffing levels, training, skills, or pay?",
+  "criteria": {
+   "true": "The document discusses staffing levels, hiring, training, skills, pay, or benefits of federal employees or other personnel carrying out a program.",
+   "false": "The document does not discuss the workforce, staffing, or personnel of an agency or program."
+  }
+ },
+ "c_cybersecurity": {
+  "ja": "情報セキュリティ・サイバー",
+  "axis": "technology",
+  "instructions": "Does this document discuss information security or cybersecurity?",
+  "criteria": {
+   "true": "The document discusses protecting computer systems, networks, or information from unauthorized access, cyber attacks, or cyber crime.",
+   "false": "The document does not discuss information security or cybersecurity."
+  }
+ },
+ "c_it_systems": {
+  "ja": "情報システムの開発・運用",
+  "axis": "technology",
+  "instructions": "Does this document discuss the development, modernization, or use of agency computer or information technology systems?",
+  "criteria": {
+   "true": "The document discusses an agency's information technology or computer systems, such as their development, modernization, data sharing, or capabilities.",
+   "false": "The document does not discuss agency information technology or computer systems."
+  }
+ },
+ "c_grants_state_local": {
+  "ja": "州・地方政府への補助金・資金",
+  "axis": "intergovernmental",
+  "instructions": "Does this document discuss federal grants or funds provided to state or local governments?",
+  "criteria": {
+   "true": "The document discusses federal grants, formula funds, or other federal funding provided to states, localities, territories, or tribes.",
+   "false": "The document does not discuss federal grants or funds provided to state or local governments."
+  }
+ },
+ "c_state_variation": {
+  "ja": "州ごとの制度・法律の違い",
+  "axis": "intergovernmental",
+  "instructions": "Does this document describe differences among states in their laws, programs, or practices?",
+  "criteria": {
+   "true": "The document states that states' laws, requirements, programs, or practices vary, or compares specific states.",
+   "false": "The document does not describe differences among states."
+  }
+ },
+ "c_international": {
+  "ja": "外国・国際機関がかかわる",
+  "axis": "scope",
+  "instructions": "Does this document involve foreign countries or international organizations?",
+  "criteria": {
+   "true": "The document discusses foreign countries, foreign governments, international organizations, treaties, or U.S. activities abroad.",
+   "false": "The document concerns only domestic U.S. matters."
+  }
+ },
+ "c_regulation": {
+  "ja": "規則の制定・改正",
+  "axis": "legal",
+  "instructions": "Does this document discuss federal regulations or the rulemaking process?",
+  "criteria": {
+   "true": "The document discusses federal regulations issued, proposed, or revised by an agency, or the process agencies use to make rules.",
+   "false": "The document does not discuss federal regulations or rulemaking."
+  }
+ },
+ "c_legal_interpretation": {
+  "ja": "判決・法解釈",
+  "axis": "legal",
+  "instructions": "Does this document discuss court decisions or the legal interpretation of a statute or the Constitution?",
+  "criteria": {
+   "true": "The document discusses rulings of courts or other adjudicators, or analyzes how a statute or constitutional provision is legally interpreted.",
+   "false": "The document does not discuss court decisions or legal interpretation."
+  }
+ },
+ "c_tax": {
+  "ja": "税制・税収",
+  "axis": "money",
+  "instructions": "Does this document discuss federal taxes, such as tax provisions, tax rates, tax credits, or tax administration?",
+  "criteria": {
+   "true": "The document discusses federal taxes, including tax provisions, rates, credits, deductions, revenue from taxes, or the IRS's administration of taxes.",
+   "false": "The document does not discuss federal taxes."
+  }
+ },
+ "c_statute_provisions": {
+  "ja": "成立した法律の規定を説明",
+  "axis": "legislation",
+  "instructions": "Does this document describe the provisions or requirements of a specific enacted federal law?",
+  "criteria": {
+   "true": "The document names an enacted federal statute (an act or public law) and describes what it requires, authorizes, or changed.",
+   "false": "The document does not describe the provisions of a specific enacted federal law."
+  }
+ },
+ "c_pending_legislation": {
+  "ja": "審議中の法案・立法提案",
+  "axis": "legislation",
+  "instructions": "Does this document discuss bills or legislative proposals that had not been enacted?",
+  "criteria": {
+   "true": "The document discusses bills introduced in Congress or legislative proposals that were pending, under consideration, or not enacted.",
+   "false": "The document does not discuss pending or proposed legislation."
+  }
+ },
+ "c_president_administration": {
+  "ja": "大統領・政権の方針や行動",
+  "axis": "actors",
+  "instructions": "Does this document discuss actions, proposals, or policies of the President or the Administration?",
+  "criteria": {
+   "true": "The document discusses the President's or the Administration's actions, such as budget proposals, executive orders, vetoes, initiatives, or policy priorities.",
+   "false": "The document does not discuss actions or policies of the President or the Administration."
+  }
+ },
+ "c_options_for_congress": {
+  "ja": "議会が検討しうる選択肢",
+  "axis": "purpose",
+  "instructions": "Does this document present policy options or issues for Congress to consider?",
+  "criteria": {
+   "true": "The document lays out options, questions, or issues that Congress may consider or act on.",
+   "false": "The document does not present options or issues for Congress to consider."
+  }
+ },
+ "c_policy_debate": {
+  "ja": "賛否の対立する議論を紹介",
+  "axis": "purpose",
+  "instructions": "Does this document describe a debate in which supporters and critics hold opposing views on a policy?",
+  "criteria": {
+   "true": "The document describes arguments of proponents and opponents, critics, or stakeholders who disagree about a policy or issue.",
+   "false": "The document does not describe opposing views on a policy."
+  }
+ },
+ "c_challenges": {
+  "ja": "課題・障害を挙げる",
+  "axis": "findings",
+  "instructions": "Does this document identify challenges or barriers that agencies or other parties face?",
+  "criteria": {
+   "true": "The document identifies challenges, barriers, obstacles, or factors that hinder an agency, program, or other parties.",
+   "false": "The document does not identify challenges or barriers."
+  }
+ },
+ "c_contractors": {
+  "ja": "政府の契約業者",
+  "axis": "actors",
+  "instructions": "Does this document discuss contractors that perform work for the federal government?",
+  "criteria": {
+   "true": "The document discusses government contracts or private contractors performing work or providing services for federal agencies.",
+   "false": "The document does not discuss government contracts or contractors."
+  }
+ },
+ "c_private_industry": {
+  "ja": "民間企業・業界の役割や意見",
+  "axis": "actors",
+  "instructions": "Does this document discuss the role, views, or behavior of private companies or an industry?",
+  "criteria": {
+   "true": "The document discusses private companies, an industry, or industry groups, such as their practices, views, or market behavior.",
+   "false": "The document does not discuss private companies or industries."
+  }
+ },
+ "c_interagency_coord": {
+  "ja": "省庁間の連携・情報共有",
+  "axis": "management",
+  "instructions": "Does this document discuss coordination or information sharing among multiple agencies or levels of government?",
+  "criteria": {
+   "true": "The document discusses coordination, collaboration, or information sharing between federal agencies, or between federal, state, and local governments.",
+   "false": "The document does not discuss coordination or information sharing among agencies or governments."
+  }
+ },
+ "c_agency_oversight": {
+  "ja": "省庁による監督・モニタリング",
+  "axis": "management",
+  "instructions": "Does this document assess how an agency oversees or monitors a program, contractors, grantees, or regulated entities?",
+  "criteria": {
+   "true": "The document examines an agency's oversight, monitoring, inspections, or compliance checks of a program, contractors, grantees, or regulated entities.",
+   "false": "The document does not examine an agency's oversight or monitoring activities."
+  }
+ },
+ "c_emergency_disaster": {
+  "ja": "災害・緊急事態への対応",
+  "axis": "context",
+  "instructions": "Does this document discuss disasters or emergencies, such as natural disasters, pandemics, or humanitarian crises?",
+  "criteria": {
+   "true": "The document discusses a natural disaster, pandemic, public health emergency, humanitarian crisis, or emergency preparedness and response.",
+   "false": "The document does not discuss disasters or emergencies."
+  }
+ },
+ "c_facilities": {
+  "ja": "施設・建物・不動産",
+  "axis": "assets",
+  "instructions": "Does this document discuss federal buildings, facilities, or real property?",
+  "criteria": {
+   "true": "The document discusses federal buildings, facilities, construction projects, leased space, or real property.",
+   "false": "The document does not discuss federal buildings, facilities, or real property."
+  }
+ },
+ "c_loans_insurance": {
+  "ja": "融資・保証・保険の制度",
+  "axis": "money",
+  "instructions": "Does this document discuss federal loans, loan guarantees, or federal insurance programs?",
+  "criteria": {
+   "true": "The document discusses federal loans, loan guarantees, or federally backed insurance, such as flood, mortgage, deposit, terrorism, or crop insurance.",
+   "false": "The document does not discuss federal loans, loan guarantees, or federal insurance programs."
+  }
+ },
+ "c_benefit_eligibility": {
+  "ja": "受給資格・給付額",
+  "axis": "beneficiaries",
+  "instructions": "Does this document explain who is eligible for a federal benefit program or how benefit amounts are set?",
+  "criteria": {
+   "true": "The document explains eligibility rules or benefit amounts for individuals in a federal benefit program.",
+   "false": "The document does not explain eligibility rules or benefit amounts for individuals."
+  }
+ },
+ "c_missing_plan": {
+  "ja": "戦略・計画・指針の欠如",
+  "axis": "findings",
+  "instructions": "Does this document state that an agency lacks, or needs to develop, a strategy, plan, milestones, or written guidance?",
+  "criteria": {
+   "true": "The document states that an agency lacks or has not completed a strategy, plan, milestones, policies, or written guidance.",
+   "false": "The document does not state that an agency lacks a strategy, plan, milestones, or guidance."
+  }
+ },
+ "c_veterans": {
+  "ja": "退役軍人・負傷兵",
+  "axis": "population",
+  "instructions": "Does this document discuss veterans or wounded or disabled servicemembers?",
+  "criteria": {
+   "true": "The document discusses veterans, veterans' benefits or health care, or wounded or disabled servicemembers.",
+   "false": "The document does not discuss veterans or wounded servicemembers."
+  }
+ },
+ "c_children": {
+  "ja": "子ども・若者",
+  "axis": "population",
+  "instructions": "Does this document discuss children or youth under 18?",
+  "criteria": {
+   "true": "The document discusses children, minors, or youth, including school children and child welfare.",
+   "false": "The document does not discuss children or youth."
+  }
+ },
+ "c_elderly": {
+  "ja": "高齢者・メディケア受給者",
+  "axis": "population",
+  "instructions": "Does this document discuss older people, such as seniors, retirees, Medicare beneficiaries, or nursing home residents?",
+  "criteria": {
+   "true": "The document discusses older people, including seniors, retirees, Social Security or Medicare beneficiaries, or nursing home residents.",
+   "false": "The document does not discuss older people or retirees."
+  }
+ },
+ "c_disabilities": {
+  "ja": "障害のある人",
+  "axis": "population",
+  "instructions": "Does this document discuss people with disabilities?",
+  "criteria": {
+   "true": "The document discusses people with disabilities, including disability benefits, disability rights, or disabled veterans.",
+   "false": "The document does not discuss people with disabilities."
+  }
+ },
+ "c_small_business": {
+  "ja": "中小企業",
+  "axis": "population",
+  "instructions": "Does this document discuss small businesses?",
+  "criteria": {
+   "true": "The document discusses small businesses or small entities, including small business loans, contracting preferences, or regulatory effects on small firms.",
+   "false": "The document does not discuss small businesses."
+  }
+ }
+}

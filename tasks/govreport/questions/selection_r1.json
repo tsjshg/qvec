@@ -1,0 +1,629 @@
+{
+ "chosen": [
+  "t_defense_military",
+  "t_weapon_acquisition",
+  "t_military_personnel",
+  "t_foreign_relations",
+  "t_foreign_aid",
+  "t_intl_trade",
+  "t_homeland_security",
+  "t_immigration_border",
+  "t_cybersecurity",
+  "t_it_systems",
+  "t_health_care_coverage",
+  "t_public_health",
+  "t_veterans",
+  "t_income_security",
+  "t_tax",
+  "t_federal_budget",
+  "t_financial_sector",
+  "t_housing_mortgage",
+  "t_energy",
+  "t_environment",
+  "t_natural_resources",
+  "t_agriculture_food",
+  "t_transportation",
+  "t_education",
+  "t_crime_justice",
+  "t_court_decision",
+  "t_federal_workforce",
+  "t_contracting",
+  "t_financial_management",
+  "t_regulatory_process",
+  "t_congress_elections",
+  "t_disaster_emergency",
+  "t_telecom",
+  "t_science_rd",
+  "t_wmd_arms_control",
+  "t_intelligence",
+  "t_children_families",
+  "t_civil_rights",
+  "t_small_business",
+  "t_labor_employment",
+  "t_region_asia",
+  "t_region_middle_east",
+  "t_region_latin_america",
+  "t_region_europe_russia",
+  "t_agency_dod",
+  "t_agency_army",
+  "t_agency_hhs",
+  "t_agency_dhs",
+  "t_agency_state_usaid",
+  "t_agency_doe",
+  "t_agency_interior",
+  "t_agency_treasury_irs",
+  "t_agency_nasa",
+  "t_scope_governmentwide",
+  "t_scope_state_local",
+  "c_testimony",
+  "c_new_recommendations",
+  "c_prior_recommendations",
+  "c_survey",
+  "c_funding_levels",
+  "c_cost_estimate",
+  "c_cost_schedule_overrun",
+  "c_fraud_improper",
+  "c_data_reliability",
+  "c_performance_measures",
+  "c_cybersecurity",
+  "c_it_systems",
+  "c_grants_state_local",
+  "c_state_variation",
+  "c_international",
+  "c_regulation",
+  "c_legal_interpretation",
+  "c_tax",
+  "c_statute_provisions",
+  "c_pending_legislation",
+  "c_president_administration",
+  "c_options_for_congress",
+  "c_policy_debate",
+  "c_contractors",
+  "c_private_industry",
+  "c_interagency_coord",
+  "c_agency_oversight",
+  "c_emergency_disaster",
+  "c_facilities",
+  "c_loans_insurance",
+  "c_benefit_eligibility",
+  "c_missing_plan",
+  "c_children",
+  "c_disabilities"
+ ],
+ "history": [
+  {
+   "n": 98,
+   "removed": null,
+   "dev": 0.9677207977207978,
+   "tune": 0.9101213013163755
+  },
+  {
+   "n": 97,
+   "removed": "c_high_risk_list",
+   "dev": 0.9727207977207978,
+   "tune": 0.9113200473189438
+  },
+  {
+   "n": 96,
+   "removed": "c_workforce",
+   "dev": 0.9762698412698412,
+   "tune": 0.9097866884172126
+  },
+  {
+   "n": 95,
+   "removed": "c_veterans",
+   "dev": 0.9779999999999999,
+   "tune": 0.9100750122461324
+  },
+  {
+   "n": 94,
+   "removed": "c_history",
+   "dev": 0.9806666666666666,
+   "tune": 0.9051157090910062
+  },
+  {
+   "n": 93,
+   "removed": "c_gao_audit_findings",
+   "dev": 0.9823737373737373,
+   "tune": 0.9046180832086453
+  },
+  {
+   "n": 92,
+   "removed": "c_statutory_mandate",
+   "dev": 0.9840404040404039,
+   "tune": 0.9082410434382261
+  },
+  {
+   "n": 91,
+   "removed": "c_challenges",
+   "dev": 0.9841269841269842,
+   "tune": 0.9088637994984345
+  },
+  {
+   "n": 90,
+   "removed": "c_elderly",
+   "dev": 0.9841919191919192,
+   "tune": 0.9128683572884181
+  },
+  {
+   "n": 89,
+   "removed": "c_small_business",
+   "dev": 0.9858888888888888,
+   "tune": 0.9138148187614937
+  },
+  {
+   "n": 88,
+   "removed": "c_benefit_eligibility",
+   "dev": 0.9875555555555555,
+   "tune": 0.9131559073188534
+  },
+  {
+   "n": 87,
+   "removed": "c_fraud_improper",
+   "dev": 0.9880555555555555,
+   "tune": 0.9118426304370716
+  },
+  {
+   "n": 86,
+   "removed": "t_public_health",
+   "dev": 0.9880555555555555,
+   "tune": 0.9087827326265147
+  },
+  {
+   "n": 85,
+   "removed": "t_veterans",
+   "dev": 0.9880555555555555,
+   "tune": 0.9065787815017003
+  },
+  {
+   "n": 84,
+   "removed": "t_income_security",
+   "dev": 0.9880555555555555,
+   "tune": 0.9042213356473376
+  },
+  {
+   "n": 83,
+   "removed": "t_financial_sector",
+   "dev": 0.9880555555555555,
+   "tune": 0.9019828354645159
+  },
+  {
+   "n": 82,
+   "removed": "c_loans_insurance",
+   "dev": 0.9883333333333333,
+   "tune": 0.9021470743643316
+  },
+  {
+   "n": 81,
+   "removed": "c_it_systems",
+   "dev": 0.9888888888888888,
+   "tune": 0.9016287295777613
+  },
+  {
+   "n": 80,
+   "removed": "c_new_recommendations",
+   "dev": 0.9905555555555554,
+   "tune": 0.8986280185412564
+  },
+  {
+   "n": 79,
+   "removed": "t_defense_military",
+   "dev": 0.9905555555555554,
+   "tune": 0.8969580556081421
+  },
+  {
+   "n": 78,
+   "removed": "t_military_personnel",
+   "dev": 0.9905555555555554,
+   "tune": 0.8960823931590517
+  },
+  {
+   "n": 77,
+   "removed": "t_immigration_border",
+   "dev": 0.9905555555555554,
+   "tune": 0.8955063694690836
+  },
+  {
+   "n": 76,
+   "removed": "t_federal_workforce",
+   "dev": 0.9905555555555554,
+   "tune": 0.8931935033445603
+  },
+  {
+   "n": 75,
+   "removed": "t_disaster_emergency",
+   "dev": 0.9905555555555554,
+   "tune": 0.8913824550612613
+  },
+  {
+   "n": 74,
+   "removed": "t_children_families",
+   "dev": 0.9905555555555554,
+   "tune": 0.889528561035228
+  },
+  {
+   "n": 73,
+   "removed": "t_region_asia",
+   "dev": 0.9905555555555554,
+   "tune": 0.8890181022983965
+  },
+  {
+   "n": 72,
+   "removed": "t_region_middle_east",
+   "dev": 0.9905555555555554,
+   "tune": 0.8875232242721536
+  },
+  {
+   "n": 71,
+   "removed": "t_agency_army",
+   "dev": 0.9905555555555554,
+   "tune": 0.8870084223490192
+  },
+  {
+   "n": 70,
+   "removed": "t_agency_state_usaid",
+   "dev": 0.9905555555555554,
+   "tune": 0.8849845998360364
+  },
+  {
+   "n": 69,
+   "removed": "t_agency_doe",
+   "dev": 0.9905555555555554,
+   "tune": 0.8854983349531426
+  },
+  {
+   "n": 68,
+   "removed": "t_agency_treasury_irs",
+   "dev": 0.9905555555555554,
+   "tune": 0.8849527333620436
+  },
+  {
+   "n": 67,
+   "removed": "t_agency_nasa",
+   "dev": 0.9905555555555554,
+   "tune": 0.8849298944902839
+  },
+  {
+   "n": 66,
+   "removed": "t_small_business",
+   "dev": 0.9902777777777779,
+   "tune": 0.8823149916073955
+  },
+  {
+   "n": 65,
+   "removed": "t_weapon_acquisition",
+   "dev": 0.9886111111111112,
+   "tune": 0.8798201287138057
+  },
+  {
+   "n": 64,
+   "removed": "t_science_rd",
+   "dev": 0.9880555555555556,
+   "tune": 0.8688652991781913
+  },
+  {
+   "n": 63,
+   "removed": "t_foreign_aid",
+   "dev": 0.986388888888889,
+   "tune": 0.867519276161351
+  },
+  {
+   "n": 62,
+   "removed": "t_cybersecurity",
+   "dev": 0.9847222222222223,
+   "tune": 0.8658832986704926
+  },
+  {
+   "n": 61,
+   "removed": "t_tax",
+   "dev": 0.9825,
+   "tune": 0.8658256927925273
+  },
+  {
+   "n": 60,
+   "removed": "c_facilities",
+   "dev": 0.981388888888889,
+   "tune": 0.8581713327989807
+  },
+  {
+   "n": 59,
+   "removed": "t_crime_justice",
+   "dev": 0.9808333333333333,
+   "tune": 0.8478535485029041
+  },
+  {
+   "n": 58,
+   "removed": "c_contractors",
+   "dev": 0.9797222222222223,
+   "tune": 0.8460914681354463
+  },
+  {
+   "n": 57,
+   "removed": "t_region_latin_america",
+   "dev": 0.9787222222222223,
+   "tune": 0.8434195718568277
+  },
+  {
+   "n": 56,
+   "removed": "t_agency_dhs",
+   "dev": 0.9759444444444445,
+   "tune": 0.8378739066949078
+  },
+  {
+   "n": 55,
+   "removed": "t_environment",
+   "dev": 0.9726111111111112,
+   "tune": 0.834291199680935
+  },
+  {
+   "n": 54,
+   "removed": "t_court_decision",
+   "dev": 0.9699444444444445,
+   "tune": 0.8323794013063189
+  },
+  {
+   "n": 53,
+   "removed": "t_agency_interior",
+   "dev": 0.9666111111111112,
+   "tune": 0.8300669278139063
+  },
+  {
+   "n": 52,
+   "removed": "c_grants_state_local",
+   "dev": 0.9631111111111111,
+   "tune": 0.8247842508491802
+  },
+  {
+   "n": 51,
+   "removed": "c_funding_levels",
+   "dev": 0.9600555555555556,
+   "tune": 0.823828060177214
+  },
+  {
+   "n": 50,
+   "removed": "c_state_variation",
+   "dev": 0.9604206349206349,
+   "tune": 0.8169811148153748
+  },
+  {
+   "n": 49,
+   "removed": "c_children",
+   "dev": 0.9590925925925925,
+   "tune": 0.8108533641758721
+  },
+  {
+   "n": 48,
+   "removed": "t_civil_rights",
+   "dev": 0.9590252525252526,
+   "tune": 0.8026096795315026
+  },
+  {
+   "n": 47,
+   "removed": "c_tax",
+   "dev": 0.9605530303030302,
+   "tune": 0.7999081296697748
+  },
+  {
+   "n": 46,
+   "removed": "t_regulatory_process",
+   "dev": 0.9583308080808081,
+   "tune": 0.7926837245312123
+  },
+  {
+   "n": 45,
+   "removed": "c_cybersecurity",
+   "dev": 0.9557592592592594,
+   "tune": 0.7890862610807251
+  },
+  {
+   "n": 44,
+   "removed": "c_prior_recommendations",
+   "dev": 0.9544814814814815,
+   "tune": 0.7870976435259227
+  },
+  {
+   "n": 43,
+   "removed": "c_disabilities",
+   "dev": 0.9518148148148149,
+   "tune": 0.7917888420100919
+  },
+  {
+   "n": 42,
+   "removed": "c_cost_schedule_overrun",
+   "dev": 0.9509814814814816,
+   "tune": 0.7897091565779968
+  },
+  {
+   "n": 41,
+   "removed": "c_performance_measures",
+   "dev": 0.9475277777777777,
+   "tune": 0.7799193363303372
+  },
+  {
+   "n": 40,
+   "removed": "t_congress_elections",
+   "dev": 0.9452037037037038,
+   "tune": 0.7689470137451826
+  },
+  {
+   "n": 39,
+   "removed": "t_housing_mortgage",
+   "dev": 0.9427037037037038,
+   "tune": 0.7637247367241762
+  },
+  {
+   "n": 38,
+   "removed": "t_education",
+   "dev": 0.9387169312169313,
+   "tune": 0.7509454936901823
+  },
+  {
+   "n": 37,
+   "removed": "t_region_europe_russia",
+   "dev": 0.9328280423280425,
+   "tune": 0.7486002822392389
+  },
+  {
+   "n": 36,
+   "removed": "t_wmd_arms_control",
+   "dev": 0.9285502645502645,
+   "tune": 0.7404260375148478
+  },
+  {
+   "n": 35,
+   "removed": "c_pending_legislation",
+   "dev": 0.9229999999999999,
+   "tune": 0.7396140674625431
+  },
+  {
+   "n": 34,
+   "removed": "c_interagency_coord",
+   "dev": 0.9222489177489177,
+   "tune": 0.7329110572458287
+  },
+  {
+   "n": 33,
+   "removed": "t_intl_trade",
+   "dev": 0.9188679653679653,
+   "tune": 0.7268250263295549
+  },
+  {
+   "n": 32,
+   "removed": "t_health_care_coverage",
+   "dev": 0.9123401875901875,
+   "tune": 0.717087153392394
+  },
+  {
+   "n": 31,
+   "removed": "t_telecom",
+   "dev": 0.9038228715728717,
+   "tune": 0.711608080518763
+  },
+  {
+   "n": 30,
+   "removed": "c_statute_provisions",
+   "dev": 0.8968268273121214,
+   "tune": 0.7127954916052756
+  },
+  {
+   "n": 29,
+   "removed": "t_intelligence",
+   "dev": 0.8896884597996664,
+   "tune": 0.7085588476811873
+  },
+  {
+   "n": 28,
+   "removed": "c_missing_plan",
+   "dev": 0.8824632777088531,
+   "tune": 0.6974851705244103
+  },
+  {
+   "n": 27,
+   "removed": "c_survey",
+   "dev": 0.8741667175417175,
+   "tune": 0.7055336631188256
+  },
+  {
+   "n": 26,
+   "removed": "t_agency_hhs",
+   "dev": 0.8663977394600829,
+   "tune": 0.6867954121708925
+  },
+  {
+   "n": 25,
+   "removed": "t_natural_resources",
+   "dev": 0.8579366178266179,
+   "tune": 0.6770044772724605
+  },
+  {
+   "n": 24,
+   "removed": "c_legal_interpretation",
+   "dev": 0.8479146569755088,
+   "tune": 0.6773315916208147
+  },
+  {
+   "n": 23,
+   "removed": "c_data_reliability",
+   "dev": 0.8398145726019444,
+   "tune": 0.6629706329917443
+  },
+  {
+   "n": 22,
+   "removed": "t_federal_budget",
+   "dev": 0.8269244686971345,
+   "tune": 0.6519092519301056
+  },
+  {
+   "n": 21,
+   "removed": "t_contracting",
+   "dev": 0.8132627366121612,
+   "tune": 0.6387884163004178
+  },
+  {
+   "n": 20,
+   "removed": "t_agriculture_food",
+   "dev": 0.7988158483851877,
+   "tune": 0.6235813568830287
+  },
+  {
+   "n": 19,
+   "removed": "t_foreign_relations",
+   "dev": 0.7854064640983325,
+   "tune": 0.6113512718617061
+  },
+  {
+   "n": 18,
+   "removed": "t_homeland_security",
+   "dev": 0.7674914502049952,
+   "tune": 0.584241187199445
+  },
+  {
+   "n": 17,
+   "removed": "c_policy_debate",
+   "dev": 0.748142584619984,
+   "tune": 0.5690622705785564
+  },
+  {
+   "n": 16,
+   "removed": "t_transportation",
+   "dev": 0.7272065949564556,
+   "tune": 0.5385537219667698
+  },
+  {
+   "n": 15,
+   "removed": "c_international",
+   "dev": 0.7086674359810118,
+   "tune": 0.5146322250844425
+  },
+  {
+   "n": 14,
+   "removed": "t_energy",
+   "dev": 0.6833008866006047,
+   "tune": 0.4932045509802484
+  },
+  {
+   "n": 13,
+   "removed": "t_it_systems",
+   "dev": 0.6507711569367767,
+   "tune": 0.47204262211952225
+  },
+  {
+   "n": 12,
+   "removed": "c_regulation",
+   "dev": 0.6157565798461273,
+   "tune": 0.4462439380955363
+  },
+  {
+   "n": 11,
+   "removed": "c_testimony",
+   "dev": 0.5867549761043268,
+   "tune": 0.4061669268785164
+  },
+  {
+   "n": 10,
+   "removed": "c_emergency_disaster",
+   "dev": 0.5461597511097929,
+   "tune": 0.3763851953373788
+  }
+ ]
+}

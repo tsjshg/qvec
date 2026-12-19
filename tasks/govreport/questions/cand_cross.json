@@ -1,0 +1,475 @@
+{
+ "c_gao_audit_findings": {
+  "ja": "GAOの監査・調査の結果を示す文書",
+  "axis": "genre",
+  "instructions": "Does this document present findings from a GAO (Government Accountability Office) review, audit, or investigation?",
+  "criteria": {
+   "true": "The document reports what GAO found when it reviewed, audited, or investigated a federal agency, program, or issue.",
+   "false": "The document does not report findings from a GAO review, audit, or investigation, such as a background or legal report."
+  },
+  "est_share": 0.58,
+  "tally": "74/125"
+ },
+ "c_testimony": {
+  "ja": "議会での証言・陳述",
+  "axis": "genre",
+  "instructions": "Is this document a statement or testimony delivered before a congressional committee or subcommittee?",
+  "criteria": {
+   "true": "The document describes itself as a testimony or statement presented to a congressional committee or subcommittee.",
+   "false": "The document is a report or memo, not a testimony or statement presented to a congressional committee."
+  },
+  "est_share": 0.12,
+  "tally": "19/125"
+ },
+ "c_new_recommendations": {
+  "ja": "改善の提言を含む文書",
+  "axis": "recommendations",
+  "instructions": "Does this document state that GAO recommends specific actions to a federal agency?",
+  "criteria": {
+   "true": "The document states that GAO recommends, or is making recommendations for, specific actions by a federal agency or official.",
+   "false": "The document does not state any GAO recommendation to an agency; not stated means no."
+  },
+  "est_share": 0.25,
+  "tally": "17/125"
+ },
+ "c_prior_recommendations": {
+  "ja": "過去の提言の実施状況にふれる",
+  "axis": "recommendations",
+  "instructions": "Does this document discuss whether agencies have implemented recommendations that GAO made in earlier reports?",
+  "criteria": {
+   "true": "The document describes the status of recommendations GAO made in earlier reports, such as how many were implemented or remain open.",
+   "false": "The document does not discuss the status of recommendations from earlier GAO reports."
+  },
+  "est_share": 0.1,
+  "tally": "12/125"
+ },
+ "c_high_risk_list": {
+  "ja": "GAOの高リスク分野に指定",
+  "axis": "recommendations",
+  "instructions": "Does this document mention that the issue is on GAO's high-risk list?",
+  "criteria": {
+   "true": "The document states that GAO has designated the program, agency, or issue as a high-risk area or placed it on its high-risk list.",
+   "false": "The document does not mention GAO's high-risk designation or high-risk list."
+  },
+  "est_share": 0.06,
+  "tally": "8/125"
+ },
+ "c_statutory_mandate": {
+  "ja": "法律・委員会報告で調査が義務づけられた",
+  "axis": "origin",
+  "instructions": "Does this document state that a law or a congressional committee report required GAO to do this work?",
+  "criteria": {
+   "true": "The document states that a statute or a committee report mandated, required, or directed GAO to conduct this review.",
+   "false": "The document does not state that a statute or committee report required this work; a simple request does not count."
+  },
+  "est_share": 0.07,
+  "tally": "8/125"
+ },
+ "c_survey": {
+  "ja": "調査票によるアンケートを実施",
+  "axis": "method",
+  "instructions": "Does this document report results of a survey or questionnaire that the authors sent to agencies, officials, or organizations?",
+  "criteria": {
+   "true": "The document states that its authors surveyed or sent a questionnaire to a set of agencies, officials, states, providers, or organizations.",
+   "false": "The document does not describe a survey or questionnaire conducted by its authors."
+  },
+  "est_share": 0.08,
+  "tally": "5/125"
+ },
+ "c_history": {
+  "ja": "数十年にわたる経緯をたどる",
+  "axis": "content",
+  "instructions": "Does this document trace the history of a law, program, or policy over several decades?",
+  "criteria": {
+   "true": "The document describes how the law, program, or policy has developed since its origins or over several decades.",
+   "false": "The document focuses on the current situation or recent years and does not trace a multi-decade history."
+  },
+  "est_share": 0.18,
+  "tally": "19/125"
+ },
+ "c_funding_levels": {
+  "ja": "予算額・歳出額を扱う",
+  "axis": "money",
+  "instructions": "Does this document discuss the amount of federal funding, appropriations, or spending for a program or agency?",
+  "criteria": {
+   "true": "The document gives or discusses dollar amounts of federal appropriations, budget requests, obligations, or spending for a program or agency.",
+   "false": "The document does not discuss amounts of federal funding or spending for a program or agency."
+  },
+  "est_share": 0.3,
+  "tally": "39/125"
+ },
+ "c_cost_estimate": {
+  "ja": "費用・節減額の見積もりを検討",
+  "axis": "money",
+  "instructions": "Does this document examine an estimate of the cost of a program or project, or of potential savings?",
+  "criteria": {
+   "true": "The document assesses or reports an estimate of a program's or project's costs, revenue loss, or achievable savings.",
+   "false": "The document does not examine a cost, revenue, or savings estimate."
+  },
+  "est_share": 0.1,
+  "tally": "12/125"
+ },
+ "c_cost_schedule_overrun": {
+  "ja": "費用の超過や工程の遅れ",
+  "axis": "execution",
+  "instructions": "Does this document report cost increases or schedule delays in a program or project?",
+  "criteria": {
+   "true": "The document states that a program, acquisition, construction, or system project has had cost growth, missed milestones, or schedule delays.",
+   "false": "The document does not report cost growth or schedule delays in a program or project."
+  },
+  "est_share": 0.07,
+  "tally": "7/125"
+ },
+ "c_fraud_improper": {
+  "ja": "不正・不適切な支払い・浪費",
+  "axis": "integrity",
+  "instructions": "Does this document discuss fraud, improper payments, waste, or abuse involving federal funds or programs?",
+  "criteria": {
+   "true": "The document discusses fraud, improper payments, ineligible recipients, waste, or abuse related to a federal program or federal funds.",
+   "false": "The document does not discuss fraud, improper payments, waste, or abuse."
+  },
+  "est_share": 0.1,
+  "tally": "9/125"
+ },
+ "c_data_reliability": {
+  "ja": "データの不備・信頼性の問題",
+  "axis": "integrity",
+  "instructions": "Does this document identify problems with the accuracy, completeness, or reliability of data used by an agency?",
+  "criteria": {
+   "true": "The document states that data an agency collects or uses are inaccurate, incomplete, inconsistent, unreliable, or unavailable.",
+   "false": "The document does not identify problems with the quality or availability of data."
+  },
+  "est_share": 0.14,
+  "tally": "17/125"
+ },
+ "c_performance_measures": {
+  "ja": "成果目標・業績指標",
+  "axis": "management",
+  "instructions": "Does this document discuss performance goals, performance measures, or evaluations of program results?",
+  "criteria": {
+   "true": "The document discusses an agency's performance goals or measures, or how program results are measured or evaluated.",
+   "false": "The document does not discuss performance goals, measures, or evaluation of results."
+  },
+  "est_share": 0.1,
+  "tally": "9/125"
+ },
+ "c_workforce": {
+  "ja": "職員・人員・人材の問題",
+  "axis": "management",
+  "instructions": "Does this document discuss the workforce of an agency or program, such as staffing levels, training, skills, or pay?",
+  "criteria": {
+   "true": "The document discusses staffing levels, hiring, training, skills, pay, or benefits of federal employees or other personnel carrying out a program.",
+   "false": "The document does not discuss the workforce, staffing, or personnel of an agency or program."
+  },
+  "est_share": 0.13,
+  "tally": "15/125"
+ },
+ "c_cybersecurity": {
+  "ja": "情報セキュリティ・サイバー",
+  "axis": "technology",
+  "instructions": "Does this document discuss information security or cybersecurity?",
+  "criteria": {
+   "true": "The document discusses protecting computer systems, networks, or information from unauthorized access, cyber attacks, or cyber crime.",
+   "false": "The document does not discuss information security or cybersecurity."
+  },
+  "est_share": 0.07,
+  "tally": "9/125"
+ },
+ "c_it_systems": {
+  "ja": "情報システムの開発・運用",
+  "axis": "technology",
+  "instructions": "Does this document discuss the development, modernization, or use of agency computer or information technology systems?",
+  "criteria": {
+   "true": "The document discusses an agency's information technology or computer systems, such as their development, modernization, data sharing, or capabilities.",
+   "false": "The document does not discuss agency information technology or computer systems."
+  },
+  "est_share": 0.07,
+  "tally": "6/125"
+ },
+ "c_grants_state_local": {
+  "ja": "州・地方政府への補助金・資金",
+  "axis": "intergovernmental",
+  "instructions": "Does this document discuss federal grants or funds provided to state or local governments?",
+  "criteria": {
+   "true": "The document discusses federal grants, formula funds, or other federal funding provided to states, localities, territories, or tribes.",
+   "false": "The document does not discuss federal grants or funds provided to state or local governments."
+  },
+  "est_share": 0.08,
+  "tally": "6/125"
+ },
+ "c_state_variation": {
+  "ja": "州ごとの制度・法律の違い",
+  "axis": "intergovernmental",
+  "instructions": "Does this document describe differences among states in their laws, programs, or practices?",
+  "criteria": {
+   "true": "The document states that states' laws, requirements, programs, or practices vary, or compares specific states.",
+   "false": "The document does not describe differences among states."
+  },
+  "est_share": 0.1,
+  "tally": "13/125"
+ },
+ "c_international": {
+  "ja": "外国・国際機関がかかわる",
+  "axis": "scope",
+  "instructions": "Does this document involve foreign countries or international organizations?",
+  "criteria": {
+   "true": "The document discusses foreign countries, foreign governments, international organizations, treaties, or U.S. activities abroad.",
+   "false": "The document concerns only domestic U.S. matters."
+  },
+  "est_share": 0.23,
+  "tally": "29/125"
+ },
+ "c_regulation": {
+  "ja": "規則の制定・改正",
+  "axis": "legal",
+  "instructions": "Does this document discuss federal regulations or the rulemaking process?",
+  "criteria": {
+   "true": "The document discusses federal regulations issued, proposed, or revised by an agency, or the process agencies use to make rules.",
+   "false": "The document does not discuss federal regulations or rulemaking."
+  },
+  "est_share": 0.15,
+  "tally": "18/125"
+ },
+ "c_legal_interpretation": {
+  "ja": "判決・法解釈",
+  "axis": "legal",
+  "instructions": "Does this document discuss court decisions or the legal interpretation of a statute or the Constitution?",
+  "criteria": {
+   "true": "The document discusses rulings of courts or other adjudicators, or analyzes how a statute or constitutional provision is legally interpreted.",
+   "false": "The document does not discuss court decisions or legal interpretation."
+  },
+  "est_share": 0.09,
+  "tally": "11/125"
+ },
+ "c_tax": {
+  "ja": "税制・税収",
+  "axis": "money",
+  "instructions": "Does this document discuss federal taxes, such as tax provisions, tax rates, tax credits, or tax administration?",
+  "criteria": {
+   "true": "The document discusses federal taxes, including tax provisions, rates, credits, deductions, revenue from taxes, or the IRS's administration of taxes.",
+   "false": "The document does not discuss federal taxes."
+  },
+  "est_share": 0.1,
+  "tally": "10/125"
+ },
+ "c_statute_provisions": {
+  "ja": "成立した法律の規定を説明",
+  "axis": "legislation",
+  "instructions": "Does this document describe the provisions or requirements of a specific enacted federal law?",
+  "criteria": {
+   "true": "The document names an enacted federal statute (an act or public law) and describes what it requires, authorizes, or changed.",
+   "false": "The document does not describe the provisions of a specific enacted federal law."
+  },
+  "est_share": 0.4,
+  "tally": "51/125"
+ },
+ "c_pending_legislation": {
+  "ja": "審議中の法案・立法提案",
+  "axis": "legislation",
+  "instructions": "Does this document discuss bills or legislative proposals that had not been enacted?",
+  "criteria": {
+   "true": "The document discusses bills introduced in Congress or legislative proposals that were pending, under consideration, or not enacted.",
+   "false": "The document does not discuss pending or proposed legislation."
+  },
+  "est_share": 0.12,
+  "tally": "13/125"
+ },
+ "c_president_administration": {
+  "ja": "大統領・政権の方針や行動",
+  "axis": "actors",
+  "instructions": "Does this document discuss actions, proposals, or policies of the President or the Administration?",
+  "criteria": {
+   "true": "The document discusses the President's or the Administration's actions, such as budget proposals, executive orders, vetoes, initiatives, or policy priorities.",
+   "false": "The document does not discuss actions or policies of the President or the Administration."
+  },
+  "est_share": 0.12,
+  "tally": "14/125"
+ },
+ "c_options_for_congress": {
+  "ja": "議会が検討しうる選択肢",
+  "axis": "purpose",
+  "instructions": "Does this document present policy options or issues for Congress to consider?",
+  "criteria": {
+   "true": "The document lays out options, questions, or issues that Congress may consider or act on.",
+   "false": "The document does not present options or issues for Congress to consider."
+  },
+  "est_share": 0.12,
+  "tally": "14/125"
+ },
+ "c_policy_debate": {
+  "ja": "賛否の対立する議論を紹介",
+  "axis": "purpose",
+  "instructions": "Does this document describe a debate in which supporters and critics hold opposing views on a policy?",
+  "criteria": {
+   "true": "The document describes arguments of proponents and opponents, critics, or stakeholders who disagree about a policy or issue.",
+   "false": "The document does not describe opposing views on a policy."
+  },
+  "est_share": 0.11,
+  "tally": "14/125"
+ },
+ "c_challenges": {
+  "ja": "課題・障害を挙げる",
+  "axis": "findings",
+  "instructions": "Does this document identify challenges or barriers that agencies or other parties face?",
+  "criteria": {
+   "true": "The document identifies challenges, barriers, obstacles, or factors that hinder an agency, program, or other parties.",
+   "false": "The document does not identify challenges or barriers."
+  },
+  "est_share": 0.2,
+  "tally": "22/125"
+ },
+ "c_contractors": {
+  "ja": "政府の契約業者",
+  "axis": "actors",
+  "instructions": "Does this document discuss contractors that perform work for the federal government?",
+  "criteria": {
+   "true": "The document discusses government contracts or private contractors performing work or providing services for federal agencies.",
+   "false": "The document does not discuss government contracts or contractors."
+  },
+  "est_share": 0.11,
+  "tally": "14/125"
+ },
+ "c_private_industry": {
+  "ja": "民間企業・業界の役割や意見",
+  "axis": "actors",
+  "instructions": "Does this document discuss the role, views, or behavior of private companies or an industry?",
+  "criteria": {
+   "true": "The document discusses private companies, an industry, or industry groups, such as their practices, views, or market behavior.",
+   "false": "The document does not discuss private companies or industries."
+  },
+  "est_share": 0.15,
+  "tally": "17/125"
+ },
+ "c_interagency_coord": {
+  "ja": "省庁間の連携・情報共有",
+  "axis": "management",
+  "instructions": "Does this document discuss coordination or information sharing among multiple agencies or levels of government?",
+  "criteria": {
+   "true": "The document discusses coordination, collaboration, or information sharing between federal agencies, or between federal, state, and local governments.",
+   "false": "The document does not discuss coordination or information sharing among agencies or governments."
+  },
+  "est_share": 0.1,
+  "tally": "13/125"
+ },
+ "c_agency_oversight": {
+  "ja": "省庁による監督・モニタリング",
+  "axis": "management",
+  "instructions": "Does this document assess how an agency oversees or monitors a program, contractors, grantees, or regulated entities?",
+  "criteria": {
+   "true": "The document examines an agency's oversight, monitoring, inspections, or compliance checks of a program, contractors, grantees, or regulated entities.",
+   "false": "The document does not examine an agency's oversight or monitoring activities."
+  },
+  "est_share": 0.12,
+  "tally": "15/125"
+ },
+ "c_emergency_disaster": {
+  "ja": "災害・緊急事態への対応",
+  "axis": "context",
+  "instructions": "Does this document discuss disasters or emergencies, such as natural disasters, pandemics, or humanitarian crises?",
+  "criteria": {
+   "true": "The document discusses a natural disaster, pandemic, public health emergency, humanitarian crisis, or emergency preparedness and response.",
+   "false": "The document does not discuss disasters or emergencies."
+  },
+  "est_share": 0.06,
+  "tally": "5/125"
+ },
+ "c_facilities": {
+  "ja": "施設・建物・不動産",
+  "axis": "assets",
+  "instructions": "Does this document discuss federal buildings, facilities, or real property?",
+  "criteria": {
+   "true": "The document discusses federal buildings, facilities, construction projects, leased space, or real property.",
+   "false": "The document does not discuss federal buildings, facilities, or real property."
+  },
+  "est_share": 0.06,
+  "tally": "7/125"
+ },
+ "c_loans_insurance": {
+  "ja": "融資・保証・保険の制度",
+  "axis": "money",
+  "instructions": "Does this document discuss federal loans, loan guarantees, or federal insurance programs?",
+  "criteria": {
+   "true": "The document discusses federal loans, loan guarantees, or federally backed insurance, such as flood, mortgage, deposit, terrorism, or crop insurance.",
+   "false": "The document does not discuss federal loans, loan guarantees, or federal insurance programs."
+  },
+  "est_share": 0.06,
+  "tally": "7/125"
+ },
+ "c_benefit_eligibility": {
+  "ja": "受給資格・給付額",
+  "axis": "beneficiaries",
+  "instructions": "Does this document explain who is eligible for a federal benefit program or how benefit amounts are set?",
+  "criteria": {
+   "true": "The document explains eligibility rules or benefit amounts for individuals in a federal benefit program.",
+   "false": "The document does not explain eligibility rules or benefit amounts for individuals."
+  },
+  "est_share": 0.07,
+  "tally": "7/125"
+ },
+ "c_missing_plan": {
+  "ja": "戦略・計画・指針の欠如",
+  "axis": "findings",
+  "instructions": "Does this document state that an agency lacks, or needs to develop, a strategy, plan, milestones, or written guidance?",
+  "criteria": {
+   "true": "The document states that an agency lacks or has not completed a strategy, plan, milestones, policies, or written guidance.",
+   "false": "The document does not state that an agency lacks a strategy, plan, milestones, or guidance."
+  },
+  "est_share": 0.11,
+  "tally": "13/125"
+ },
+ "c_veterans": {
+  "ja": "退役軍人・負傷兵",
+  "axis": "population",
+  "instructions": "Does this document discuss veterans or wounded or disabled servicemembers?",
+  "criteria": {
+   "true": "The document discusses veterans, veterans' benefits or health care, or wounded or disabled servicemembers.",
+   "false": "The document does not discuss veterans or wounded servicemembers."
+  },
+  "est_share": 0.05,
+  "tally": "5/125"
+ },
+ "c_children": {
+  "ja": "子ども・若者",
+  "axis": "population",
+  "instructions": "Does this document discuss children or youth under 18?",
+  "criteria": {
+   "true": "The document discusses children, minors, or youth, including school children and child welfare.",
+   "false": "The document does not discuss children or youth."
+  },
+  "est_share": 0.07,
+  "tally": "7/125"
+ },
+ "c_elderly": {
+  "ja": "高齢者・メディケア受給者",
+  "axis": "population",
+  "instructions": "Does this document discuss older people, such as seniors, retirees, Medicare beneficiaries, or nursing home residents?",
+  "criteria": {
+   "true": "The document discusses older people, including seniors, retirees, Social Security or Medicare beneficiaries, or nursing home residents.",
+   "false": "The document does not discuss older people or retirees."
+  },
+  "est_share": 0.1,
+  "tally": "12/125"
+ },
+ "c_disabilities": {
+  "ja": "障害のある人",
+  "axis": "population",
+  "instructions": "Does this document discuss people with disabilities?",
+  "criteria": {
+   "true": "The document discusses people with disabilities, including disability benefits, disability rights, or disabled veterans.",
+   "false": "The document does not discuss people with disabilities."
+  },
+  "est_share": 0.05,
+  "tally": "5/125"
+ },
+ "c_small_business": {
+  "ja": "中小企業",
+  "axis": "population",
+  "instructions": "Does this document discuss small businesses?",
+  "criteria": {
+   "true": "The document discusses small businesses or small entities, including small business loans, contracting preferences, or regulatory effects on small firms.",
+   "false": "The document does not discuss small businesses."
+  },
+  "est_share": 0.06,
+  "tally": "7/125"
+ }
+}
