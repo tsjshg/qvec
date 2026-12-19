@@ -5,18 +5,13 @@ A *decision model* — a non-generative model that returns calibrated probabilit
 (here TypeSafe Jev, `jev-1.13.0`) — answers every question for every document and every query, and the
 probabilities, after a small expansion, are the vector's coordinates.
 
-Every dimension therefore has a name ("In this episode, is there a prom, homecoming, school dance, or formal ball?",
-"Which TV series is this episode from?"), and every similarity splits exactly into per-question contributions:
+![The idea of qvec: ask a text a fixed list of questions; the answers, in order, are its vector, so every dimension has a name](docs/idea.svg)
 
-```
-$ python3 locov1.py explain --task summscreen --query 124 --against bm25
-| question                                   | query             | correct           | bm25 top         | contribution |
-| y_prom_dance: ... is there a prom, ...?    | 0.99              | 0.99              | 0.14             | +0.166 |
-| ch_occasion: Which special occasion ...?   | school_dance 1.00 | school_dance 1.00 | none 0.54        | +0.110 |
-| ch_setting: Where does most of the action  | high_school 0.87  | high_school 0.98  | small_town 0.67  | +0.083 |
-| …                                          |                   |                   |                  |        |
-| cosine                                     |                   | 0.680             | 0.300            | +0.379 |
-```
+Because every dimension has a name, every similarity splits exactly into per-question contributions.
+In the example below, BM25 confuses two episodes of the same series, and qvec shows why the correct one is closer
+(`python3 locov1.py explain --task summscreen --query 124 --against bm25`):
+
+![How qvec explains a match: the answers of a query, the correct transcript and BM25's top transcript, and each question's contribution to the cosine gap](docs/overview.svg)
 
 This repository contains the code, questions, prompts and decision-model answers for the paper
 *Asking Documents Questions: Interpretable Decision-Model Vectors that Complement Lexical and Dense Retrieval*
