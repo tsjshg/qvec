@@ -1,5 +1,7 @@
 # qvec: document vectors made of answers to questions
 
+<img src="docs/icon.png" alt="qvec icon: a page whose lines are questions, each with a bar showing its answer" width="130" align="right">
+
 **qvec** represents a document by its answers to a fixed set of human-readable questions.
 A *decision model* — a non-generative model that returns calibrated probabilities over the options of a question
 (here TypeSafe Jev, `jev-1.13.0`) — answers every question for every document and every query, and the
