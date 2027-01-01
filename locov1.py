@@ -16,7 +16,7 @@ Rebuild everything from the source datasets:
   python3 locov1.py jev      --task govreport --split dev     # ask the decision model (needs TYPESAFE_API_KEY)
   python3 locov1.py screen   --task govreport        # per-question statistics on the dev split
   python3 locov1.py select   --task govreport --qfile Q --out S   # backward elimination (dev), stop on tune
-  python3 baselines.py --task govreport run --split eval --method bm25|qwen3|colbert
+  python3 baselines.py --task govreport run --split eval --method bm25|qwen3|colbert|colbert_bidir
 
 Splits (all three are disjoint):
   dev   300 documents sampled from SCROLLS train, for drafting and selecting questions. Training documents
@@ -43,7 +43,7 @@ import qvec
 HERE = Path(__file__).resolve().parent
 MAX_WORDS = 20000  # Jev accepts up to 32k tokens (document + questions); longer documents are cut (about 2%)
 BASELINES = ["bm25", "qwen3", "colbert"]
-NAMES = {"bm25": "BM25", "qwen3": "Qwen3", "colbert": "ColBERT"}
+NAMES = {"bm25": "BM25", "qwen3": "Qwen3", "colbert": "ColBERT", "colbert_bidir": "ColBERT (both directions)"}
 
 TASKS = {
     "govreport": {
@@ -355,6 +355,9 @@ def cmd_table(a):
     row("All three", three)
     r = fuse(BASELINES + ["qvec_gzcos"])
     row("All three + qvec (gzcos)", r, mcnemar(top1(three), top1(r)))
+    lines.append("| *BM25 with qvec (gzcos), compared with ColBERT alone* | | | | | | |")
+    r, late = fuse(["bm25", "qvec_gzcos"]), BASELINES[2]
+    row("BM25 + qvec (gzcos)", r, mcnemar(top1(M[late]), top1(r)))
     lines.append("\na/b: queries only the baseline (a) or only the fusion (b) ranks first; p: exact McNemar test (two-sided).")
     out = "\n".join(lines)
     if a.out:
@@ -483,6 +486,11 @@ def cmd_select(a):
     print(f"→ {a.out}")
 
 
+def add_bidir(p):
+    p.add_argument("--colbert-bidir", action="store_true", help="ColBERT with the MaxSim of both directions averaged, "
+                   "instead of the standard query-to-document MaxSim")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(required=True)
@@ -510,6 +518,8 @@ def main():
     for name, fn in [("table", cmd_table), ("rescued", cmd_rescued), ("explain", cmd_explain)]:
         p = add(name, fn, "eval")
         p.add_argument("--qset", nargs="+", help="question set (default: the paper's)")
+        if name in ("table", "rescued"):
+            add_bidir(p)
         if name == "table":
             p.add_argument("--out")
         if name == "rescued":
@@ -529,6 +539,8 @@ def main():
     p.add_argument("--min-keep", type=int, default=10)
     p.add_argument("--out", required=True)
     a = ap.parse_args()
+    if getattr(a, "colbert_bidir", False):
+        BASELINES[2] = "colbert_bidir"
     a.fn(a)
 
 

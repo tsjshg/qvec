@@ -34,13 +34,14 @@ Two long-document tasks from LoCoV1, where a summary retrieves its source docume
 | qvec alone (zcos) | .828 | .896 |
 | BM25 / + qvec | .947 / **.973** | .958 / .977 |
 | Qwen3-Embedding-0.6B / + qvec | .911 / .941 | .962 / **.981** |
-| GTE-ModernColBERT-v1 / + qvec | .876 / .953 | .966 / .978 |
-| all three / + qvec | .967 / .976 | .975 / .983 |
+| GTE-ModernColBERT-v1 / + qvec | .970 / **.973** | .957 / .975 |
+| all three / + qvec | .967 / .979 | .973 / .984 |
 
-qvec alone trails the established retrievers, but adding it to any of them improves Recall@1 significantly
-(exact McNemar test), while fusing two established retrievers rarely improves over the stronger one.
+qvec alone trails the established retrievers, but adding it raises Recall@1 of all three on both tasks, significantly
+(exact McNemar test) except for ColBERT on SummScreenFD. Fusing two established retrievers rarely improves significantly over the stronger one.
+BM25 + qvec is on par with ColBERT on SummScreenFD and better on GovReport, and its score splits by word and question.
 The gains largely remain when qvec, like the neural baselines, reads only the first 8,192 tokens of each
-document, although two of the six are then no longer significant.
+document: one of the five significant gains is lost.
 See the [supplement](docs/supplement.md) for all results.
 
 ## Quick start: reproduce the tables
@@ -97,7 +98,7 @@ For a picture of how the parts fit together, see the [map in the walkthrough](do
 | `tasks/<task>/data/jev_<split>.jsonl` | Decision-model answers: `{"id", "kind": "doc" or "sum", "scores": {question id: answer}}`. A yes/no answer is P(yes); a choice answer is `{"probabilities": {option: p}, "confidence": c}` (options with probability 0 omitted) |
 | `tasks/<task>/data/jev_eval_8k.jsonl` | Answers for the eval documents longer than 8,192 tokens, cut to 8,192 tokens |
 | `tasks/<task>/data/jev_eval_repeat.jsonl` | Answers for 30 eval documents of up to 8,192 tokens, asked a second time without cutting |
-| `tasks/<task>/data/sims_<split>_<method>.npy` | Baseline similarities, summaries (rows) x documents (columns), in `splits.json` order |
+| `tasks/<task>/data/sims_<split>_<method>.npy` | Baseline similarities, summaries (rows) x documents (columns), in `splits.json` order. `colbert` is the standard query-to-document score; `colbert_bidir` averages both directions ([why](docs/supplement.md#10-colbert-one-direction-or-both)) |
 | `prompts/question_design/` | The verbatim prompts with which an LLM agent drafted the questions |
 
 The [supplement](docs/supplement.md#6-question-sets-selection-and-splits) describes the question sets, how they were selected, and the splits.

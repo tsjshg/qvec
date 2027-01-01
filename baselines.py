@@ -1,13 +1,16 @@
 """Baseline retrievers for the LoCoV1 tasks: summaries (queries) x documents similarity matrices.
 
-  python3 baselines.py --task govreport run --split eval --method bm25|qwen3|colbert
+  python3 baselines.py --task govreport run --split eval --method bm25|qwen3|colbert|colbert_bidir
       → tasks/<task>/data/sims_<split>_<method>.npy   (row i = summary i, column j = document j)
 
   bm25     BM25 (k1=1.2, b=0.75) over the document's words; each distinct query word counts once.
   qwen3    Qwen3-Embedding-0.6B. The query gets a task instruction (as the model card recommends); documents
            are encoded as they are. Up to 8,192 tokens.
-  colbert  GTE-ModernColBERT-v1. Query and document are both encoded on the document side, and the MaxSim
-           scores of both directions are averaged. Up to 8,192 tokens.
+  colbert  GTE-ModernColBERT-v1 with the standard query-to-document MaxSim: for each query token, the most similar
+           document token; averaged over the query tokens. Queries are encoded on the document side, because they
+           exceed the default query length of the model (48 tokens). Up to 8,192 tokens.
+  colbert_bidir  The same embeddings, with the MaxSim scores of both directions averaged. For comparison only
+           (docs/supplement.md, section 10).
 Rows and columns follow tasks/<task>/data/splits.json. Needs `locov1.py download` and `prepare` first.
 """
 import argparse
@@ -87,7 +90,7 @@ def encode_colbert_docs(texts, max_len=8192, batch=4):
     return out
 
 
-def colbert(qs, ds, batch=16):
+def colbert(qs, ds, batch=16, bidir=False):
     import torch
     dev = device()
     Q = encode_colbert_docs(qs)
@@ -108,8 +111,10 @@ def colbert(qs, ds, batch=16):
             pad, mask = pad.to(dev), mask.to(dev)
             sim = torch.einsum("qd,bld->bql", Qa, pad).float().masked_fill(~mask[:, None, :], -1e4)
             a2b = sim.max(2).values.mean(1)
-            b2a = sim.max(1).values.masked_fill(~mask, 0).sum(1) / mask.sum(1)
-            S[qn, idx] = ((a2b + b2a) / 2).cpu().numpy()
+            if bidir:
+                b2a = sim.max(1).values.masked_fill(~mask, 0).sum(1) / mask.sum(1)
+                a2b = (a2b + b2a) / 2
+            S[qn, idx] = a2b.cpu().numpy()
         if (qn + 1) % 100 == 0:
             print(f"    queries {qn + 1}/{len(Q)}", flush=True)
     return S
@@ -121,7 +126,8 @@ def cmd_run(a):
     ids = t.ids(a.split)
     ds = [locov1.clip(sp["docs"][i]) for i in ids]
     qs = [locov1.norm(sp["queries"][i]) for i in ids]
-    fn = {"bm25": bm25, "qwen3": lambda q, d: qwen3(q, d, t.cfg["qwen_instruct"]), "colbert": colbert}[a.method]
+    fn = {"bm25": bm25, "qwen3": lambda q, d: qwen3(q, d, t.cfg["qwen_instruct"]), "colbert": colbert,
+          "colbert_bidir": lambda q, d: colbert(q, d, bidir=True)}[a.method]
     S = fn(qs, ds).astype(np.float32)
     out = t.data / f"sims_{a.split}_{a.method}.npy"
     np.save(out, S)
@@ -135,7 +141,7 @@ def main():
     sub = ap.add_subparsers(required=True)
     p = sub.add_parser("run")
     p.add_argument("--split", choices=["dev", "tune", "eval"], required=True)
-    p.add_argument("--method", choices=["bm25", "qwen3", "colbert"], required=True)
+    p.add_argument("--method", choices=["bm25", "qwen3", "colbert", "colbert_bidir"], required=True)
     p.set_defaults(fn=cmd_run)
     a = ap.parse_args()
     a.fn(a)

@@ -13,7 +13,8 @@ New to the method? Start with the [walkthrough](walkthrough.md).
 [6. Questions and splits](#6-question-sets-selection-and-splits) ·
 [7. Documents and summaries](#7-how-well-a-document-and-its-summary-agree) ·
 [8. Cost and time](#8-cost-and-response-time-table-1) ·
-[9. Asking the decision model](#9-how-the-decision-model-was-asked)
+[9. Asking the decision model](#9-how-the-decision-model-was-asked) ·
+[10. ColBERT scoring](#10-colbert-one-direction-or-both)
 
 Common to all tables: each query is a summary, and the only relevant document is its source. *a/b* counts the queries that only
 the baseline (a) or only the fusion (b) ranks first; *p* is the exact two-sided McNemar test, uncorrected. Tied documents share their average rank.
@@ -22,8 +23,11 @@ the baseline (a) or only the fusion (b) ranks first; *p* is the exact two-sided 
 
 ![Recall@1 of BM25, Qwen3, ColBERT and the fusion of all three, alone and after adding qvec, on both tasks; qvec raises every one](supplement_gains.svg)
 
-Compared with Table 2 of the paper, these tables add Recall@5 and Recall@10, qvec alone with `gzcos`, and fusion with `zcos`.
-In fusion, `gzcos` gives a higher Recall@1 than `zcos` in all six cases; with `zcos`, only two of the six gains are significant.
+Compared with Table 2 of the paper, these tables add Recall@5 and Recall@10, qvec alone with `gzcos`, fusion with `zcos`,
+and BM25 with qvec against ColBERT, a comparison we made only after seeing the test results.
+In fusion, `gzcos` gives a higher Recall@1 than `zcos` in all six cases.
+With `zcos`, Recall@1 rises in five of the six cases, and only the gain of BM25 on GovReport is significant (ColBERT on GovReport: p = .0501).
+ColBERT uses the standard query-to-document MaxSim; [section 10](#10-colbert-one-direction-or-both) shows what changes with both directions.
 
 **SummScreenFD** (338 queries, 78 questions, 230 dimensions)
 
@@ -33,21 +37,23 @@ In fusion, `gzcos` gives a higher Recall@1 than `zcos` in all six cases; with `z
 | qvec (gzcos) | .827 | .760 | .923 | .959 |  | |
 | BM25 | .967 | .947 | .985 | .994 |  | |
 | Qwen3 | .944 | .911 | .988 | .997 |  | |
-| ColBERT | .907 | .876 | .947 | .967 |  | |
+| ColBERT | .980 | .970 | .988 | .997 |  | |
 | *fusion with qvec (gzcos), compared with the partner alone* | | | | | | |
 | + BM25 | .981 | .973 | .991 | 1.000 | 0/9 | .004 |
 | + Qwen3 | .964 | .941 | .997 | .997 | 5/15 | .041 |
-| + ColBERT | .965 | .953 | .979 | .988 | 3/29 | <.001 |
+| + ColBERT | .981 | .973 | .991 | .997 | 2/3 | 1.000 |
 | *fusion with qvec (zcos), compared with the partner alone* | | | | | | |
 | + BM25 | .976 | .964 | .991 | 1.000 | 1/7 | .070 |
 | + Qwen3 | .962 | .935 | .997 | 1.000 | 6/14 | .115 |
-| + ColBERT | .966 | .950 | .991 | .994 | 4/29 | <.001 |
+| + ColBERT | .977 | .962 | .997 | 1.000 | 6/3 | .508 |
 | *fusion of established retrievers, compared with the stronger one* | | | | | | |
 | BM25+Qwen3 | .979 | .964 | .994 | 1.000 | 2/8 | .109 |
-| BM25+ColBERT | .971 | .956 | .988 | .994 | 1/4 | .375 |
-| Qwen3+ColBERT | .962 | .941 | .991 | .997 | 2/12 | .013 |
-| All three | .979 | .967 | .991 | .997 |  | |
-| All three + qvec (gzcos) | .984 | .976 | .994 | 1.000 | 0/3 | .250 |
+| BM25+ColBERT | .976 | .964 | .988 | .997 | 4/2 | .688 |
+| Qwen3+ColBERT | .980 | .964 | .997 | .997 | 5/3 | .727 |
+| All three | .980 | .967 | .994 | 1.000 |  | |
+| All three + qvec (gzcos) | .986 | .979 | .997 | 1.000 | 0/4 | .125 |
+| *BM25 with qvec (gzcos), compared with ColBERT alone* | | | | | | |
+| BM25 + qvec (gzcos) | .981 | .973 | .991 | 1.000 | 3/4 | 1.000 |
 
 **GovReport** (972 queries, 98 questions, 476 dimensions)
 
@@ -57,40 +63,43 @@ In fusion, `gzcos` gives a higher Recall@1 than `zcos` in all six cases; with `z
 | qvec (gzcos) | .937 | .896 | .987 | .997 |  | |
 | BM25 | .978 | .958 | 1.000 | 1.000 |  | |
 | Qwen3 | .981 | .962 | 1.000 | 1.000 |  | |
-| ColBERT | .982 | .966 | .999 | 1.000 |  | |
+| ColBERT | .977 | .957 | .999 | 1.000 |  | |
 | *fusion with qvec (gzcos), compared with the partner alone* | | | | | | |
 | + BM25 | .989 | .977 | 1.000 | 1.000 | 1/20 | <.001 |
 | + Qwen3 | .990 | .981 | 1.000 | 1.000 | 2/21 | <.001 |
-| + ColBERT | .989 | .978 | 1.000 | 1.000 | 3/15 | .008 |
+| + ColBERT | .987 | .975 | 1.000 | 1.000 | 3/21 | <.001 |
 | *fusion with qvec (zcos), compared with the partner alone* | | | | | | |
 | + BM25 | .988 | .976 | .999 | 1.000 | 2/20 | <.001 |
 | + Qwen3 | .984 | .970 | .999 | 1.000 | 12/20 | .215 |
-| + ColBERT | .984 | .969 | .999 | 1.000 | 12/15 | .701 |
+| + ColBERT | .984 | .969 | .999 | 1.000 | 10/22 | .050 |
 | *fusion of established retrievers, compared with the stronger one* | | | | | | |
 | BM25+Qwen3 | .985 | .969 | 1.000 | 1.000 | 14/21 | .311 |
-| BM25+ColBERT | .984 | .968 | 1.000 | 1.000 | 16/18 | .864 |
-| Qwen3+ColBERT | .987 | .974 | 1.000 | 1.000 | 7/15 | .134 |
-| All three | .988 | .975 | 1.000 | 1.000 |  | |
-| All three + qvec (gzcos) | .991 | .983 | 1.000 | 1.000 | 1/8 | .039 |
+| BM25+ColBERT | .985 | .969 | 1.000 | 1.000 | 6/17 | .035 |
+| Qwen3+ColBERT | .986 | .972 | 1.000 | 1.000 | 8/18 | .076 |
+| All three | .987 | .973 | 1.000 | 1.000 |  | |
+| All three + qvec (gzcos) | .992 | .984 | 1.000 | 1.000 | 1/11 | .006 |
+| *BM25 with qvec (gzcos), compared with ColBERT alone* | | | | | | |
+| BM25 + qvec (gzcos) | .989 | .977 | 1.000 | 1.000 | 15/35 | .007 |
 
 ```bash
 python3 locov1.py table --task summscreen
 python3 locov1.py table --task govreport
+python3 locov1.py table --task summscreen --split tune     # the tuning split, where zcos is slightly ahead in fusion
 ```
 
 ## 2. Significance and multiple comparisons
 
 The main claim rests on six tests: three baselines on two tasks, each compared with its fusion with qvec (`gzcos`).
-All six remain below 0.05 after Holm correction for six tests:
+Five are below 0.05 uncorrected, and four remain below 0.05 after Holm correction for six tests:
 
 | | a/b | p | Holm-corrected p |
 |---|---|---|---|
-| SummScreenFD: ColBERT + qvec | 3/29 | <.001 | <.001 |
 | GovReport: BM25 + qvec | 1/20 | <.001 | <.001 |
 | GovReport: Qwen3 + qvec | 2/21 | <.001 | <.001 |
+| GovReport: ColBERT + qvec | 3/21 | <.001 | .001 |
 | SummScreenFD: BM25 + qvec | 0/9 | .004 | .012 |
-| GovReport: ColBERT + qvec | 3/15 | .008 | .015 |
-| SummScreenFD: Qwen3 + qvec | 5/15 | .041 | .041 |
+| SummScreenFD: Qwen3 + qvec | 5/15 | .041 | .083 |
+| SummScreenFD: ColBERT + qvec | 2/3 | 1.000 | 1.000 |
 
 ```python
 import numpy as np, locov1
@@ -103,21 +112,22 @@ for name in ("summscreen", "govreport"):
         p[name, m] = locov1.mcnemar(alone, fused)[2]
 holm = 0
 for k, key in enumerate(sorted(p, key=p.get)):
-    holm = max(holm, p[key] * (len(p) - k))
+    holm = min(1, max(holm, p[key] * (len(p) - k)))
     print(key, f"p = {p[key]:.2g}, Holm = {holm:.2g}")
 ```
 
 ## 3. Queries that a baseline misses
 
-Most queries that a baseline does not rank first are ones that qvec alone (`zcos`) ranks first. The fusion (`gzcos`) keeps many, but not all, of them.
+Except for ColBERT on SummScreenFD, most queries that a baseline does not rank first are ones that qvec alone (`zcos`) ranks first.
+The fusion (`gzcos`) keeps many, but not all, of them.
 
 | | SummScreenFD: missed | qvec ranks first | of those, fusion too | both miss | GovReport: missed | qvec ranks first | of those, fusion too | both miss |
 |---|---|---|---|---|---|---|---|---|
 | BM25 | 18 | 11 | 8 | 7 | 41 | 30 | 16 | 11 |
 | Qwen3 | 30 | 23 | 13 | 7 | 37 | 29 | 19 | 8 |
-| ColBERT | 42 | 29 | 26 | 13 | 33 | 21 | 12 | 12 |
+| ColBERT | 10 | 4 | 3 | 6 | 42 | 32 | 18 | 10 |
 
-These queries are also harder for qvec: its Recall@1 on them is 0.61–0.78, against 0.83 (SummScreenFD) and 0.90 (GovReport) on all queries.
+These queries are also harder for qvec: its Recall@1 on them is 0.40–0.78, against 0.83 (SummScreenFD) and 0.90 (GovReport) on all queries.
 
 ```bash
 python3 locov1.py rescued --task summscreen --list      # --list also prints the query numbers
@@ -128,7 +138,8 @@ python3 locov1.py rescued --task govreport --list
 
 Does qvec gain only by reading more text? The decision model reads up to 32k tokens, but Qwen3 and ColBERT read only the first
 8,192. We therefore asked the questions again with every longer document cut to 8,192 tokens (177 of 338 transcripts,
-601 of 972 reports). With `gzcos`, every fusion is still better than the baseline alone, but two of the six gains are no longer significant.
+601 of 972 reports). With `gzcos`, every fusion but one is still better than the baseline alone
+(ColBERT on SummScreenFD: .967 against .970), and four of the five significant gains remain.
 
 **SummScreenFD**
 
@@ -139,11 +150,11 @@ Does qvec gain only by reading more text? The decision model reads up to 32k tok
 | *fusion with qvec (gzcos), compared with the partner alone* | | | | | | | | |
 | + BM25 | .981 | .973 | 0/9 | .004 | .979 | .970 | 1/9 | .021 |
 | + Qwen3 | .964 | .941 | 5/15 | .041 | .962 | .938 | 5/14 | .064 |
-| + ColBERT | .965 | .953 | 3/29 | <.001 | .962 | .947 | 3/27 | <.001 |
+| + ColBERT | .981 | .973 | 2/3 | 1.000 | .978 | .967 | 4/3 | 1.000 |
 | *fusion with qvec (zcos), compared with the partner alone* | | | | | | | | |
 | + BM25 | .976 | .964 | 1/7 | .070 | .977 | .967 | 1/8 | .039 |
 | + Qwen3 | .962 | .935 | 6/14 | .115 | .960 | .932 | 6/13 | .167 |
-| + ColBERT | .966 | .950 | 4/29 | <.001 | .967 | .950 | 5/30 | <.001 |
+| + ColBERT | .977 | .962 | 6/3 | .508 | .976 | .962 | 6/3 | .508 |
 
 **GovReport**
 
@@ -154,11 +165,11 @@ Does qvec gain only by reading more text? The decision model reads up to 32k tok
 | *fusion with qvec (gzcos), compared with the partner alone* | | | | | | | | |
 | + BM25 | .989 | .977 | 1/20 | <.001 | .988 | .976 | 3/21 | <.001 |
 | + Qwen3 | .990 | .981 | 2/21 | <.001 | .990 | .979 | 4/21 | <.001 |
-| + ColBERT | .989 | .978 | 3/15 | .008 | .987 | .974 | 3/11 | .057 |
+| + ColBERT | .987 | .975 | 3/21 | <.001 | .985 | .971 | 4/18 | .004 |
 | *fusion with qvec (zcos), compared with the partner alone* | | | | | | | | |
 | + BM25 | .988 | .976 | 2/20 | <.001 | .985 | .971 | 7/20 | .019 |
 | + Qwen3 | .984 | .970 | 12/20 | .215 | .984 | .968 | 12/18 | .362 |
-| + ColBERT | .984 | .969 | 12/15 | .701 | .981 | .964 | 15/13 | .851 |
+| + ColBERT | .984 | .969 | 10/22 | .050 | .982 | .964 | 11/18 | .265 |
 
 ```bash
 python3 truncation.py table --task summscreen
@@ -271,4 +282,41 @@ For GovReport, this also covers the change from batches of 15 to a single reques
 ```bash
 python3 truncation.py repeat --task summscreen
 python3 truncation.py repeat --task govreport
+```
+
+## 10. ColBERT: one direction or both
+
+ColBERT compares a query and a document token by token. The standard score (MaxSim) takes, for each query token, its most similar
+document token, and averages over the query. Until January 2027, this repository and an earlier version of the paper also computed the
+reverse, from each document token to the query, and averaged the two. We had taken this over from earlier experiments that compared
+documents with documents. It does not suit summaries, because most of a long document has no counterpart in its summary,
+so we now use the standard score.
+
+The choice matters, above all on SummScreenFD, where the queries are short:
+
+| Recall@1 | query to document (used) | a/b, p | both directions | a/b, p |
+|---|---|---|---|---|
+| SummScreenFD: ColBERT alone | .970 |  | .876 |  |
+| SummScreenFD: ColBERT + qvec | .973 | 2/3, 1.000 | .953 | 3/29, <.001 |
+| SummScreenFD: BM25+ColBERT | .964 | 4/2, .688 | .956 | 1/4, .375 |
+| SummScreenFD: Qwen3+ColBERT | .964 | 5/3, .727 | .941 | 2/12, .013 |
+| SummScreenFD: All three | .967 |  | .967 |  |
+| SummScreenFD: All three + qvec | .979 | 0/4, .125 | .976 | 0/3, .250 |
+| GovReport: ColBERT alone | .957 |  | .966 |  |
+| GovReport: ColBERT + qvec | .975 | 3/21, <.001 | .978 | 3/15, .008 |
+| GovReport: BM25+ColBERT | .969 | 6/17, .035 | .968 | 16/18, .864 |
+| GovReport: Qwen3+ColBERT | .972 | 8/18, .076 | .974 | 7/15, .134 |
+| GovReport: All three | .973 |  | .975 |  |
+| GovReport: All three + qvec | .984 | 1/11, .006 | .983 | 1/8, .039 |
+
+With both directions, adding qvec to ColBERT helps a lot on SummScreenFD; with the standard score, little is left to gain there.
+With both directions, all six gains in section 2 are significant, also after Holm correction, and qvec ranks first 29 of
+ColBERT's 42 misses on SummScreenFD and 21 of 33 on GovReport. The tuning split of SummScreenFD also favors the standard score:
+ColBERT alone reaches Recall@1 0.947 there, against 0.869 with both directions.
+
+Both versions encode the query on the document side, because our queries exceed the default query length of the model (48 tokens).
+
+```bash
+python3 locov1.py table --task summscreen --colbert-bidir      # also for: rescued, truncation.py table
+python3 locov1.py table --task govreport --colbert-bidir
 ```

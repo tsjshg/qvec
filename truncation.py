@@ -145,11 +145,15 @@ def main():
         p = sub.add_parser(name, help=fn.__doc__.split("\n")[0])
         p.add_argument("--task", choices=list(locov1.TASKS), required=True)
         p.set_defaults(fn=fn)
+        if name == "table":
+            locov1.add_bidir(p)
         if name == "ask":
             p.add_argument("--repeat", type=int, default=0, metavar="N",
                            help="instead of cut documents, ask N random documents that fit, unchanged")
             p.add_argument("--workers", type=int, default=8)
     a = ap.parse_args()
+    if getattr(a, "colbert_bidir", False):
+        locov1.BASELINES[2] = "colbert_bidir"
     a.fn(a)
 
 

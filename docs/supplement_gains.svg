@@ -40,17 +40,16 @@
   <text x="264.9" y="197" class="small" text-anchor="end">0.911</text>
   <text x="350.0" y="197" class="num">0.941</text>
   <text x="116" y="239" class="q" text-anchor="end">ColBERT</text>
-  <line x1="210.7" y1="234" x2="355.4" y2="234" stroke="#93b4f5" stroke-width="2"/>
-  <circle cx="203.7" cy="234" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
-  <circle cx="362.4" cy="234" r="6" fill="#2563eb"/>
-  <text x="191.7" y="239" class="small" text-anchor="end">0.876</text>
-  <text x="374.4" y="239" class="num">0.953</text>
+  <circle cx="399.0" cy="234" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="405.1" cy="234" r="6" fill="#2563eb"/>
+  <text x="387.0" y="239" class="small" text-anchor="end">0.970</text>
+  <text x="417.1" y="239" class="num">0.973</text>
   <text x="116" y="281" class="q" text-anchor="end">All three</text>
-  <line x1="399.9" y1="276" x2="404.2" y2="276" stroke="#93b4f5" stroke-width="2"/>
+  <line x1="399.9" y1="276" x2="410.3" y2="276" stroke="#93b4f5" stroke-width="2"/>
   <circle cx="392.9" cy="276" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
-  <circle cx="411.2" cy="276" r="6" fill="#2563eb"/>
+  <circle cx="417.3" cy="276" r="6" fill="#2563eb"/>
   <text x="380.9" y="281" class="small" text-anchor="end">0.967</text>
-  <text x="423.2" y="281" class="num">0.976</text>
+  <text x="429.3" y="281" class="num">0.979</text>
   <text x="620" y="112" class="head">GovReport (972 queries)</text>
   <line x1="620.0" y1="126" x2="620.0" y2="300" stroke="#e5e7eb"/>
   <text x="620.0" y="320" class="small" text-anchor="middle">0.84</text>
@@ -75,15 +74,15 @@
   <text x="859.5" y="197" class="small" text-anchor="end">0.962</text>
   <text x="923.8" y="197" class="num">0.981</text>
   <text x="606" y="239" class="q" text-anchor="end">ColBERT</text>
-  <line x1="887.0" y1="234" x2="898.4" y2="234" stroke="#93b4f5" stroke-width="2"/>
-  <circle cx="880.0" cy="234" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
-  <circle cx="905.4" cy="234" r="6" fill="#2563eb"/>
-  <text x="868.0" y="239" class="small" text-anchor="end">0.966</text>
-  <text x="917.4" y="239" class="num">0.978</text>
+  <line x1="867.9" y1="234" x2="892.1" y2="234" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="860.9" cy="234" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="899.1" cy="234" r="6" fill="#2563eb"/>
+  <text x="848.9" y="239" class="small" text-anchor="end">0.957</text>
+  <text x="911.1" y="239" class="num">0.975</text>
   <text x="606" y="281" class="q" text-anchor="end">All three</text>
-  <line x1="906.1" y1="276" x2="906.9" y2="276" stroke="#93b4f5" stroke-width="2"/>
-  <circle cx="899.1" cy="276" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
-  <circle cx="913.9" cy="276" r="6" fill="#2563eb"/>
-  <text x="887.1" y="281" class="small" text-anchor="end">0.975</text>
-  <text x="925.9" y="281" class="num">0.983</text>
+  <line x1="901.8" y1="276" x2="909.0" y2="276" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="894.8" cy="276" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="916.0" cy="276" r="6" fill="#2563eb"/>
+  <text x="882.8" y="281" class="small" text-anchor="end">0.973</text>
+  <text x="928.0" y="281" class="num">0.984</text>
 </svg>
