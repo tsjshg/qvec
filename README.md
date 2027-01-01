@@ -19,6 +19,11 @@ This repository contains the code, questions, prompts and decision-model answers
 *Asking Documents Questions: Interpretable Decision-Model Vectors that Complement Lexical and Dense Retrieval*
 (WSDM 2027, to appear; see [Citation](#citation)).
 
+**Where to go next**
+
+- **See how it works on an example:** the [walkthrough](docs/walkthrough.md) follows one report step by step, from the questions to the fused ranking.
+- **Supporting data for the paper:** the [supplement](docs/supplement.md) has the full tables, the significance tests, and details on the questions, splits, and cost.
+
 ## Results
 
 Two long-document tasks from LoCoV1, where a summary retrieves its source document
@@ -34,18 +39,9 @@ Two long-document tasks from LoCoV1, where a summary retrieves its source docume
 
 qvec alone trails the established retrievers, but adding it to any of them improves Recall@1 significantly
 (exact McNemar test), while fusing two established retrievers rarely improves over the stronger one.
-Most queries a baseline misses at rank 1 are ones qvec ranks first (`locov1.py rescued`).
-
-**Does qvec gain only by reading more text?** The decision model reads up to 32k tokens, but Qwen3 and ColBERT read
-only the first 8,192. We therefore asked the questions again with every longer document cut to 8,192 tokens
-(177 of 338 transcripts, 601 of 972 reports). The gains largely remain, although two of the six are no longer
-significant (`truncation.py table`):
-
-| Recall@1 | SummScreenFD: baseline | + qvec, full | + qvec, cut | GovReport: baseline | + qvec, full | + qvec, cut |
-|---|---|---|---|---|---|---|
-| BM25 | .947 | .973 | .970 | .958 | .977 | .976 |
-| Qwen3 | .911 | .941 | .938 (p = .064) | .962 | .981 | .979 |
-| ColBERT | .876 | .953 | .947 | .966 | .978 | .974 (p = .057) |
+The gains largely remain when qvec, like the neural baselines, reads only the first 8,192 tokens of each
+document, although two of the six are then no longer significant.
+See the [supplement](docs/supplement.md) for all results.
 
 ## Quick start: reproduce the tables
 
@@ -87,6 +83,8 @@ why = qvec.contributions(Z[0], Z[1], Z[2], col_q, len(qids))   # why doc 1 is cl
 
 ## Repository layout
 
+For a picture of how the parts fit together, see the [map in the walkthrough](docs/walkthrough.md#the-repository-at-a-glance).
+
 | Path | Contents |
 |---|---|
 | `qvec.py` | Expansion, standardization, contributions, and the decision-model client |
@@ -102,15 +100,7 @@ why = qvec.contributions(Z[0], Z[1], Z[2], col_q, len(qids))   # why doc 1 is cl
 | `tasks/<task>/data/sims_<split>_<method>.npy` | Baseline similarities, summaries (rows) x documents (columns), in `splits.json` order |
 | `prompts/question_design/` | The verbatim prompts with which an LLM agent drafted the questions |
 
-Question sets used in the paper:
-
-- **GovReport**: 98 yes/no questions were drafted (`cand_topic.json` + `cand_cross.json`, merged in `candidates_r1.json`);
-  selection kept 89 (`selection_r1.json`); 9 choice questions (`cand_choice.json`) were added, for 98 questions
-  and 476 dimensions.
-- **SummScreenFD**: 69 yes/no and 10 choice questions were drafted (`candidates_r1.json`); selection kept 78
-  (`selection_r1.json`), for 230 dimensions.
-
-The `ja` field of a question is a short Japanese label for display; it is not sent to the decision model.
+The [supplement](docs/supplement.md#6-question-sets-selection-and-splits) describes the question sets, how they were selected, and the splits.
 
 ## Rebuilding from the source datasets
 
@@ -125,21 +115,10 @@ python3 truncation.py ask --task govreport                     # documents cut t
 ```
 
 - The SCROLLS download for GovReport is about 1 GB.
-- Querying the decision model reads every document and every summary once per request.
-  Our runs used about 31M (SummScreenFD) and 290M (GovReport) input tokens over all three splits.
-  Documents over 20,000 words are cut, and a document that still exceeds the context is shortened by 20% at a time.
-- With all questions in one request, the decision model costs $0.77 (SummScreenFD) and $1.19 (GovReport) per 1,000
-  documents, and $0.44 and $0.81 per 1,000 summaries (December 2026). `python3 cost.py` repeats this measurement.
+- Asking everything again takes about 31M (SummScreenFD) and 290M (GovReport) input tokens over all three splits. `jev` only asks
+  for answers that are missing, so you can add questions to an existing file.
 - The decision model's answers can vary slightly between calls, so a fresh run will not match the released answers exactly.
-- In the released GovReport answers, the yes/no questions were sent in batches of 15 and the choice questions in one more
-  request (`--chunk` sets the batch size); for SummScreenFD, all questions went in one request. Asking everything in one
-  request for 30 GovReport documents changed the yes/no answers by 0.003 on average (`truncation.py repeat`).
-- `jev` only asks for answers that are missing, so you can add questions to an existing file.
-
-**Splits.** *eval* is the LoCoV1 test set (= SCROLLS validation) and is used only for the final evaluation.
-*tune* is SCROLLS test, used to choose how many questions to keep. *dev* is 300 pairs sampled from SCROLLS train
-(excluding training documents with TF-IDF cosine ≥ 0.5 to any tune or eval document), used to draft and select questions.
-The LLM agent that drafted the questions read only the dev split (see `prompts/question_design/README.md`).
+- More on [cost](docs/supplement.md#8-cost-and-response-time-table-1) and [how the questions were asked](docs/supplement.md#9-how-the-decision-model-was-asked).
 
 ## Citation
 

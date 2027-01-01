@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Recall at 1 alone and with qvec</title>
+  <desc>For every retriever and both tasks, adding qvec raises Recall at 1.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a94a6"/></marker></defs>
+  <style>
+    .title { font-size: 17px; font-weight: 700; fill: #1f2937; }
+    .head { font-size: 14px; font-weight: 600; fill: #1f2937; }
+    .q { font-size: 14px; fill: #1f2937; }
+    .small { font-size: 13px; fill: #6b7280; }
+    .num { font-size: 14px; font-weight: 600; fill: #111827; }
+    .mono { font-size: 15px; font-weight: 600; font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #1f2937; }
+  </style>
+  <rect x="0.5" y="0.5" width="999" height="339" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="30" y="38" class="title">Recall@1 of each retriever alone and after adding qvec</text>
+  <circle cx="38" cy="66" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <text x="52" y="71" class="small">alone</text>
+  <circle cx="118" cy="66" r="6" fill="#2563eb"/>
+  <text x="132" y="71" class="small">+ qvec (gzcos)</text>
+  <text x="130" y="112" class="head">SummScreenFD (338 queries)</text>
+  <line x1="130.0" y1="126" x2="130.0" y2="300" stroke="#e5e7eb"/>
+  <text x="130.0" y="320" class="small" text-anchor="middle">0.84</text>
+  <line x1="212.5" y1="126" x2="212.5" y2="300" stroke="#e5e7eb"/>
+  <text x="212.5" y="320" class="small" text-anchor="middle">0.88</text>
+  <line x1="295.0" y1="126" x2="295.0" y2="300" stroke="#e5e7eb"/>
+  <text x="295.0" y="320" class="small" text-anchor="middle">0.92</text>
+  <line x1="377.5" y1="126" x2="377.5" y2="300" stroke="#e5e7eb"/>
+  <text x="377.5" y="320" class="small" text-anchor="middle">0.96</text>
+  <line x1="460.0" y1="126" x2="460.0" y2="300" stroke="#e5e7eb"/>
+  <text x="460.0" y="320" class="small" text-anchor="middle">1.00</text>
+  <text x="116" y="155" class="q" text-anchor="end">BM25</text>
+  <line x1="357.2" y1="150" x2="398.1" y2="150" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="350.2" cy="150" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="405.1" cy="150" r="6" fill="#2563eb"/>
+  <text x="338.2" y="155" class="small" text-anchor="end">0.947</text>
+  <text x="417.1" y="155" class="num">0.973</text>
+  <text x="116" y="197" class="q" text-anchor="end">Qwen3</text>
+  <line x1="283.9" y1="192" x2="331.0" y2="192" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="276.9" cy="192" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="338.0" cy="192" r="6" fill="#2563eb"/>
+  <text x="264.9" y="197" class="small" text-anchor="end">0.911</text>
+  <text x="350.0" y="197" class="num">0.941</text>
+  <text x="116" y="239" class="q" text-anchor="end">ColBERT</text>
+  <line x1="210.7" y1="234" x2="355.4" y2="234" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="203.7" cy="234" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="362.4" cy="234" r="6" fill="#2563eb"/>
+  <text x="191.7" y="239" class="small" text-anchor="end">0.876</text>
+  <text x="374.4" y="239" class="num">0.953</text>
+  <text x="116" y="281" class="q" text-anchor="end">All three</text>
+  <line x1="399.9" y1="276" x2="404.2" y2="276" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="392.9" cy="276" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="411.2" cy="276" r="6" fill="#2563eb"/>
+  <text x="380.9" y="281" class="small" text-anchor="end">0.967</text>
+  <text x="423.2" y="281" class="num">0.976</text>
+  <text x="620" y="112" class="head">GovReport (972 queries)</text>
+  <line x1="620.0" y1="126" x2="620.0" y2="300" stroke="#e5e7eb"/>
+  <text x="620.0" y="320" class="small" text-anchor="middle">0.84</text>
+  <line x1="702.5" y1="126" x2="702.5" y2="300" stroke="#e5e7eb"/>
+  <text x="702.5" y="320" class="small" text-anchor="middle">0.88</text>
+  <line x1="785.0" y1="126" x2="785.0" y2="300" stroke="#e5e7eb"/>
+  <text x="785.0" y="320" class="small" text-anchor="middle">0.92</text>
+  <line x1="867.5" y1="126" x2="867.5" y2="300" stroke="#e5e7eb"/>
+  <text x="867.5" y="320" class="small" text-anchor="middle">0.96</text>
+  <line x1="950.0" y1="126" x2="950.0" y2="300" stroke="#e5e7eb"/>
+  <text x="950.0" y="320" class="small" text-anchor="middle">1.00</text>
+  <text x="606" y="155" class="q" text-anchor="end">BM25</text>
+  <line x1="870.0" y1="150" x2="896.3" y2="150" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="863.0" cy="150" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="903.3" cy="150" r="6" fill="#2563eb"/>
+  <text x="851.0" y="155" class="small" text-anchor="end">0.958</text>
+  <text x="915.3" y="155" class="num">0.977</text>
+  <text x="606" y="197" class="q" text-anchor="end">Qwen3</text>
+  <line x1="878.5" y1="192" x2="904.8" y2="192" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="871.5" cy="192" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="911.8" cy="192" r="6" fill="#2563eb"/>
+  <text x="859.5" y="197" class="small" text-anchor="end">0.962</text>
+  <text x="923.8" y="197" class="num">0.981</text>
+  <text x="606" y="239" class="q" text-anchor="end">ColBERT</text>
+  <line x1="887.0" y1="234" x2="898.4" y2="234" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="880.0" cy="234" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="905.4" cy="234" r="6" fill="#2563eb"/>
+  <text x="868.0" y="239" class="small" text-anchor="end">0.966</text>
+  <text x="917.4" y="239" class="num">0.978</text>
+  <text x="606" y="281" class="q" text-anchor="end">All three</text>
+  <line x1="906.1" y1="276" x2="906.9" y2="276" stroke="#93b4f5" stroke-width="2"/>
+  <circle cx="899.1" cy="276" r="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="913.9" cy="276" r="6" fill="#2563eb"/>
+  <text x="887.1" y="281" class="small" text-anchor="end">0.975</text>
+  <text x="925.9" y="281" class="num">0.983</text>
+</svg>

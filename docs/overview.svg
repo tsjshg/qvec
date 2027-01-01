@@ -84,8 +84,8 @@
   <text x="364" y="272" class="label">Both transcripts are from <tspan font-weight="600">One Tree Hill</tspan>,</text>
   <text x="364" y="289" class="label">so they share character names: BM25 picks</text>
   <text x="364" y="306" class="label">the wrong one. The questions tell them apart.</text>
-  <text x="364" y="332" class="small">Each choice option is a column; "none" counts as</text>
-  <text x="364" y="348" class="small">no information. Columns are standardized (z-scores),</text>
+  <text x="364" y="332" class="small">Each choice option is a dimension; "none" counts as</text>
+  <text x="364" y="348" class="small">no information. Dimensions are standardized (z-scores),</text>
   <text x="364" y="364" class="small">and the similarity is the cosine.</text>
 
   <rect x="352" y="384" width="310" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1"/>

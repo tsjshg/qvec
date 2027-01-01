@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 286" width="1000" height="286" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Contributions of the questions to one similarity</title>
+  <desc>Bars show how much each question adds to the cosine similarity between the summary and the report.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a94a6"/></marker></defs>
+  <style>
+    .title { font-size: 17px; font-weight: 700; fill: #1f2937; }
+    .head { font-size: 14px; font-weight: 600; fill: #1f2937; }
+    .q { font-size: 14px; fill: #1f2937; }
+    .small { font-size: 13px; fill: #6b7280; }
+    .num { font-size: 14px; font-weight: 600; fill: #111827; }
+    .mono { font-size: 15px; font-weight: 600; font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #1f2937; }
+  </style>
+  <rect x="0.5" y="0.5" width="999" height="285" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="30" y="38" class="title">Cosine similarity 0.937 = the sum of the contributions of all 98 questions</text>
+  <text x="30" y="76" class="q">Is the main subject natural disasters or emergency management?</text>
+  <rect x="500" y="64" width="376.6" height="16" rx="3" fill="#2563eb" stroke="none"/>
+  <text x="886.6" y="76" class="num">0.448</text>
+  <text x="30" y="106" class="q">Is it mainly about the Department of Homeland Security?</text>
+  <rect x="500" y="94" width="71.6" height="16" rx="3" fill="#2563eb" stroke="none"/>
+  <text x="581.6" y="106" class="num">0.085</text>
+  <text x="30" y="136" class="q">Does it discuss disasters or emergencies?</text>
+  <rect x="500" y="124" width="55.7" height="16" rx="3" fill="#2563eb" stroke="none"/>
+  <text x="565.7" y="136" class="num">0.066</text>
+  <text x="30" y="166" class="q">Does it discuss grants to state or local governments?</text>
+  <rect x="500" y="154" width="43.8" height="16" rx="3" fill="#2563eb" stroke="none"/>
+  <text x="553.8" y="166" class="num">0.052</text>
+  <text x="30" y="196" class="q">Is the main subject public lands, parks, wildlife, or water?</text>
+  <rect x="500" y="184" width="38.6" height="16" rx="3" fill="#2563eb" stroke="none"/>
+  <text x="548.6" y="196" class="num">0.046</text>
+  <text x="30" y="226" class="q">Does it present policy options for Congress?</text>
+  <rect x="500" y="214" width="21.7" height="16" rx="3" fill="#2563eb" stroke="none"/>
+  <text x="531.7" y="226" class="num">0.026</text>
+  <text x="30" y="256" class="small">the other 92 questions together</text>
+  <rect x="500" y="244" width="179.1" height="16" rx="3" fill="#9ca3af" stroke="none"/>
+  <text x="689.1" y="256" class="num">0.213</text>
+</svg>
